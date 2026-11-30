@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-11-30T02:25:04.370Z",
-  "total_datasets": 842,
-  "total_records": 300627,
+  "generated": "2026-11-30T02:25:14.043Z",
+  "total_datasets": 843,
+  "total_records": 300869,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "environment",
@@ -1170,6 +1170,41 @@
         "xlsx": {
           "name": "th-highest-grossing-thai-films_TH.xlsx",
           "size": 9489
+        }
+      }
+    },
+    {
+      "id": "th-moradok-phapphayon-khong-chat",
+      "name": "ภาพยนตร์ที่ได้รับการขึ้นทะเบียนเป็นมรดกภาพยนตร์ของชาติ",
+      "category": "entertainment",
+      "record_count": 242,
+      "columns": [
+        "khrang_thi",
+        "chue_phapphayon",
+        "pi_thi_sang",
+        "borisat_phu_sang",
+        "phu_amnuaikan_sang",
+        "phu_kamkap",
+        "bot_praphan",
+        "phu_sadaeng",
+        "prophet",
+        "film",
+        "kham_samkhan",
+        "kham_athibai",
+        "rangwan",
+        "link"
+      ],
+      "source": "https://data.go.th/dataset/61-01",
+      "updated": "2026-11",
+      "size": 1036037,
+      "files": {
+        "csv": {
+          "name": "th-moradok-phapphayon-khong-chat_TH.csv",
+          "size": 956785
+        },
+        "xlsx": {
+          "name": "th-moradok-phapphayon-khong-chat_TH.xlsx",
+          "size": 214126
         }
       }
     },
