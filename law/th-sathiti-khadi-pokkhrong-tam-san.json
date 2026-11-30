@@ -1,0 +1,275 @@
+{
+  "id": "th-sathiti-khadi-pokkhrong-tam-san",
+  "name": "สถิติคดีปกครองสะสม จำแนกตามศาลปกครอง (ข้อมูลปี 2568–2569)",
+  "title": "สถิติคดีปกครองสะสม จำแนกตามศาลปกครอง (ข้อมูลปี 2568–2569)",
+  "description": "จำนวนคดีรับเข้าและคดีที่พิจารณาเสร็จ (สะสม) ของศาลปกครองสูงสุด ศาลปกครองกลาง และศาลปกครองในภูมิภาคแต่ละแห่ง ตามชุดข้อมูลที่สำนักงานศาลปกครองเผยแพร่ในปี 2568 (ณ 31 พ.ค. 2568) และปี 2569 (ณ 31 ม.ค. 2569)",
+  "category": "law",
+  "source": "https://data.go.th/dataset/case-statistics1",
+  "source_url": "https://data.go.th/dataset/case-statistics1",
+  "updated": "2026-11",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "san",
+      "label": "San",
+      "type": "string"
+    },
+    {
+      "key": "pi_khomun",
+      "label": "Pi Khomun",
+      "type": "number"
+    },
+    {
+      "key": "khadi_rap_khao_sasom",
+      "label": "Khadi Rap Khao Sasom",
+      "type": "number"
+    },
+    {
+      "key": "khadi_set_sasom",
+      "label": "Khadi Set Sasom",
+      "type": "number"
+    },
+    {
+      "key": "khomun_na_wanthi",
+      "label": "Khomun Na Wanthi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "san": "ศาลปกครองสูงสุด",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 69290,
+      "khadi_set_sasom": 57330,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองกลาง",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 69015,
+      "khadi_set_sasom": 62776,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองเชียงใหม่",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 11838,
+      "khadi_set_sasom": 10362,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองสงขลา",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 8316,
+      "khadi_set_sasom": 7914,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองนครราชสีมา",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 11339,
+      "khadi_set_sasom": 10455,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองขอนแก่น",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 11991,
+      "khadi_set_sasom": 11022,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองพิษณุโลก",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 7493,
+      "khadi_set_sasom": 7051,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองระยอง",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 7676,
+      "khadi_set_sasom": 6668,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองนครศรีธรรมราช",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 8414,
+      "khadi_set_sasom": 7692,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองอุดรธานี",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 5478,
+      "khadi_set_sasom": 4803,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองอุบลราชธานี",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 7518,
+      "khadi_set_sasom": 6755,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองเพชรบุรี",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 3277,
+      "khadi_set_sasom": 2790,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองนครสวรรค์",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 2528,
+      "khadi_set_sasom": 1946,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองสุพรรณบุรี",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 2227,
+      "khadi_set_sasom": 1722,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองภูเก็ต",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 1462,
+      "khadi_set_sasom": 1056,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองยะลา",
+      "pi_khomun": 2568,
+      "khadi_rap_khao_sasom": 917,
+      "khadi_set_sasom": 811,
+      "khomun_na_wanthi": "31-พ.ค.-25"
+    },
+    {
+      "san": "ศาลปกครองสูงสุด",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 72933,
+      "khadi_set_sasom": 59696,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองกลาง",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 71274,
+      "khadi_set_sasom": 65168,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองเชียงใหม่",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 12419,
+      "khadi_set_sasom": 10943,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองสงขลา",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 8455,
+      "khadi_set_sasom": 8062,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองนครราชสีมา",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 11666,
+      "khadi_set_sasom": 10781,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองขอนแก่น",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 12278,
+      "khadi_set_sasom": 11352,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองพิษณุโลก",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 7678,
+      "khadi_set_sasom": 7269,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองระยอง",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 7910,
+      "khadi_set_sasom": 7041,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองนครศรีธรรมราช",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 8711,
+      "khadi_set_sasom": 8101,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองอุดรธานี",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 5673,
+      "khadi_set_sasom": 4985,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองอุบลราชธานี",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 7776,
+      "khadi_set_sasom": 7062,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองเพชรบุรี",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 3432,
+      "khadi_set_sasom": 2967,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองนครสวรรค์",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 2728,
+      "khadi_set_sasom": 2309,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองสุพรรณบุรี",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 2384,
+      "khadi_set_sasom": 1911,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองภูเก็ต",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 1592,
+      "khadi_set_sasom": 1198,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    },
+    {
+      "san": "ศาลปกครองยะลา",
+      "pi_khomun": 2569,
+      "khadi_rap_khao_sasom": 971,
+      "khadi_set_sasom": 911,
+      "khomun_na_wanthi": "31-ม.ค.-26"
+    }
+  ],
+  "meta": {
+    "title": "สถิติคดีปกครองสะสม จำแนกตามศาลปกครอง (ข้อมูลปี 2568–2569) - ดาวน์โหลดฟรี",
+    "description": "จำนวนคดีรับเข้าและคดีที่พิจารณาเสร็จ (สะสม) ของศาลปกครองสูงสุด ศาลปกครองกลาง และศาลปกครองในภูมิภาคแต่ละแห่ง ตามชุดข้อมูลที่สำนักงานศาลปกครองเผยแพร่ในปี 2568 (ณ 31 พ.ค. 2568) และปี 2569 (ณ 31 ม.ค. 2569) มีทั้งหมด 32 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "สถิติคดีปกครองสะสม จำแนกตามศาลปกครอง (ข้อมูลปี 2568–2569) | ListBase",
+    "seo_description": "ดาวน์โหลด สถิติคดีปกครองสะสม จำแนกตามศาลปกครอง (ข้อมูลปี 2568–2569) — 32 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 32 รายการ / 5 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://data.go.th/dataset/case-statistics1"
+    ]
+  }
+}

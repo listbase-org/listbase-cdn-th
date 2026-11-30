@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-11-30T02:25:14.043Z",
-  "total_datasets": 843,
-  "total_records": 300869,
+  "generated": "2026-11-30T02:25:24.219Z",
+  "total_datasets": 844,
+  "total_records": 300901,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "math",
@@ -9307,6 +9307,32 @@
         "xlsx": {
           "name": "th-san-khwaeng_TH.xlsx",
           "size": 11024
+        }
+      }
+    },
+    {
+      "id": "th-sathiti-khadi-pokkhrong-tam-san",
+      "name": "สถิติคดีปกครองสะสม จำแนกตามศาลปกครอง (ข้อมูลปี 2568–2569)",
+      "category": "law",
+      "record_count": 32,
+      "columns": [
+        "san",
+        "pi_khomun",
+        "khadi_rap_khao_sasom",
+        "khadi_set_sasom",
+        "khomun_na_wanthi"
+      ],
+      "source": "https://data.go.th/dataset/case-statistics1",
+      "updated": "2026-11",
+      "size": 10127,
+      "files": {
+        "csv": {
+          "name": "th-sathiti-khadi-pokkhrong-tam-san_TH.csv",
+          "size": 3010
+        },
+        "xlsx": {
+          "name": "th-sathiti-khadi-pokkhrong-tam-san_TH.xlsx",
+          "size": 7863
         }
       }
     },
