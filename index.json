@@ -1,12 +1,12 @@
 {
   "lang": "th",
-  "generated": "2026-11-27T02:18:24.048Z",
-  "total_datasets": 841,
-  "total_records": 298330,
+  "generated": "2026-11-30T02:25:04.370Z",
+  "total_datasets": 842,
+  "total_records": 300627,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "business",
@@ -133,6 +133,30 @@
         "xlsx": {
           "name": "economic-crops_TH.xlsx",
           "size": 8155
+        }
+      }
+    },
+    {
+      "id": "th-chamnuan-krabue-rai-changwat",
+      "name": "จำนวนกระบือรายจังหวัด (2536–2566)",
+      "category": "agriculture",
+      "record_count": 2297,
+      "columns": [
+        "changwat",
+        "pi",
+        "chamnuan_krabue_tua"
+      ],
+      "source": "https://data.go.th/dataset/buffalo_number",
+      "updated": "2026-11",
+      "size": 253647,
+      "files": {
+        "csv": {
+          "name": "th-chamnuan-krabue-rai-changwat_TH.csv",
+          "size": 90703
+        },
+        "xlsx": {
+          "name": "th-chamnuan-krabue-rai-changwat_TH.xlsx",
+          "size": 46622
         }
       }
     },
