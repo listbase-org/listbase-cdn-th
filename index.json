@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-01T02:17:07.104Z",
-  "total_datasets": 846,
-  "total_records": 302195,
+  "generated": "2026-12-01T02:17:16.848Z",
+  "total_datasets": 847,
+  "total_records": 302236,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -24831,6 +24831,32 @@
         "xlsx": {
           "name": "th-suan-sanuk-suan-nam_TH.xlsx",
           "size": 8363
+        }
+      }
+    },
+    {
+      "id": "th-suan-satharana-krungthep",
+      "name": "สวนสาธารณะในกรุงเทพมหานคร",
+      "category": "tourism",
+      "record_count": 41,
+      "columns": [
+        "lamdap",
+        "chue_suan",
+        "thi_tang",
+        "nuea_thi_rai",
+        "mai_het"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายชื่อสวนสาธารณะในกรุงเทพมหานคร",
+      "updated": "2026-12",
+      "size": 37956,
+      "files": {
+        "csv": {
+          "name": "th-suan-satharana-krungthep_TH.csv",
+          "size": 31127
+        },
+        "xlsx": {
+          "name": "th-suan-satharana-krungthep_TH.xlsx",
+          "size": 13450
         }
       }
     },
