@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-11-30T02:25:24.219Z",
-  "total_datasets": 844,
-  "total_records": 300901,
+  "generated": "2026-12-01T02:16:58.409Z",
+  "total_datasets": 845,
+  "total_records": 300950,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tech",
@@ -23711,6 +23711,37 @@
         "xlsx": {
           "name": "th-football-champion-clubs-titles_TH.xlsx",
           "size": 8015
+        }
+      }
+    },
+    {
+      "id": "th-kila-haeng-chat-thuk-khrang",
+      "name": "การแข่งขันกีฬาแห่งชาติ ทุกครั้ง",
+      "category": "sports",
+      "record_count": 49,
+      "columns": [
+        "khrang_thi",
+        "pi_pho_so",
+        "changwat_chaophap",
+        "phithi_poet",
+        "phithi_pit",
+        "chamnuan_khet",
+        "phu_ruam_khaengkhan",
+        "chanit_kila",
+        "rian_thong",
+        "chao_rian_thong"
+      ],
+      "source": "https://th.wikipedia.org/wiki/กีฬาแห่งชาติ_(ประเทศไทย)",
+      "updated": "2026-12",
+      "size": 22319,
+      "files": {
+        "csv": {
+          "name": "th-kila-haeng-chat-thuk-khrang_TH.csv",
+          "size": 7341
+        },
+        "xlsx": {
+          "name": "th-kila-haeng-chat-thuk-khrang_TH.xlsx",
+          "size": 10031
         }
       }
     },
