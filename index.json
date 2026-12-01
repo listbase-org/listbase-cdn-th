@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-01T02:16:58.409Z",
-  "total_datasets": 845,
-  "total_records": 300950,
+  "generated": "2026-12-01T02:17:07.104Z",
+  "total_datasets": 846,
+  "total_records": 302195,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "entertainment",
@@ -1038,6 +1038,33 @@
         "xlsx": {
           "name": "th-ratthamontri-sueksathikan_TH.xlsx",
           "size": 12289
+        }
+      }
+    },
+    {
+      "id": "th-rongrian-nai-krungthep",
+      "name": "รายชื่อโรงเรียนในกรุงเทพมหานคร",
+      "category": "education",
+      "record_count": 1245,
+      "columns": [
+        "rongrian",
+        "sangkat",
+        "sahawitthayakhet",
+        "khwaeng",
+        "khet",
+        "radap_chan"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายชื่อโรงเรียนในกรุงเทพมหานคร",
+      "updated": "2026-12",
+      "size": 531617,
+      "files": {
+        "csv": {
+          "name": "th-rongrian-nai-krungthep_TH.csv",
+          "size": 366701
+        },
+        "xlsx": {
+          "name": "th-rongrian-nai-krungthep_TH.xlsx",
+          "size": 55205
         }
       }
     },
