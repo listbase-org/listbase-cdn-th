@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-02T02:29:32.967Z",
-  "total_datasets": 849,
-  "total_records": 303182,
+  "generated": "2026-12-02T02:29:42.806Z",
+  "total_datasets": 850,
+  "total_records": 305012,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "economy",
@@ -495,6 +495,30 @@
         "xlsx": {
           "name": "th-nangsuephim_TH.xlsx",
           "size": 11904
+        }
+      }
+    },
+    {
+      "id": "th-nawaniyai-thai",
+      "name": "รายชื่อนวนิยายไทย",
+      "category": "culture",
+      "record_count": 1830,
+      "columns": [
+        "chue_ruang",
+        "phu_taeng",
+        "akson"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายชื่อนวนิยายไทย",
+      "updated": "2026-12",
+      "size": 262272,
+      "files": {
+        "csv": {
+          "name": "th-nawaniyai-thai_TH.csv",
+          "size": 134045
+        },
+        "xlsx": {
+          "name": "th-nawaniyai-thai_TH.xlsx",
+          "size": 53628
         }
       }
     },
