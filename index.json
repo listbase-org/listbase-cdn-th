@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-02T02:29:23.445Z",
-  "total_datasets": 848,
-  "total_records": 302342,
+  "generated": "2026-12-02T02:29:32.967Z",
+  "total_datasets": 849,
+  "total_records": 303182,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "environment",
@@ -1197,6 +1197,31 @@
         "xlsx": {
           "name": "th-highest-grossing-thai-films_TH.xlsx",
           "size": 9489
+        }
+      }
+    },
+    {
+      "id": "th-kem-cho-thai",
+      "name": "รายชื่อเกมโชว์ไทย",
+      "category": "entertainment",
+      "record_count": 840,
+      "columns": [
+        "chue_rai_kan",
+        "chuang_wela",
+        "kan_ok_akat",
+        "phu_phalit"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายชื่อเกมโชว์ไทย",
+      "updated": "2026-12",
+      "size": 300264,
+      "files": {
+        "csv": {
+          "name": "th-kem-cho-thai_TH.csv",
+          "size": 213906
+        },
+        "xlsx": {
+          "name": "th-kem-cho-thai_TH.xlsx",
+          "size": 47878
         }
       }
     },
