@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-01T02:17:16.848Z",
-  "total_datasets": 847,
-  "total_records": 302236,
+  "generated": "2026-12-02T02:29:23.445Z",
+  "total_datasets": 848,
+  "total_records": 302342,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -9603,6 +9603,32 @@
         "xlsx": {
           "name": "music-piano-chords_TH.xlsx",
           "size": 11165
+        }
+      }
+    },
+    {
+      "id": "th-album-khrabao",
+      "name": "รายชื่ออัลบั้มเพลงของคาราบาว",
+      "category": "music",
+      "record_count": 106,
+      "columns": [
+        "album",
+        "sinlapin",
+        "pi_wang_champhai",
+        "rup_baep",
+        "mai_het"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายชื่ออัลบั้มเพลงที่ขับร้องโดยคาราบาว",
+      "updated": "2026-12",
+      "size": 34600,
+      "files": {
+        "csv": {
+          "name": "th-album-khrabao_TH.csv",
+          "size": 20058
+        },
+        "xlsx": {
+          "name": "th-album-khrabao_TH.xlsx",
+          "size": 12093
         }
       }
     },
