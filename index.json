@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-03T02:24:34.634Z",
-  "total_datasets": 851,
-  "total_records": 305040,
+  "generated": "2026-12-03T02:24:43.933Z",
+  "total_datasets": 852,
+  "total_records": 305117,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "sports",
@@ -23602,6 +23602,31 @@
         "xlsx": {
           "name": "th-kan-sanghan-mu-nai-prathet-thai_TH.xlsx",
           "size": 9505
+        }
+      }
+    },
+    {
+      "id": "th-ngoen-udnun-liang-du-dek-raek-koet-rai-changwat-2567",
+      "name": "จำนวนผู้มีสิทธิรับเงินอุดหนุนเพื่อการเลี้ยงดูเด็กแรกเกิด รายจังหวัด ปี 2567",
+      "category": "society",
+      "record_count": 77,
+      "columns": [
+        "changwat",
+        "dek_chai",
+        "dek_ying",
+        "ruam_phu_mi_sitthi"
+      ],
+      "source": "https://data.go.th/dataset/dcy_stat_province",
+      "updated": "2026-12",
+      "size": 14426,
+      "files": {
+        "csv": {
+          "name": "th-ngoen-udnun-liang-du-dek-raek-koet-rai-changwat-2567_TH.csv",
+          "size": 3831
+        },
+        "xlsx": {
+          "name": "th-ngoen-udnun-liang-du-dek-raek-koet-rai-changwat-2567_TH.xlsx",
+          "size": 9573
         }
       }
     },

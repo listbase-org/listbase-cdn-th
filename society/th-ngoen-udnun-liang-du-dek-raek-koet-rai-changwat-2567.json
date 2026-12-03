@@ -1,0 +1,508 @@
+{
+  "id": "th-ngoen-udnun-liang-du-dek-raek-koet-rai-changwat-2567",
+  "name": "จำนวนผู้มีสิทธิรับเงินอุดหนุนเพื่อการเลี้ยงดูเด็กแรกเกิด รายจังหวัด ปี 2567",
+  "title": "จำนวนผู้มีสิทธิรับเงินอุดหนุนเพื่อการเลี้ยงดูเด็กแรกเกิด รายจังหวัด ปี 2567",
+  "description": "จำนวนเด็กที่มีสิทธิรับเงินอุดหนุนเพื่อการเลี้ยงดูเด็กแรกเกิด จำแนกรายจังหวัดและเพศ ปี 2567 ข้อมูลจากกรมกิจการเด็กและเยาวชน กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (ยอดรวมตามที่หน่วยงานรายงาน)",
+  "category": "society",
+  "source": "https://data.go.th/dataset/dcy_stat_province",
+  "source_url": "https://data.go.th/dataset/dcy_stat_province",
+  "updated": "2026-12",
+  "record_count": 77,
+  "columns": [
+    {
+      "key": "changwat",
+      "label": "Changwat",
+      "type": "string"
+    },
+    {
+      "key": "dek_chai",
+      "label": "Dek Chai",
+      "type": "number"
+    },
+    {
+      "key": "dek_ying",
+      "label": "Dek Ying",
+      "type": "number"
+    },
+    {
+      "key": "ruam_phu_mi_sitthi",
+      "label": "Ruam Phu Mi Sitthi",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "changwat": "กรุงเทพมหานคร",
+      "dek_chai": 32828,
+      "dek_ying": 30720,
+      "ruam_phu_mi_sitthi": 63548
+    },
+    {
+      "changwat": "สมุทรปราการ",
+      "dek_chai": 13623,
+      "dek_ying": 13016,
+      "ruam_phu_mi_sitthi": 26639
+    },
+    {
+      "changwat": "นนทบุรี",
+      "dek_chai": 10759,
+      "dek_ying": 10240,
+      "ruam_phu_mi_sitthi": 20999
+    },
+    {
+      "changwat": "ปทุมธานี",
+      "dek_chai": 14386,
+      "dek_ying": 13510,
+      "ruam_phu_mi_sitthi": 27896
+    },
+    {
+      "changwat": "พระนครศรีอยุธยา",
+      "dek_chai": 13616,
+      "dek_ying": 12853,
+      "ruam_phu_mi_sitthi": 26470
+    },
+    {
+      "changwat": "อ่างทอง",
+      "dek_chai": 4356,
+      "dek_ying": 4079,
+      "ruam_phu_mi_sitthi": 8439
+    },
+    {
+      "changwat": "ลพบุรี",
+      "dek_chai": 12176,
+      "dek_ying": 11412,
+      "ruam_phu_mi_sitthi": 23588
+    },
+    {
+      "changwat": "สิงห์บุรี",
+      "dek_chai": 2975,
+      "dek_ying": 2795,
+      "ruam_phu_mi_sitthi": 5770
+    },
+    {
+      "changwat": "ชัยนาท",
+      "dek_chai": 5269,
+      "dek_ying": 4976,
+      "ruam_phu_mi_sitthi": 10247
+    },
+    {
+      "changwat": "สระบุรี",
+      "dek_chai": 11293,
+      "dek_ying": 10927,
+      "ruam_phu_mi_sitthi": 22220
+    },
+    {
+      "changwat": "ชลบุรี",
+      "dek_chai": 22448,
+      "dek_ying": 20740,
+      "ruam_phu_mi_sitthi": 43188
+    },
+    {
+      "changwat": "ระยอง",
+      "dek_chai": 11422,
+      "dek_ying": 10895,
+      "ruam_phu_mi_sitthi": 22317
+    },
+    {
+      "changwat": "จันทบุรี",
+      "dek_chai": 9145,
+      "dek_ying": 8563,
+      "ruam_phu_mi_sitthi": 17709
+    },
+    {
+      "changwat": "ตราด",
+      "dek_chai": 4102,
+      "dek_ying": 3838,
+      "ruam_phu_mi_sitthi": 7940
+    },
+    {
+      "changwat": "ฉะเชิงเทรา",
+      "dek_chai": 13702,
+      "dek_ying": 13029,
+      "ruam_phu_mi_sitthi": 26733
+    },
+    {
+      "changwat": "ปราจีนบุรี",
+      "dek_chai": 9658,
+      "dek_ying": 9226,
+      "ruam_phu_mi_sitthi": 18884
+    },
+    {
+      "changwat": "นครนายก",
+      "dek_chai": 4706,
+      "dek_ying": 4316,
+      "ruam_phu_mi_sitthi": 9022
+    },
+    {
+      "changwat": "สระแก้ว",
+      "dek_chai": 13121,
+      "dek_ying": 12422,
+      "ruam_phu_mi_sitthi": 25544
+    },
+    {
+      "changwat": "นครราชสีมา",
+      "dek_chai": 48130,
+      "dek_ying": 45789,
+      "ruam_phu_mi_sitthi": 93930
+    },
+    {
+      "changwat": "บุรีรัมย์",
+      "dek_chai": 34015,
+      "dek_ying": 32479,
+      "ruam_phu_mi_sitthi": 66496
+    },
+    {
+      "changwat": "สุรินทร์",
+      "dek_chai": 30108,
+      "dek_ying": 28472,
+      "ruam_phu_mi_sitthi": 58580
+    },
+    {
+      "changwat": "ศรีสะเกษ",
+      "dek_chai": 30326,
+      "dek_ying": 28533,
+      "ruam_phu_mi_sitthi": 58860
+    },
+    {
+      "changwat": "อุบลราชธานี",
+      "dek_chai": 41722,
+      "dek_ying": 39300,
+      "ruam_phu_mi_sitthi": 81022
+    },
+    {
+      "changwat": "ยโสธร",
+      "dek_chai": 10122,
+      "dek_ying": 9620,
+      "ruam_phu_mi_sitthi": 19748
+    },
+    {
+      "changwat": "ชัยภูมิ",
+      "dek_chai": 22641,
+      "dek_ying": 21427,
+      "ruam_phu_mi_sitthi": 44068
+    },
+    {
+      "changwat": "อำนาจเจริญ",
+      "dek_chai": 8399,
+      "dek_ying": 7779,
+      "ruam_phu_mi_sitthi": 16178
+    },
+    {
+      "changwat": "บึงกาฬ",
+      "dek_chai": 8704,
+      "dek_ying": 8400,
+      "ruam_phu_mi_sitthi": 17105
+    },
+    {
+      "changwat": "หนองบัวลำภู",
+      "dek_chai": 10813,
+      "dek_ying": 10369,
+      "ruam_phu_mi_sitthi": 21182
+    },
+    {
+      "changwat": "ขอนแก่น",
+      "dek_chai": 31291,
+      "dek_ying": 29456,
+      "ruam_phu_mi_sitthi": 60750
+    },
+    {
+      "changwat": "อุดรธานี",
+      "dek_chai": 29541,
+      "dek_ying": 28071,
+      "ruam_phu_mi_sitthi": 57613
+    },
+    {
+      "changwat": "เลย",
+      "dek_chai": 13085,
+      "dek_ying": 12449,
+      "ruam_phu_mi_sitthi": 25534
+    },
+    {
+      "changwat": "หนองคาย",
+      "dek_chai": 10037,
+      "dek_ying": 9565,
+      "ruam_phu_mi_sitthi": 19606
+    },
+    {
+      "changwat": "มหาสารคาม",
+      "dek_chai": 17941,
+      "dek_ying": 16770,
+      "ruam_phu_mi_sitthi": 34713
+    },
+    {
+      "changwat": "ร้อยเอ็ด",
+      "dek_chai": 24215,
+      "dek_ying": 23445,
+      "ruam_phu_mi_sitthi": 47674
+    },
+    {
+      "changwat": "กาฬสินธุ์",
+      "dek_chai": 17640,
+      "dek_ying": 16873,
+      "ruam_phu_mi_sitthi": 34517
+    },
+    {
+      "changwat": "สกลนคร",
+      "dek_chai": 23444,
+      "dek_ying": 22435,
+      "ruam_phu_mi_sitthi": 45893
+    },
+    {
+      "changwat": "นครพนม",
+      "dek_chai": 15768,
+      "dek_ying": 14912,
+      "ruam_phu_mi_sitthi": 30682
+    },
+    {
+      "changwat": "มุกดาหาร",
+      "dek_chai": 7673,
+      "dek_ying": 7181,
+      "ruam_phu_mi_sitthi": 14856
+    },
+    {
+      "changwat": "เชียงใหม่",
+      "dek_chai": 28519,
+      "dek_ying": 27015,
+      "ruam_phu_mi_sitthi": 55534
+    },
+    {
+      "changwat": "ลำพูน",
+      "dek_chai": 6198,
+      "dek_ying": 6029,
+      "ruam_phu_mi_sitthi": 12228
+    },
+    {
+      "changwat": "ลำปาง",
+      "dek_chai": 9743,
+      "dek_ying": 9218,
+      "ruam_phu_mi_sitthi": 18961
+    },
+    {
+      "changwat": "อุตรดิตถ์",
+      "dek_chai": 6940,
+      "dek_ying": 6441,
+      "ruam_phu_mi_sitthi": 13382
+    },
+    {
+      "changwat": "แพร่",
+      "dek_chai": 6045,
+      "dek_ying": 5655,
+      "ruam_phu_mi_sitthi": 11700
+    },
+    {
+      "changwat": "น่าน",
+      "dek_chai": 9287,
+      "dek_ying": 8831,
+      "ruam_phu_mi_sitthi": 18119
+    },
+    {
+      "changwat": "พะเยา",
+      "dek_chai": 7300,
+      "dek_ying": 6815,
+      "ruam_phu_mi_sitthi": 14115
+    },
+    {
+      "changwat": "เชียงราย",
+      "dek_chai": 23941,
+      "dek_ying": 22711,
+      "ruam_phu_mi_sitthi": 46656
+    },
+    {
+      "changwat": "แม่ฮ่องสอน",
+      "dek_chai": 7326,
+      "dek_ying": 7047,
+      "ruam_phu_mi_sitthi": 14384
+    },
+    {
+      "changwat": "นครสวรรค์",
+      "dek_chai": 18244,
+      "dek_ying": 16862,
+      "ruam_phu_mi_sitthi": 35176
+    },
+    {
+      "changwat": "อุทัยธานี",
+      "dek_chai": 6671,
+      "dek_ying": 6285,
+      "ruam_phu_mi_sitthi": 12956
+    },
+    {
+      "changwat": "กำแพงเพชร",
+      "dek_chai": 13763,
+      "dek_ying": 13010,
+      "ruam_phu_mi_sitthi": 26774
+    },
+    {
+      "changwat": "ตาก",
+      "dek_chai": 17438,
+      "dek_ying": 16230,
+      "ruam_phu_mi_sitthi": 33671
+    },
+    {
+      "changwat": "สุโขทัย",
+      "dek_chai": 10006,
+      "dek_ying": 9627,
+      "ruam_phu_mi_sitthi": 19643
+    },
+    {
+      "changwat": "พิษณุโลก",
+      "dek_chai": 14641,
+      "dek_ying": 13724,
+      "ruam_phu_mi_sitthi": 28370
+    },
+    {
+      "changwat": "พิจิตร",
+      "dek_chai": 9154,
+      "dek_ying": 8575,
+      "ruam_phu_mi_sitthi": 17731
+    },
+    {
+      "changwat": "เพชรบูรณ์",
+      "dek_chai": 18315,
+      "dek_ying": 17052,
+      "ruam_phu_mi_sitthi": 35367
+    },
+    {
+      "changwat": "ราชบุรี",
+      "dek_chai": 12855,
+      "dek_ying": 11868,
+      "ruam_phu_mi_sitthi": 24724
+    },
+    {
+      "changwat": "กาญจนบุรี",
+      "dek_chai": 16404,
+      "dek_ying": 15644,
+      "ruam_phu_mi_sitthi": 32048
+    },
+    {
+      "changwat": "สุพรรณบุรี",
+      "dek_chai": 14301,
+      "dek_ying": 13852,
+      "ruam_phu_mi_sitthi": 28154
+    },
+    {
+      "changwat": "นครปฐม",
+      "dek_chai": 14001,
+      "dek_ying": 13447,
+      "ruam_phu_mi_sitthi": 27448
+    },
+    {
+      "changwat": "สมุทรสาคร",
+      "dek_chai": 7888,
+      "dek_ying": 7518,
+      "ruam_phu_mi_sitthi": 15408
+    },
+    {
+      "changwat": "สมุทรสงคราม",
+      "dek_chai": 2508,
+      "dek_ying": 2577,
+      "ruam_phu_mi_sitthi": 5085
+    },
+    {
+      "changwat": "เพชรบุรี",
+      "dek_chai": 8805,
+      "dek_ying": 8333,
+      "ruam_phu_mi_sitthi": 17140
+    },
+    {
+      "changwat": "ประจวบคีรีขันธ์",
+      "dek_chai": 10416,
+      "dek_ying": 9937,
+      "ruam_phu_mi_sitthi": 20353
+    },
+    {
+      "changwat": "นครศรีธรรมราช",
+      "dek_chai": 35542,
+      "dek_ying": 33879,
+      "ruam_phu_mi_sitthi": 69425
+    },
+    {
+      "changwat": "กระบี่",
+      "dek_chai": 13300,
+      "dek_ying": 12556,
+      "ruam_phu_mi_sitthi": 25856
+    },
+    {
+      "changwat": "พังงา",
+      "dek_chai": 5847,
+      "dek_ying": 5558,
+      "ruam_phu_mi_sitthi": 11406
+    },
+    {
+      "changwat": "ภูเก็ต",
+      "dek_chai": 7251,
+      "dek_ying": 6864,
+      "ruam_phu_mi_sitthi": 14115
+    },
+    {
+      "changwat": "สุราษฎร์ธานี",
+      "dek_chai": 24409,
+      "dek_ying": 23075,
+      "ruam_phu_mi_sitthi": 47484
+    },
+    {
+      "changwat": "ระนอง",
+      "dek_chai": 4233,
+      "dek_ying": 4086,
+      "ruam_phu_mi_sitthi": 8319
+    },
+    {
+      "changwat": "ชุมพร",
+      "dek_chai": 10364,
+      "dek_ying": 9795,
+      "ruam_phu_mi_sitthi": 20161
+    },
+    {
+      "changwat": "สงขลา",
+      "dek_chai": 33088,
+      "dek_ying": 31368,
+      "ruam_phu_mi_sitthi": 64456
+    },
+    {
+      "changwat": "สตูล",
+      "dek_chai": 10215,
+      "dek_ying": 9349,
+      "ruam_phu_mi_sitthi": 19565
+    },
+    {
+      "changwat": "ตรัง",
+      "dek_chai": 13914,
+      "dek_ying": 13028,
+      "ruam_phu_mi_sitthi": 26942
+    },
+    {
+      "changwat": "พัทลุง",
+      "dek_chai": 11315,
+      "dek_ying": 10805,
+      "ruam_phu_mi_sitthi": 22120
+    },
+    {
+      "changwat": "ปัตตานี",
+      "dek_chai": 30732,
+      "dek_ying": 29432,
+      "ruam_phu_mi_sitthi": 60174
+    },
+    {
+      "changwat": "ยะลา",
+      "dek_chai": 21910,
+      "dek_ying": 20950,
+      "ruam_phu_mi_sitthi": 42861
+    },
+    {
+      "changwat": "นราธิวาส",
+      "dek_chai": 32324,
+      "dek_ying": 30349,
+      "ruam_phu_mi_sitthi": 62688
+    }
+  ],
+  "meta": {
+    "title": "จำนวนผู้มีสิทธิรับเงินอุดหนุนเพื่อการเลี้ยงดูเด็กแรกเกิด รายจังหวัด ปี 2567 - ดาวน์โหลดฟรี",
+    "description": "จำนวนเด็กที่มีสิทธิรับเงินอุดหนุนเพื่อการเลี้ยงดูเด็กแรกเกิด จำแนกรายจังหวัดและเพศ ปี 2567 ข้อมูลจากกรมกิจการเด็กและเยาวชน กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (ยอดรวมตามที่หน่วยงานรายงาน) มีทั้งหมด 77 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "จำนวนผู้มีสิทธิรับเงินอุดหนุนเพื่อการเลี้ยงดูเด็กแรกเกิด รายจังหวัด ปี 2567 | ListBase",
+    "seo_description": "ดาวน์โหลด จำนวนผู้มีสิทธิรับเงินอุดหนุนเพื่อการเลี้ยงดูเด็กแรกเกิด รายจังหวัด ปี 2567 — 77 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 77 รายการ / 4 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://data.go.th/dataset/dcy_stat_province"
+    ]
+  }
+}
