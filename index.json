@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-02T02:29:42.806Z",
-  "total_datasets": 850,
-  "total_records": 305012,
+  "generated": "2026-12-03T02:24:34.634Z",
+  "total_datasets": 851,
+  "total_records": 305040,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -24477,6 +24477,35 @@
         "xlsx": {
           "name": "chinese-zodiac_TH.xlsx",
           "size": 8510
+        }
+      }
+    },
+    {
+      "id": "th-dao-nakkhattaroek-27-roek",
+      "name": "ดาวนักขัตฤกษ์ 27 ฤกษ์ในโหราศาสตร์ไทย",
+      "category": "time",
+      "record_count": 28,
+      "columns": [
+        "lamdap",
+        "chue_roek",
+        "mawd_roek",
+        "praphet_roek",
+        "ana_khet",
+        "phra_khro_phu_raksa",
+        "thewada_pracham_roek",
+        "dao_bon_thongfa"
+      ],
+      "source": "https://th.wikipedia.org/wiki/ดาวนักขัตฤกษ์",
+      "updated": "2026-12",
+      "size": 18986,
+      "files": {
+        "csv": {
+          "name": "th-dao-nakkhattaroek-27-roek_TH.csv",
+          "size": 10291
+        },
+        "xlsx": {
+          "name": "th-dao-nakkhattaroek-27-roek_TH.xlsx",
+          "size": 9791
         }
       }
     },

@@ -1,0 +1,346 @@
+{
+  "id": "th-dao-nakkhattaroek-27-roek",
+  "name": "ดาวนักขัตฤกษ์ 27 ฤกษ์ในโหราศาสตร์ไทย",
+  "title": "ดาวนักขัตฤกษ์ 27 ฤกษ์ในโหราศาสตร์ไทย",
+  "description": "รายชื่อดาวนักขัตฤกษ์ (27 ฤกษ์ และอภิชิต) ที่ใช้ในการหาฤกษ์ยามตามโหราศาสตร์ไทย พร้อมหมวดฤกษ์ ประเภทฤกษ์ อาณาเขตในจักรราศี พระเคราะห์ผู้รักษาฤกษ์ เทวดาประจำฤกษ์ และดาวบนท้องฟ้า",
+  "category": "time",
+  "source": "https://th.wikipedia.org/wiki/ดาวนักขัตฤกษ์",
+  "source_url": "https://th.wikipedia.org/wiki/ดาวนักขัตฤกษ์",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "lamdap",
+      "label": "Lamdap",
+      "type": "number"
+    },
+    {
+      "key": "chue_roek",
+      "label": "Chue Roek",
+      "type": "string"
+    },
+    {
+      "key": "mawd_roek",
+      "label": "Mawd Roek",
+      "type": "string"
+    },
+    {
+      "key": "praphet_roek",
+      "label": "Praphet Roek",
+      "type": "string"
+    },
+    {
+      "key": "ana_khet",
+      "label": "Ana Khet",
+      "type": "string"
+    },
+    {
+      "key": "phra_khro_phu_raksa",
+      "label": "Phra Khro Phu Raksa",
+      "type": "string"
+    },
+    {
+      "key": "thewada_pracham_roek",
+      "label": "Thewada Pracham Roek",
+      "type": "string"
+    },
+    {
+      "key": "dao_bon_thongfa",
+      "label": "Dao Bon Thongfa",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "lamdap": 1,
+      "chue_roek": "อัสวินี หรือ อัศวินี",
+      "mawd_roek": "ทลิทโท",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "0° – 13°20′ ราศีเมษ ทั้งสี่บาทสถิตราศีเมษ",
+      "phra_khro_phu_raksa": "พระเกตุ",
+      "thewada_pracham_roek": "พระอัศวิน แพทย์ประจำสวรรค์",
+      "dao_bon_thongfa": "ดาว β และ γ แกะ"
+    },
+    {
+      "lamdap": 2,
+      "chue_roek": "ภรณี",
+      "mawd_roek": "มหัทธโน",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "13° 20′ – 26°40′ ราศีเมษ ทั้งสี่บาทสถิตราศีเมษ",
+      "phra_khro_phu_raksa": "พระศุกร์",
+      "thewada_pracham_roek": "โยนี องค์กำเนิดหญิง",
+      "dao_bon_thongfa": "35, 39, และ 41 แกะ"
+    },
+    {
+      "lamdap": 3,
+      "chue_roek": "กัตติกา หรือ กฤติกา",
+      "mawd_roek": "โจโร",
+      "praphet_roek": "ฉินทฤกษ์",
+      "ana_khet": "26°40′ ราศีเมษ – 10° ราศีพฤษภ บาทแรกสถิตราศีเมษ สามบาทหลังสถิตราศีพฤษภ",
+      "phra_khro_phu_raksa": "พระอาทิตย์",
+      "thewada_pracham_roek": "พระเพลิง",
+      "dao_bon_thongfa": "ดาวลูกไก่"
+    },
+    {
+      "lamdap": 4,
+      "chue_roek": "โรหิณี",
+      "mawd_roek": "ภูมิปาโล",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "10° – 23°20′ ราศีพฤษภ ทั้งสี่บาทสถิตราศีพฤษภ",
+      "phra_khro_phu_raksa": "พระจันทร์",
+      "thewada_pracham_roek": "พระประชาบดี พระพรหมในฤคเวท",
+      "dao_bon_thongfa": "ดาวอัลดีบาแรน"
+    },
+    {
+      "lamdap": 5,
+      "chue_roek": "มิคสิระ หรือ มฤคศิระ",
+      "mawd_roek": "เทศาตรี",
+      "praphet_roek": "พินทุฤกษ์",
+      "ana_khet": "23° 20′ ราศีพฤษภ – 6° 40′ ราศีมิถุน สองบาทสถิตราศีพฤษภ อีกสองบาทสถิตราศีมิถุน",
+      "phra_khro_phu_raksa": "พระอังคาร",
+      "thewada_pracham_roek": "พระโสม หรือ พระจันทร์",
+      "dao_bon_thongfa": "λ และ φ นายพราน"
+    },
+    {
+      "lamdap": 6,
+      "chue_roek": "อาทรา",
+      "mawd_roek": "เทวี",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "6° 40′ – 20° ราศิมิถุน ทั้งสี่บาทสถิตราศีมิถุน",
+      "phra_khro_phu_raksa": "พระราหู",
+      "thewada_pracham_roek": "พระรุทร์ ปางดุร้ายของพระศิวะ",
+      "dao_bon_thongfa": "ดาวบีเทลจูส"
+    },
+    {
+      "lamdap": 7,
+      "chue_roek": "ปุนัพสุ",
+      "mawd_roek": "เพชฌฆาต",
+      "praphet_roek": "ฉินทฤกษ์",
+      "ana_khet": "20° ราศีมิถุน – 3°20′ ราศีกรกฏ สามบาทแรกสถิตราศีมิถุน บาทหลังสถิตราศีกรกฏ",
+      "phra_khro_phu_raksa": "พระพฤหัสบดี",
+      "thewada_pracham_roek": "พระอทิติ",
+      "dao_bon_thongfa": "ดาวคาสเตอร์ และ ดาวพอลลักซ์"
+    },
+    {
+      "lamdap": 8,
+      "chue_roek": "ปุสสะ หรือ ปุสยะ หรือ ปุษยะ",
+      "mawd_roek": "ราชา",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "3° 20′ – 16° 40′ ราศีกรกฏ ทั้งสี่บาทสถิตราศีกรกฏ",
+      "phra_khro_phu_raksa": "พระเสาร์",
+      "thewada_pracham_roek": "พระพฤหัสบดี ครูของเทพเจ้าทั้งปวง",
+      "dao_bon_thongfa": "γ, δ, θ ปู"
+    },
+    {
+      "lamdap": 9,
+      "chue_roek": "อาสเลสา หรือ อาษเลศา",
+      "mawd_roek": "สมโณ",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "16° 40′ – 30° ราศีกรกฏ ทั้งสี่บาทสถิตราศีกรกฏ",
+      "phra_khro_phu_raksa": "พระพุธ",
+      "thewada_pracham_roek": "นาค",
+      "dao_bon_thongfa": "δ, η, ρ และ σ งู"
+    },
+    {
+      "lamdap": 10,
+      "chue_roek": "มาฆะ",
+      "mawd_roek": "ทลิทโท",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "0° – 13°20′ ราศีสิงห์ ทั้งสี่บาทสถิตราศีสิงห์",
+      "phra_khro_phu_raksa": "พระเกตุ",
+      "thewada_pracham_roek": "ปิตร์ วิญญาณผู้มรณะ",
+      "dao_bon_thongfa": "ดาวหัวใจสิงห์"
+    },
+    {
+      "lamdap": 11,
+      "chue_roek": "บูรพผลคุณี",
+      "mawd_roek": "มหัทธโน",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "13° 20′ – 26°40′ ราศีสิงห์ ทั้งสี่บาทสถิตราศีสิงห์",
+      "phra_khro_phu_raksa": "พระศุกร์",
+      "thewada_pracham_roek": "พระภัค เทพแห่งโชคลาภ",
+      "dao_bon_thongfa": "δ และ θ สิงโต"
+    },
+    {
+      "lamdap": 12,
+      "chue_roek": "อุตรผลคุณี",
+      "mawd_roek": "โจโร",
+      "praphet_roek": "ฉินทฤกษ์",
+      "ana_khet": "26°40′ ราศีสิงห์ – 10° ราศีกันย์ บาทแรกสถิตราศีสิงห์ สามบาทหลังสถิตราศีกันย์",
+      "phra_khro_phu_raksa": "พระอาทิตย์",
+      "thewada_pracham_roek": "พระอารยมัน เทพแห่งความช่วยเหลือ",
+      "dao_bon_thongfa": "ดาวหางสิงห์"
+    },
+    {
+      "lamdap": 13,
+      "chue_roek": "หัตถะ หรือ หัสตะ",
+      "mawd_roek": "ภูมิปาโล",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "10° – 23°20′ ราศีกันย์ ทั้งสี่บาทสถิตราศีกันย์",
+      "phra_khro_phu_raksa": "พระจันทร์",
+      "thewada_pracham_roek": "พระสาวิตร์ (พระอาทิตย์)",
+      "dao_bon_thongfa": "α, β, γ, δ และ ε นกกา"
+    },
+    {
+      "lamdap": 14,
+      "chue_roek": "จิตรา",
+      "mawd_roek": "เทศาตรี",
+      "praphet_roek": "พินทุฤกษ์",
+      "ana_khet": "23° 20′ ราศีกันย์ – 6° 40′ ราศีตุลย์ สองบาทสถิตราศีกันย์ อีกสองบาทสถิตราศีตุลย์",
+      "phra_khro_phu_raksa": "พระอังคาร",
+      "thewada_pracham_roek": "พระวิศวกรรม เทพเจ้าแห่งการสร้างสรรค์",
+      "dao_bon_thongfa": "ดาวสไปกา"
+    },
+    {
+      "lamdap": 15,
+      "chue_roek": "สวาติ",
+      "mawd_roek": "เทวี",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "6° 40′ – 20° ราศีตุลย์ ทั้งสี่บาทสถิตราศีตุลย์",
+      "phra_khro_phu_raksa": "พระราหู",
+      "thewada_pracham_roek": "พระพาย เทพเจ้าแห่งลม",
+      "dao_bon_thongfa": "ดาวดวงแก้ว"
+    },
+    {
+      "lamdap": 16,
+      "chue_roek": "วิสาขะ",
+      "mawd_roek": "เพชฌฆาต",
+      "praphet_roek": "ฉินทฤกษ์",
+      "ana_khet": "20° ราศีตุลย์ – 3°20′ ราศีพิจิก สามบาทแรกสถิตราศีตุลย์ บาทหลังสถิตราศีพิจิก",
+      "phra_khro_phu_raksa": "พระพฤหัสบดี",
+      "thewada_pracham_roek": "พระอินทร์ กษัตริย์แห่งสวรรค์ ร่วมกับพระเพลิง",
+      "dao_bon_thongfa": "α, β, γ และ ι คันชั่ง"
+    },
+    {
+      "lamdap": 17,
+      "chue_roek": "อนุราธะ หรือ อนุราช",
+      "mawd_roek": "ราชา",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "3° 20′ – 16° 40′ ราศีพิจิก ทั้งสี่บาทสถิตราศีพิจิก",
+      "phra_khro_phu_raksa": "พระเสาร์",
+      "thewada_pracham_roek": "พระมิตร เทพเจ้าแห่งสัญญา",
+      "dao_bon_thongfa": "β, δ และ π แมงป่อง"
+    },
+    {
+      "lamdap": 18,
+      "chue_roek": "เชษฐะ",
+      "mawd_roek": "สมโณ",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "16° 40′ – 30° ราศีพิจิก ทั้งสี่บาทสถิตราศีพิจิก",
+      "phra_khro_phu_raksa": "พระพุธ",
+      "thewada_pracham_roek": "พระอินทร์",
+      "dao_bon_thongfa": "α, σ และ τ แมงป่อง"
+    },
+    {
+      "lamdap": 19,
+      "chue_roek": "มูละ",
+      "mawd_roek": "ทลิทโท",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "0° – 13°20′ ราศีธนู ทั้งสี่บาทสถิตราศีธนู",
+      "phra_khro_phu_raksa": "พระเกตุ",
+      "thewada_pracham_roek": "พระนิรฤต หรือ พระยม เทพเจ้าแห่งความตาย",
+      "dao_bon_thongfa": "ζ, η, θ, ι, κ และ λ แมงป่อง"
+    },
+    {
+      "lamdap": 20,
+      "chue_roek": "บูรพาษาฒ หรือ บูรพาสาฬหะ",
+      "mawd_roek": "มหัทธโน",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "13° 20′ – 26°40′ ราศีธนู ทั้งสี่บาทสถิตราศีธนู",
+      "phra_khro_phu_raksa": "พระศุกร์",
+      "thewada_pracham_roek": "พระอาปะ เทพเจ้าแห่งน้ำ",
+      "dao_bon_thongfa": "δ และ ε คนยิงธนู"
+    },
+    {
+      "lamdap": 21,
+      "chue_roek": "อุตราษาฒ หรือ อุตราสาฬหะ",
+      "mawd_roek": "โจโร",
+      "praphet_roek": "ฉินทฤกษ์",
+      "ana_khet": "26°40′ ราศีธนู – 10° ราศีมังกร บาทแรกสถิตราศีธนู สามบาทหลังสถิตราศีมังกร",
+      "phra_khro_phu_raksa": "พระอาทิตย์",
+      "thewada_pracham_roek": "พระวิศวเทพ",
+      "dao_bon_thongfa": "ζ และ σ คนยิงธนู"
+    },
+    {
+      "lamdap": "",
+      "chue_roek": "อภิชิต",
+      "mawd_roek": "",
+      "praphet_roek": "",
+      "ana_khet": "",
+      "phra_khro_phu_raksa": "",
+      "thewada_pracham_roek": "พระพรหม",
+      "dao_bon_thongfa": "α และ σ พิณ"
+    },
+    {
+      "lamdap": 22,
+      "chue_roek": "สาวนะ หรือ ศราวณะ",
+      "mawd_roek": "ภูมิปาโล",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "10° – 23°20′ ราศีมังกร ทั้งสี่บาทสถิตราศีมังกร",
+      "phra_khro_phu_raksa": "พระจันทร์",
+      "thewada_pracham_roek": "พระวิษณุ หรือพระนารายณ์ เทพเจ้าผู้รักษา",
+      "dao_bon_thongfa": "α, β, และ γ นกอินทรี"
+    },
+    {
+      "lamdap": 23,
+      "chue_roek": "ธนิษฐะ",
+      "mawd_roek": "เทศาตรี",
+      "praphet_roek": "พินทุฤกษ์",
+      "ana_khet": "23° 20′ ราศีมังกร – 6° 40′ ราศีกุมภ์ สองบาทสถิตราศีมังกร อีกสองบาทสถิตราศีกุมภ์",
+      "phra_khro_phu_raksa": "พระอังคาร",
+      "thewada_pracham_roek": "พระวสุ เทพเจ้าแห่งลมและไฟ",
+      "dao_bon_thongfa": "α, β, γ และ δ โลมา"
+    },
+    {
+      "lamdap": 24,
+      "chue_roek": "สติภิสัช หรือ ศตภิษัช",
+      "mawd_roek": "เทวี",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "6° 40′ – 20° ราศีกุมภ์ ทั้งสี่บาทสถิตราศีกุมภ์",
+      "phra_khro_phu_raksa": "พระราหู",
+      "thewada_pracham_roek": "พระพิรุณ เทพเจ้าแห่งฝน",
+      "dao_bon_thongfa": "λ คนแบกหม้อน้ำ"
+    },
+    {
+      "lamdap": 25,
+      "chue_roek": "บูรพภัทรบท",
+      "mawd_roek": "เพชฌฆาต",
+      "praphet_roek": "ฉินทฤกษ์",
+      "ana_khet": "20° ราศีกุมภ์ – 3°20′ ราศีมีน สามบาทแรกสถิตราศีกุมภ์ บาทหลังสถิตราศีมีน",
+      "phra_khro_phu_raksa": "พระพฤหัสบดี",
+      "thewada_pracham_roek": "พระเอกบาท ปางหนึ่งของ พระศิวะ",
+      "dao_bon_thongfa": "α และ β ม้าบิน"
+    },
+    {
+      "lamdap": 26,
+      "chue_roek": "อุตรภัทรบท",
+      "mawd_roek": "ราชา",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "3° 20′ – 16° 40′ ราศีมีน ทั้งสี่บาทสถิตราศีมีน",
+      "phra_khro_phu_raksa": "พระเสาร์",
+      "thewada_pracham_roek": "พระอหิรพุทธญ์ เทพแห่งนาค",
+      "dao_bon_thongfa": "γ ม้าบิน และ α อันโดรเมดา"
+    },
+    {
+      "lamdap": 27,
+      "chue_roek": "เรวดี",
+      "mawd_roek": "สมโณ",
+      "praphet_roek": "บูรณฤกษ์",
+      "ana_khet": "16° 40′ – 30° ราศีมีน ทั้งสี่บาทสถิตราศีมีน",
+      "phra_khro_phu_raksa": "พระพุธ",
+      "thewada_pracham_roek": "พระปุสัน เทพเจ้าแห่งการพบปะ",
+      "dao_bon_thongfa": "ζ ปลา"
+    }
+  ],
+  "meta": {
+    "title": "ดาวนักขัตฤกษ์ 27 ฤกษ์ในโหราศาสตร์ไทย - ดาวน์โหลดฟรี",
+    "description": "รายชื่อดาวนักขัตฤกษ์ (27 ฤกษ์ และอภิชิต) ที่ใช้ในการหาฤกษ์ยามตามโหราศาสตร์ไทย พร้อมหมวดฤกษ์ ประเภทฤกษ์ อาณาเขตในจักรราศี พระเคราะห์ผู้รักษาฤกษ์ เทวดาประจำฤกษ์ และดาวบนท้องฟ้า มีทั้งหมด 28 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "ดาวนักขัตฤกษ์ 27 ฤกษ์ในโหราศาสตร์ไทย | ListBase",
+    "seo_description": "ดาวน์โหลด ดาวนักขัตฤกษ์ 27 ฤกษ์ในโหราศาสตร์ไทย — 28 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 28 รายการ / 8 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://th.wikipedia.org/wiki/ดาวนักขัตฤกษ์"
+    ]
+  }
+}
