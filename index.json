@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-03T02:24:43.933Z",
-  "total_datasets": 852,
-  "total_records": 305117,
+  "generated": "2026-12-04T02:22:10.535Z",
+  "total_datasets": 853,
+  "total_records": 305169,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -2234,6 +2234,30 @@
         "xlsx": {
           "name": "th-ahan-thai-phuen-thin_TH.xlsx",
           "size": 25663
+        }
+      }
+    },
+    {
+      "id": "th-kaeng-thai-tam-phak",
+      "name": "แกงไทยจำแนกตามภาค",
+      "category": "food",
+      "record_count": 52,
+      "columns": [
+        "chue_kaeng",
+        "klum",
+        "rai_la_iat"
+      ],
+      "source": "https://th.wikipedia.org/wiki/แกง",
+      "updated": "2026-12",
+      "size": 26611,
+      "files": {
+        "csv": {
+          "name": "th-kaeng-thai-tam-phak_TH.csv",
+          "size": 20746
+        },
+        "xlsx": {
+          "name": "th-kaeng-thai-tam-phak_TH.xlsx",
+          "size": 11165
         }
       }
     },
