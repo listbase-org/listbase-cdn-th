@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-04T02:22:20.240Z",
-  "total_datasets": 854,
-  "total_records": 305184,
+  "generated": "2026-12-04T02:22:32.881Z",
+  "total_datasets": 855,
+  "total_records": 305213,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -898,6 +898,34 @@
         "xlsx": {
           "name": "th-state-enterprises_TH.xlsx",
           "size": 9808
+        }
+      }
+    },
+    {
+      "id": "th-thanakhan-thi-pid-kitchakan",
+      "name": "ธนาคารพาณิชย์ที่ปิดกิจการหรือเลิกดำเนินการในประเทศไทย",
+      "category": "economy",
+      "record_count": 29,
+      "columns": [
+        "rahat_thanakhan",
+        "thanakhan",
+        "kotang_pho_so",
+        "pid_kitchakan_pho_so",
+        "praphet",
+        "mai_het",
+        "swift_code"
+      ],
+      "source": "https://th.wikipedia.org/wiki/ธนาคารในประเทศไทย",
+      "updated": "2026-12",
+      "size": 20233,
+      "files": {
+        "csv": {
+          "name": "th-thanakhan-thi-pid-kitchakan_TH.csv",
+          "size": 11900
+        },
+        "xlsx": {
+          "name": "th-thanakhan-thi-pid-kitchakan_TH.xlsx",
+          "size": 9623
         }
       }
     },
