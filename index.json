@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-04T02:22:10.535Z",
-  "total_datasets": 853,
-  "total_records": 305169,
+  "generated": "2026-12-04T02:22:20.240Z",
+  "total_datasets": 854,
+  "total_records": 305184,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -1006,6 +1006,31 @@
         "xlsx": {
           "name": "rajamangala-universities_TH.xlsx",
           "size": 7478
+        }
+      }
+    },
+    {
+      "id": "th-khana-witsawakam-kao-kae",
+      "name": "คณะวิศวกรรมศาสตร์ที่เก่าแก่ที่สุดในประเทศไทย",
+      "category": "education",
+      "record_count": 15,
+      "columns": [
+        "khana",
+        "wan_kotang",
+        "pi_kotang_pho_so",
+        "mai_het"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายชื่อคณะวิศวกรรมศาสตร์ในประเทศไทย",
+      "updated": "2026-12",
+      "size": 11943,
+      "files": {
+        "csv": {
+          "name": "th-khana-witsawakam-kao-kae_TH.csv",
+          "size": 7602
+        },
+        "xlsx": {
+          "name": "th-khana-witsawakam-kao-kae_TH.xlsx",
+          "size": 8184
         }
       }
     },
