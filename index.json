@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-05T02:24:04.107Z",
-  "total_datasets": 856,
-  "total_records": 305290,
+  "generated": "2026-12-05T02:24:13.165Z",
+  "total_datasets": 857,
+  "total_records": 305317,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -1523,6 +1523,42 @@
         "xlsx": {
           "name": "th-khet-raksa-phan-sat-pa_TH.xlsx",
           "size": 10503
+        }
+      }
+    },
+    {
+      "id": "th-nuea-thi-pa-mai-prathet-thai-2516-2566",
+      "name": "เนื้อที่ป่าไม้ของประเทศไทยจำแนกตามภาค พ.ศ. 2516–2566",
+      "category": "environment",
+      "record_count": 27,
+      "columns": [
+        "pi",
+        "phak_nuea_rai",
+        "phak_nuea_roila",
+        "phak_isan_rai",
+        "phak_isan_roila",
+        "phak_tawan_ok_rai",
+        "phak_tawan_ok_roila",
+        "phak_klang_rai",
+        "phak_klang_roila",
+        "phak_tawan_tok_rai",
+        "phak_tawan_tok_roila",
+        "phak_tai_rai",
+        "phak_tai_roila",
+        "ruam_rai",
+        "ruam_roila"
+      ],
+      "source": "https://data.go.th/dataset/gdpublish-https-www-forest-go-th-land",
+      "updated": "2026-12",
+      "size": 17842,
+      "files": {
+        "csv": {
+          "name": "th-nuea-thi-pa-mai-prathet-thai-2516-2566_TH.csv",
+          "size": 4073
+        },
+        "xlsx": {
+          "name": "th-nuea-thi-pa-mai-prathet-thai-2516-2566_TH.xlsx",
+          "size": 9825
         }
       }
     },
