@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-04T02:22:32.881Z",
-  "total_datasets": 855,
-  "total_records": 305213,
+  "generated": "2026-12-05T02:24:04.107Z",
+  "total_datasets": 856,
+  "total_records": 305290,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -1523,6 +1523,43 @@
         "xlsx": {
           "name": "th-khet-raksa-phan-sat-pa_TH.xlsx",
           "size": 10503
+        }
+      }
+    },
+    {
+      "id": "th-nuea-thi-pa-mai-rai-changwat-2556-2567",
+      "name": "เนื้อที่ป่าไม้รายจังหวัด พ.ศ. 2556–2567",
+      "category": "environment",
+      "record_count": 77,
+      "columns": [
+        "changwat",
+        "phak",
+        "nuea_thi_pa_2556_rai",
+        "nuea_thi_pa_2557_rai",
+        "nuea_thi_pa_2558_rai",
+        "nuea_thi_pa_2559_rai",
+        "nuea_thi_pa_2560_rai",
+        "nuea_thi_pa_2561_rai",
+        "nuea_thi_pa_2562_rai",
+        "nuea_thi_pa_2563_rai",
+        "nuea_thi_pa_2564_rai",
+        "nuea_thi_pa_2565_rai",
+        "nuea_thi_pa_2566_rai",
+        "nuea_thi_pa_2567_rai",
+        "nuea_thi_changwat_rai",
+        "roi_la_pa_2567"
+      ],
+      "source": "https://data.go.th/dataset/gdpublish-https-www-forest-go-th-land",
+      "updated": "2026-12",
+      "size": 55728,
+      "files": {
+        "csv": {
+          "name": "th-nuea-thi-pa-mai-rai-changwat-2556-2567_TH.csv",
+          "size": 17490
+        },
+        "xlsx": {
+          "name": "th-nuea-thi-pa-mai-rai-changwat-2556-2567_TH.xlsx",
+          "size": 16675
         }
       }
     },
