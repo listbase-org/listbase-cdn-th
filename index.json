@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-05T02:24:13.165Z",
-  "total_datasets": 857,
-  "total_records": 305317,
+  "generated": "2026-12-05T02:24:23.018Z",
+  "total_datasets": 858,
+  "total_records": 311639,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -2517,6 +2517,34 @@
         "xlsx": {
           "name": "th-sinkha-gi-ahan-lae-kaset_TH.xlsx",
           "size": 26116
+        }
+      }
+    },
+    {
+      "id": "th-sinkha-otop-prapet-ahan-rai-changwat",
+      "name": "สินค้า OTOP ประเภทอาหาร จำแนกตามจังหวัดและอำเภอ",
+      "category": "food",
+      "record_count": 6322,
+      "columns": [
+        "sinkha_otop",
+        "changwat",
+        "amphoe",
+        "ongkon_pokkhrong_suan_thongthin",
+        "sathan_thi_chamnai",
+        "latitude",
+        "longitude"
+      ],
+      "source": "https://data.go.th/dataset/otopfood",
+      "updated": "2026-12",
+      "size": 2775483,
+      "files": {
+        "csv": {
+          "name": "th-sinkha-otop-prapet-ahan-rai-changwat_TH.csv",
+          "size": 1640192
+        },
+        "xlsx": {
+          "name": "th-sinkha-otop-prapet-ahan-rai-changwat_TH.xlsx",
+          "size": 335452
         }
       }
     },
