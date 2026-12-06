@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-05T02:24:23.018Z",
-  "total_datasets": 858,
-  "total_records": 311639,
+  "generated": "2026-12-06T02:28:33.340Z",
+  "total_datasets": 859,
+  "total_records": 311716,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -8608,6 +8608,33 @@
         "xlsx": {
           "name": "thailand-regions_TH.xlsx",
           "size": 7672
+        }
+      }
+    },
+    {
+      "id": "th-chit-wakkhin-hpv-rai-changwat-2567-2568",
+      "name": "ผลการฉีดวัคซีนป้องกันเชื้อไวรัส HPV สะสมรายจังหวัด (ก.ย. 2567–ส.ค. 2568)",
+      "category": "health",
+      "record_count": 77,
+      "columns": [
+        "khet_sukkhaphap",
+        "changwat",
+        "pao_mai_sasom",
+        "chit_sasom",
+        "roiyla_khwam_khrop_khlum",
+        "chit_duean_singhakhom"
+      ],
+      "source": "https://data.go.th/dataset/gdpublish-ddc-dddc-68-01",
+      "updated": "2026-12",
+      "size": 23580,
+      "files": {
+        "csv": {
+          "name": "th-chit-wakkhin-hpv-rai-changwat-2567-2568_TH.csv",
+          "size": 7487
+        },
+        "xlsx": {
+          "name": "th-chit-wakkhin-hpv-rai-changwat-2567-2568_TH.xlsx",
+          "size": 10313
         }
       }
     },

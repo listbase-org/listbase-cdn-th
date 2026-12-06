@@ -1,0 +1,672 @@
+{
+  "id": "th-chit-wakkhin-hpv-rai-changwat-2567-2568",
+  "name": "ผลการฉีดวัคซีนป้องกันเชื้อไวรัส HPV สะสมรายจังหวัด (ก.ย. 2567–ส.ค. 2568)",
+  "title": "ผลการฉีดวัคซีนป้องกันเชื้อไวรัส HPV สะสมรายจังหวัด (ก.ย. 2567–ส.ค. 2568)",
+  "description": "ผลการฉีดวัคซีนป้องกันการติดเชื้อไวรัสเอชพีวี (HPV) จำแนกรายจังหวัดและเขตสุขภาพ: เป้าหมายสะสม ยอดฉีดสะสมตั้งแต่เดือนกันยายน 2567 ถึงสิงหาคม 2568 ร้อยละความครอบคลุม (คำนวณจากยอดฉีด/เป้าหมาย) และยอดฉีดในเดือนสิงหาคม 2568 ข้อมูลจากกรมควบคุมโรค",
+  "category": "health",
+  "source": "https://data.go.th/dataset/gdpublish-ddc-dddc-68-01",
+  "source_url": "https://data.go.th/dataset/gdpublish-ddc-dddc-68-01",
+  "updated": "2026-12",
+  "record_count": 77,
+  "columns": [
+    {
+      "key": "khet_sukkhaphap",
+      "label": "Khet Sukkhaphap",
+      "type": "string"
+    },
+    {
+      "key": "changwat",
+      "label": "Changwat",
+      "type": "string"
+    },
+    {
+      "key": "pao_mai_sasom",
+      "label": "Pao Mai Sasom",
+      "type": "number"
+    },
+    {
+      "key": "chit_sasom",
+      "label": "Chit Sasom",
+      "type": "number"
+    },
+    {
+      "key": "roiyla_khwam_khrop_khlum",
+      "label": "Roiyla Khwam Khrop Khlum",
+      "type": "number"
+    },
+    {
+      "key": "chit_duean_singhakhom",
+      "label": "Chit Duean Singhakhom",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 1",
+      "changwat": "น่าน",
+      "pao_mai_sasom": 11270,
+      "chit_sasom": 4965,
+      "roiyla_khwam_khrop_khlum": 44.06,
+      "chit_duean_singhakhom": 125
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 1",
+      "changwat": "พะเยา",
+      "pao_mai_sasom": 7461,
+      "chit_sasom": 5402,
+      "roiyla_khwam_khrop_khlum": 72.4,
+      "chit_duean_singhakhom": 254
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 1",
+      "changwat": "ลำปาง",
+      "pao_mai_sasom": 13851,
+      "chit_sasom": 9512,
+      "roiyla_khwam_khrop_khlum": 68.67,
+      "chit_duean_singhakhom": 59
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 1",
+      "changwat": "ลำพูน",
+      "pao_mai_sasom": 5910,
+      "chit_sasom": 3399,
+      "roiyla_khwam_khrop_khlum": 57.51,
+      "chit_duean_singhakhom": 144
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 1",
+      "changwat": "เชียงราย",
+      "pao_mai_sasom": 29549,
+      "chit_sasom": 12588,
+      "roiyla_khwam_khrop_khlum": 42.6,
+      "chit_duean_singhakhom": 814
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 1",
+      "changwat": "เชียงใหม่",
+      "pao_mai_sasom": 35429,
+      "chit_sasom": 13559,
+      "roiyla_khwam_khrop_khlum": 38.27,
+      "chit_duean_singhakhom": 1019
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 1",
+      "changwat": "แพร่",
+      "pao_mai_sasom": 6384,
+      "chit_sasom": 4368,
+      "roiyla_khwam_khrop_khlum": 68.42,
+      "chit_duean_singhakhom": 61
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 1",
+      "changwat": "แม่ฮ่องสอน",
+      "pao_mai_sasom": 8226,
+      "chit_sasom": 3645,
+      "roiyla_khwam_khrop_khlum": 44.31,
+      "chit_duean_singhakhom": 295
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 2",
+      "changwat": "ตาก",
+      "pao_mai_sasom": 20338,
+      "chit_sasom": 5175,
+      "roiyla_khwam_khrop_khlum": 25.44,
+      "chit_duean_singhakhom": 322
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 2",
+      "changwat": "พิษณุโลก",
+      "pao_mai_sasom": 16982,
+      "chit_sasom": 15454,
+      "roiyla_khwam_khrop_khlum": 91,
+      "chit_duean_singhakhom": 497
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 2",
+      "changwat": "สุโขทัย",
+      "pao_mai_sasom": 10800,
+      "chit_sasom": 8697,
+      "roiyla_khwam_khrop_khlum": 80.53,
+      "chit_duean_singhakhom": 101
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 2",
+      "changwat": "อุตรดิตถ์",
+      "pao_mai_sasom": 8767,
+      "chit_sasom": 7856,
+      "roiyla_khwam_khrop_khlum": 89.61,
+      "chit_duean_singhakhom": 257
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 2",
+      "changwat": "เพชรบูรณ์",
+      "pao_mai_sasom": 18696,
+      "chit_sasom": 17036,
+      "roiyla_khwam_khrop_khlum": 91.12,
+      "chit_duean_singhakhom": 347
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 3",
+      "changwat": "กำแพงเพชร",
+      "pao_mai_sasom": 17694,
+      "chit_sasom": 8779,
+      "roiyla_khwam_khrop_khlum": 49.62,
+      "chit_duean_singhakhom": 35
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 3",
+      "changwat": "ชัยนาท",
+      "pao_mai_sasom": 7825,
+      "chit_sasom": 3940,
+      "roiyla_khwam_khrop_khlum": 50.35,
+      "chit_duean_singhakhom": 6
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 3",
+      "changwat": "นครสวรรค์",
+      "pao_mai_sasom": 20547,
+      "chit_sasom": 10565,
+      "roiyla_khwam_khrop_khlum": 51.42,
+      "chit_duean_singhakhom": 88
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 3",
+      "changwat": "พิจิตร",
+      "pao_mai_sasom": 11028,
+      "chit_sasom": 7410,
+      "roiyla_khwam_khrop_khlum": 67.19,
+      "chit_duean_singhakhom": 38
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 3",
+      "changwat": "อุทัยธานี",
+      "pao_mai_sasom": 8008,
+      "chit_sasom": 6290,
+      "roiyla_khwam_khrop_khlum": 78.55,
+      "chit_duean_singhakhom": 31
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 4",
+      "changwat": "นครนายก",
+      "pao_mai_sasom": 5085,
+      "chit_sasom": 1228,
+      "roiyla_khwam_khrop_khlum": 24.15,
+      "chit_duean_singhakhom": 6
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 4",
+      "changwat": "นนทบุรี",
+      "pao_mai_sasom": 21490,
+      "chit_sasom": 5338,
+      "roiyla_khwam_khrop_khlum": 24.84,
+      "chit_duean_singhakhom": 1205
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 4",
+      "changwat": "ปทุมธานี",
+      "pao_mai_sasom": 22777,
+      "chit_sasom": 11386,
+      "roiyla_khwam_khrop_khlum": 49.99,
+      "chit_duean_singhakhom": 452
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 4",
+      "changwat": "พระนครศรีอยุธยา",
+      "pao_mai_sasom": 13777,
+      "chit_sasom": 6363,
+      "roiyla_khwam_khrop_khlum": 46.19,
+      "chit_duean_singhakhom": 86
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 4",
+      "changwat": "ลพบุรี",
+      "pao_mai_sasom": 15795,
+      "chit_sasom": 6103,
+      "roiyla_khwam_khrop_khlum": 38.64,
+      "chit_duean_singhakhom": 23
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 4",
+      "changwat": "สระบุรี",
+      "pao_mai_sasom": 13277,
+      "chit_sasom": 7619,
+      "roiyla_khwam_khrop_khlum": 57.38,
+      "chit_duean_singhakhom": 152
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 4",
+      "changwat": "สิงห์บุรี",
+      "pao_mai_sasom": 4191,
+      "chit_sasom": 2341,
+      "roiyla_khwam_khrop_khlum": 55.86,
+      "chit_duean_singhakhom": 21
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 4",
+      "changwat": "อ่างทอง",
+      "pao_mai_sasom": 4747,
+      "chit_sasom": 2309,
+      "roiyla_khwam_khrop_khlum": 48.64,
+      "chit_duean_singhakhom": 47
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 5",
+      "changwat": "กาญจนบุรี",
+      "pao_mai_sasom": 21880,
+      "chit_sasom": 9905,
+      "roiyla_khwam_khrop_khlum": 45.27,
+      "chit_duean_singhakhom": 452
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 5",
+      "changwat": "นครปฐม",
+      "pao_mai_sasom": 23005,
+      "chit_sasom": 18978,
+      "roiyla_khwam_khrop_khlum": 82.5,
+      "chit_duean_singhakhom": 387
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 5",
+      "changwat": "ประจวบคีรีขันธ์",
+      "pao_mai_sasom": 14868,
+      "chit_sasom": 5225,
+      "roiyla_khwam_khrop_khlum": 35.14,
+      "chit_duean_singhakhom": 391
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 5",
+      "changwat": "ราชบุรี",
+      "pao_mai_sasom": 20992,
+      "chit_sasom": 7205,
+      "roiyla_khwam_khrop_khlum": 34.32,
+      "chit_duean_singhakhom": 418
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 5",
+      "changwat": "สมุทรสงคราม",
+      "pao_mai_sasom": 3386,
+      "chit_sasom": 2042,
+      "roiyla_khwam_khrop_khlum": 60.31,
+      "chit_duean_singhakhom": 35
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 5",
+      "changwat": "สมุทรสาคร",
+      "pao_mai_sasom": 11121,
+      "chit_sasom": 6331,
+      "roiyla_khwam_khrop_khlum": 56.93,
+      "chit_duean_singhakhom": 349
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 5",
+      "changwat": "สุพรรณบุรี",
+      "pao_mai_sasom": 17955,
+      "chit_sasom": 10746,
+      "roiyla_khwam_khrop_khlum": 59.85,
+      "chit_duean_singhakhom": 24
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 5",
+      "changwat": "เพชรบุรี",
+      "pao_mai_sasom": 11965,
+      "chit_sasom": 7282,
+      "roiyla_khwam_khrop_khlum": 60.86,
+      "chit_duean_singhakhom": 283
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 6",
+      "changwat": "จันทบุรี",
+      "pao_mai_sasom": 20605,
+      "chit_sasom": 3277,
+      "roiyla_khwam_khrop_khlum": 15.9,
+      "chit_duean_singhakhom": 115
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 6",
+      "changwat": "ฉะเชิงเทรา",
+      "pao_mai_sasom": 15563,
+      "chit_sasom": 7197,
+      "roiyla_khwam_khrop_khlum": 46.24,
+      "chit_duean_singhakhom": 52
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 6",
+      "changwat": "ชลบุรี",
+      "pao_mai_sasom": 40094,
+      "chit_sasom": 26230,
+      "roiyla_khwam_khrop_khlum": 65.42,
+      "chit_duean_singhakhom": 405
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 6",
+      "changwat": "ตราด",
+      "pao_mai_sasom": 4462,
+      "chit_sasom": 3226,
+      "roiyla_khwam_khrop_khlum": 72.3,
+      "chit_duean_singhakhom": 49
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 6",
+      "changwat": "ปราจีนบุรี",
+      "pao_mai_sasom": 8263,
+      "chit_sasom": 7082,
+      "roiyla_khwam_khrop_khlum": 85.71,
+      "chit_duean_singhakhom": 26
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 6",
+      "changwat": "ระยอง",
+      "pao_mai_sasom": 21298,
+      "chit_sasom": 12443,
+      "roiyla_khwam_khrop_khlum": 58.42,
+      "chit_duean_singhakhom": 774
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 6",
+      "changwat": "สมุทรปราการ",
+      "pao_mai_sasom": 27192,
+      "chit_sasom": 11339,
+      "roiyla_khwam_khrop_khlum": 41.7,
+      "chit_duean_singhakhom": 699
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 6",
+      "changwat": "สระแก้ว",
+      "pao_mai_sasom": 17689,
+      "chit_sasom": 10048,
+      "roiyla_khwam_khrop_khlum": 56.8,
+      "chit_duean_singhakhom": 73
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 7",
+      "changwat": "กาฬสินธุ์",
+      "pao_mai_sasom": 21918,
+      "chit_sasom": 19194,
+      "roiyla_khwam_khrop_khlum": 87.57,
+      "chit_duean_singhakhom": 724
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 7",
+      "changwat": "ขอนแก่น",
+      "pao_mai_sasom": 39767,
+      "chit_sasom": 28247,
+      "roiyla_khwam_khrop_khlum": 71.03,
+      "chit_duean_singhakhom": 3216
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 7",
+      "changwat": "มหาสารคาม",
+      "pao_mai_sasom": 21663,
+      "chit_sasom": 19592,
+      "roiyla_khwam_khrop_khlum": 90.44,
+      "chit_duean_singhakhom": 1346
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 7",
+      "changwat": "ร้อยเอ็ด",
+      "pao_mai_sasom": 26085,
+      "chit_sasom": 21230,
+      "roiyla_khwam_khrop_khlum": 81.39,
+      "chit_duean_singhakhom": 690
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 8",
+      "changwat": "นครพนม",
+      "pao_mai_sasom": 19858,
+      "chit_sasom": 13651,
+      "roiyla_khwam_khrop_khlum": 68.74,
+      "chit_duean_singhakhom": 447
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 8",
+      "changwat": "บึงกาฬ",
+      "pao_mai_sasom": 12298,
+      "chit_sasom": 7539,
+      "roiyla_khwam_khrop_khlum": 61.3,
+      "chit_duean_singhakhom": 74
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 8",
+      "changwat": "สกลนคร",
+      "pao_mai_sasom": 30145,
+      "chit_sasom": 22222,
+      "roiyla_khwam_khrop_khlum": 73.72,
+      "chit_duean_singhakhom": 372
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 8",
+      "changwat": "หนองคาย",
+      "pao_mai_sasom": 13199,
+      "chit_sasom": 7482,
+      "roiyla_khwam_khrop_khlum": 56.69,
+      "chit_duean_singhakhom": 208
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 8",
+      "changwat": "หนองบัวลำภู",
+      "pao_mai_sasom": 11533,
+      "chit_sasom": 7492,
+      "roiyla_khwam_khrop_khlum": 64.96,
+      "chit_duean_singhakhom": 76
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 8",
+      "changwat": "อุดรธานี",
+      "pao_mai_sasom": 40532,
+      "chit_sasom": 25901,
+      "roiyla_khwam_khrop_khlum": 63.9,
+      "chit_duean_singhakhom": 577
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 8",
+      "changwat": "เลย",
+      "pao_mai_sasom": 14441,
+      "chit_sasom": 9085,
+      "roiyla_khwam_khrop_khlum": 62.91,
+      "chit_duean_singhakhom": 89
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 9",
+      "changwat": "ชัยภูมิ",
+      "pao_mai_sasom": 22077,
+      "chit_sasom": 12992,
+      "roiyla_khwam_khrop_khlum": 58.85,
+      "chit_duean_singhakhom": 543
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 9",
+      "changwat": "นครราชสีมา",
+      "pao_mai_sasom": 37936,
+      "chit_sasom": 31787,
+      "roiyla_khwam_khrop_khlum": 83.79,
+      "chit_duean_singhakhom": 2699
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 9",
+      "changwat": "บุรีรัมย์",
+      "pao_mai_sasom": 29709,
+      "chit_sasom": 21940,
+      "roiyla_khwam_khrop_khlum": 73.85,
+      "chit_duean_singhakhom": 752
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 9",
+      "changwat": "สุรินทร์",
+      "pao_mai_sasom": 31173,
+      "chit_sasom": 20556,
+      "roiyla_khwam_khrop_khlum": 65.94,
+      "chit_duean_singhakhom": 814
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 10",
+      "changwat": "มุกดาหาร",
+      "pao_mai_sasom": 9092,
+      "chit_sasom": 5644,
+      "roiyla_khwam_khrop_khlum": 62.08,
+      "chit_duean_singhakhom": 150
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 10",
+      "changwat": "ยโสธร",
+      "pao_mai_sasom": 16002,
+      "chit_sasom": 8982,
+      "roiyla_khwam_khrop_khlum": 56.13,
+      "chit_duean_singhakhom": 43
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 10",
+      "changwat": "ศรีสะเกษ",
+      "pao_mai_sasom": 38447,
+      "chit_sasom": 23359,
+      "roiyla_khwam_khrop_khlum": 60.76,
+      "chit_duean_singhakhom": 644
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 10",
+      "changwat": "อำนาจเจริญ",
+      "pao_mai_sasom": 8518,
+      "chit_sasom": 4715,
+      "roiyla_khwam_khrop_khlum": 55.35,
+      "chit_duean_singhakhom": 123
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 10",
+      "changwat": "อุบลราชธานี",
+      "pao_mai_sasom": 48635,
+      "chit_sasom": 34152,
+      "roiyla_khwam_khrop_khlum": 70.22,
+      "chit_duean_singhakhom": 1216
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 11",
+      "changwat": "กระบี่",
+      "pao_mai_sasom": 16457,
+      "chit_sasom": 9685,
+      "roiyla_khwam_khrop_khlum": 58.85,
+      "chit_duean_singhakhom": 10
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 11",
+      "changwat": "ชุมพร",
+      "pao_mai_sasom": 14237,
+      "chit_sasom": 7959,
+      "roiyla_khwam_khrop_khlum": 55.9,
+      "chit_duean_singhakhom": 147
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 11",
+      "changwat": "นครศรีธรรมราช",
+      "pao_mai_sasom": 36969,
+      "chit_sasom": 25272,
+      "roiyla_khwam_khrop_khlum": 68.36,
+      "chit_duean_singhakhom": 1206
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 11",
+      "changwat": "พังงา",
+      "pao_mai_sasom": 6925,
+      "chit_sasom": 5084,
+      "roiyla_khwam_khrop_khlum": 73.42,
+      "chit_duean_singhakhom": 15
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 11",
+      "changwat": "ภูเก็ต",
+      "pao_mai_sasom": 9820,
+      "chit_sasom": 4549,
+      "roiyla_khwam_khrop_khlum": 46.32,
+      "chit_duean_singhakhom": 0
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 11",
+      "changwat": "ระนอง",
+      "pao_mai_sasom": 4566,
+      "chit_sasom": 2504,
+      "roiyla_khwam_khrop_khlum": 54.84,
+      "chit_duean_singhakhom": 125
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 11",
+      "changwat": "สุราษฎร์ธานี",
+      "pao_mai_sasom": 33312,
+      "chit_sasom": 16436,
+      "roiyla_khwam_khrop_khlum": 49.34,
+      "chit_duean_singhakhom": 674
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 12",
+      "changwat": "ตรัง",
+      "pao_mai_sasom": 19533,
+      "chit_sasom": 11851,
+      "roiyla_khwam_khrop_khlum": 60.67,
+      "chit_duean_singhakhom": 809
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 12",
+      "changwat": "นราธิวาส",
+      "pao_mai_sasom": 13032,
+      "chit_sasom": 6730,
+      "roiyla_khwam_khrop_khlum": 51.64,
+      "chit_duean_singhakhom": 315
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 12",
+      "changwat": "ปัตตานี",
+      "pao_mai_sasom": 8794,
+      "chit_sasom": 3664,
+      "roiyla_khwam_khrop_khlum": 41.66,
+      "chit_duean_singhakhom": 141
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 12",
+      "changwat": "พัทลุง",
+      "pao_mai_sasom": 10906,
+      "chit_sasom": 10467,
+      "roiyla_khwam_khrop_khlum": 95.97,
+      "chit_duean_singhakhom": 79
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 12",
+      "changwat": "ยะลา",
+      "pao_mai_sasom": 10218,
+      "chit_sasom": 7939,
+      "roiyla_khwam_khrop_khlum": 77.7,
+      "chit_duean_singhakhom": 548
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 12",
+      "changwat": "สงขลา",
+      "pao_mai_sasom": 22811,
+      "chit_sasom": 25183,
+      "roiyla_khwam_khrop_khlum": 110.4,
+      "chit_duean_singhakhom": 1458
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 12",
+      "changwat": "สตูล",
+      "pao_mai_sasom": 8414,
+      "chit_sasom": 7249,
+      "roiyla_khwam_khrop_khlum": 86.15,
+      "chit_duean_singhakhom": 272
+    },
+    {
+      "khet_sukkhaphap": "เขตสุขภาพที่ 13",
+      "changwat": "กรุงเทพมหานคร",
+      "pao_mai_sasom": 94075,
+      "chit_sasom": 54823,
+      "roiyla_khwam_khrop_khlum": 58.28,
+      "chit_duean_singhakhom": 3149
+    }
+  ],
+  "meta": {
+    "title": "ผลการฉีดวัคซีนป้องกันเชื้อไวรัส HPV สะสมรายจังหวัด (ก.ย. 2567–ส.ค. 2568) - ดาวน์โหลดฟรี",
+    "description": "ผลการฉีดวัคซีนป้องกันการติดเชื้อไวรัสเอชพีวี (HPV) จำแนกรายจังหวัดและเขตสุขภาพ: เป้าหมายสะสม ยอดฉีดสะสมตั้งแต่เดือนกันยายน 2567 ถึงสิงหาคม 2568 ร้อยละความครอบคลุม (คำนวณจากยอดฉีด/เป้าหมาย) และยอดฉีดในเดือนสิงหาคม 2568 ข้อมูลจากกรมควบคุมโรค มีทั้งหมด 77 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "ผลการฉีดวัคซีนป้องกันเชื้อไวรัส HPV สะสมรายจังหวัด (ก.ย. 2567–ส.ค. 2568) | ListBase",
+    "seo_description": "ดาวน์โหลด ผลการฉีดวัคซีนป้องกันเชื้อไวรัส HPV สะสมรายจังหวัด (ก.ย. 2567–ส.ค. 2568) — 77 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 77 รายการ / 6 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://data.go.th/dataset/gdpublish-ddc-dddc-68-01"
+    ]
+  }
+}
