@@ -1,12 +1,12 @@
 {
   "lang": "th",
-  "generated": "2026-12-06T02:28:33.340Z",
-  "total_datasets": 859,
-  "total_records": 311716,
+  "generated": "2026-12-06T02:28:43.280Z",
+  "total_datasets": 860,
+  "total_records": 311793,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "business",
@@ -157,6 +157,57 @@
         "xlsx": {
           "name": "th-chamnuan-krabue-rai-changwat_TH.xlsx",
           "size": 46622
+        }
+      }
+    },
+    {
+      "id": "th-khuen-thabian-kasettrakon-rai-changwat-2568",
+      "name": "จำนวนเกษตรกรที่ขึ้นทะเบียนและพื้นที่ปลูกพืชสำคัญรายจังหวัด ปี 2568",
+      "category": "agriculture",
+      "record_count": 77,
+      "columns": [
+        "changwat",
+        "rahat_changwat",
+        "khao_napi_kasettrakon_rai",
+        "khao_napi_phuenthi_rai",
+        "khao_naprang_kasettrakon_rai",
+        "khao_naprang_phuenthi_rai",
+        "khaophot_kasettrakon_rai",
+        "khaophot_phuenthi_rai",
+        "mansampalang_kasettrakon_rai",
+        "mansampalang_phuenthi_rai",
+        "yangphara_kasettrakon_rai",
+        "yangphara_phuenthi_rai",
+        "palm_namman_kasettrakon_rai",
+        "palm_namman_phuenthi_rai",
+        "maphrao_kasettrakon_rai",
+        "maphrao_phuenthi_rai",
+        "thurian_kasettrakon_rai",
+        "thurian_phuenthi_rai",
+        "mangkhut_kasettrakon_rai",
+        "mangkhut_phuenthi_rai",
+        "ngo_kasettrakon_rai",
+        "ngo_phuenthi_rai",
+        "lamyai_kasettrakon_rai",
+        "lamyai_phuenthi_rai",
+        "linchi_kasettrakon_rai",
+        "linchi_phuenthi_rai",
+        "sapparot_kasettrakon_rai",
+        "sapparot_phuenthi_rai",
+        "kafae_kasettrakon_rai",
+        "kafae_phuenthi_rai"
+      ],
+      "source": "https://data.go.th/dataset/farmer1",
+      "updated": "2026-12",
+      "size": 96878,
+      "files": {
+        "csv": {
+          "name": "th-khuen-thabian-kasettrakon-rai-changwat-2568_TH.csv",
+          "size": 18718
+        },
+        "xlsx": {
+          "name": "th-khuen-thabian-kasettrakon-rai-changwat-2568_TH.xlsx",
+          "size": 21368
         }
       }
     },
