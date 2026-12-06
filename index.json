@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-06T02:28:43.280Z",
-  "total_datasets": 860,
-  "total_records": 311793,
+  "generated": "2026-12-06T02:28:52.905Z",
+  "total_datasets": 861,
+  "total_records": 312120,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "math",
@@ -9560,6 +9560,35 @@
         "xlsx": {
           "name": "th-constitutional-court-major-rulings_TH.xlsx",
           "size": 10225
+        }
+      }
+    },
+    {
+      "id": "th-kotmai-krasuang-sapphayakon-thammachat",
+      "name": "บัญชีรายการกฎหมายของกระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม (ปี 2568)",
+      "category": "law",
+      "record_count": 327,
+      "columns": [
+        "prapet_kotmai",
+        "nuaingan",
+        "chue_kotmai",
+        "kotmai_maebot",
+        "wan_prakat_ratchakitcha",
+        "wan_chai_bangkhap",
+        "pi_chai_bangkhap",
+        "url"
+      ],
+      "source": "https://data.go.th/dataset/mnre_41_191",
+      "updated": "2026-12",
+      "size": 319270,
+      "files": {
+        "csv": {
+          "name": "th-kotmai-krasuang-sapphayakon-thammachat_TH.csv",
+          "size": 249199
+        },
+        "xlsx": {
+          "name": "th-kotmai-krasuang-sapphayakon-thammachat_TH.xlsx",
+          "size": 37567
         }
       }
     },
