@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-06T02:28:52.905Z",
-  "total_datasets": 861,
-  "total_records": 312120,
+  "generated": "2026-12-07T02:26:01.829Z",
+  "total_datasets": 862,
+  "total_records": 312485,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -9987,6 +9987,31 @@
         "xlsx": {
           "name": "th-khrueang-dontri-thai_TH.xlsx",
           "size": 7917
+        }
+      }
+    },
+    {
+      "id": "th-phleng-phumphuang-duangchan",
+      "name": "รายชื่อเพลงในอัลบั้มของพุ่มพวง ดวงจันทร์",
+      "category": "music",
+      "record_count": 365,
+      "columns": [
+        "album",
+        "pi_pho_so",
+        "lamdap_phleng",
+        "phleng"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายชื่ออัลบั้มเพลงของพุ่มพวง_ดวงจันทร์",
+      "updated": "2026-12",
+      "size": 71584,
+      "files": {
+        "csv": {
+          "name": "th-phleng-phumphuang-duangchan_TH.csv",
+          "size": 37785
+        },
+        "xlsx": {
+          "name": "th-phleng-phumphuang-duangchan_TH.xlsx",
+          "size": 17229
         }
       }
     },
