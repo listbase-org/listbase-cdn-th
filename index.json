@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-07T02:26:01.829Z",
-  "total_datasets": 862,
-  "total_records": 312485,
+  "generated": "2026-12-07T02:26:12.409Z",
+  "total_datasets": 863,
+  "total_records": 312529,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -8976,6 +8976,32 @@
         "xlsx": {
           "name": "th-bukkhon-thai-thi-unesco-chalong-wara-khrop-rop_TH.xlsx",
           "size": 11111
+        }
+      }
+    },
+    {
+      "id": "th-phramahakasat-lanna",
+      "name": "รายพระนามพระมหากษัตริย์และผู้ปกครองล้านนา",
+      "category": "history",
+      "record_count": 44,
+      "columns": [
+        "phranam",
+        "akson_tham_lanna",
+        "chuang_wela",
+        "yuk",
+        "mai_het"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายพระนามพระมหากษัตริย์ล้านนา",
+      "updated": "2026-12",
+      "size": 25192,
+      "files": {
+        "csv": {
+          "name": "th-phramahakasat-lanna_TH.csv",
+          "size": 17188
+        },
+        "xlsx": {
+          "name": "th-phramahakasat-lanna_TH.xlsx",
+          "size": 10906
         }
       }
     },
