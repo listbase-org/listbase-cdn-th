@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-07T02:26:12.409Z",
-  "total_datasets": 863,
-  "total_records": 312529,
+  "generated": "2026-12-07T02:26:21.901Z",
+  "total_datasets": 864,
+  "total_records": 312557,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "reference",
@@ -10399,6 +10399,32 @@
         "xlsx": {
           "name": "th-political-party-pm-candidates_TH.xlsx",
           "size": 13323
+        }
+      }
+    },
+    {
+      "id": "th-prathan-wutthisapha",
+      "name": "รายชื่อประธานวุฒิสภาไทย",
+      "category": "politics",
+      "record_count": 28,
+      "columns": [
+        "lamdap",
+        "chue",
+        "roem",
+        "sinsut",
+        "tamnaeng_nai_ratthasapha"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายชื่อประธานวุฒิสภาไทย",
+      "updated": "2026-12",
+      "size": 10851,
+      "files": {
+        "csv": {
+          "name": "th-prathan-wutthisapha_TH.csv",
+          "size": 5156
+        },
+        "xlsx": {
+          "name": "th-prathan-wutthisapha_TH.xlsx",
+          "size": 8314
         }
       }
     },
