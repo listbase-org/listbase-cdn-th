@@ -1,12 +1,12 @@
 {
   "lang": "th",
-  "generated": "2026-12-07T02:26:21.901Z",
-  "total_datasets": 864,
-  "total_records": 312557,
+  "generated": "2026-12-08T02:23:03.852Z",
+  "total_datasets": 865,
+  "total_records": 315498,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "business",
@@ -157,6 +157,30 @@
         "xlsx": {
           "name": "th-chamnuan-krabue-rai-changwat_TH.xlsx",
           "size": 46622
+        }
+      }
+    },
+    {
+      "id": "th-chamnuan-sukon-rai-changwat",
+      "name": "จำนวนสุกรรายจังหวัด (2529–2567)",
+      "category": "agriculture",
+      "record_count": 2941,
+      "columns": [
+        "changwat",
+        "pi",
+        "chamnuan_sukon_tua"
+      ],
+      "source": "https://data.go.th/dataset/swine_number",
+      "updated": "2026-12",
+      "size": 325691,
+      "files": {
+        "csv": {
+          "name": "th-chamnuan-sukon-rai-changwat_TH.csv",
+          "size": 120314
+        },
+        "xlsx": {
+          "name": "th-chamnuan-sukon-rai-changwat_TH.xlsx",
+          "size": 58810
         }
       }
     },
