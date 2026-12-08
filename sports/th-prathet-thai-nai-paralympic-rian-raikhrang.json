@@ -1,0 +1,176 @@
+{
+  "id": "th-prathet-thai-nai-paralympic-rian-raikhrang",
+  "name": "ประเทศไทยในพาราลิมปิกฤดูร้อน — เหรียญรางวัลรายครั้ง (1984–2024)",
+  "title": "ประเทศไทยในพาราลิมปิกฤดูร้อน — เหรียญรางวัลรายครั้ง (1984–2024)",
+  "description": "จำนวนนักกีฬา เหรียญทอง เงิน ทองแดง รวม และอันดับในตารางเหรียญของทัพนักกีฬาคนพิการไทยในการแข่งขันพาราลิมปิกฤดูร้อนแต่ละครั้งที่เข้าร่วม ตั้งแต่ปี 1984 ถึง 2024",
+  "category": "sports",
+  "source": "https://th.wikipedia.org/wiki/ประเทศไทยในพาราลิมปิก",
+  "source_url": "https://th.wikipedia.org/wiki/ประเทศไทยในพาราลิมปิก",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "kan_khaeng_khan",
+      "label": "Kan Khaeng Khan",
+      "type": "string"
+    },
+    {
+      "key": "pi_kho_so",
+      "label": "Pi Kho So",
+      "type": "number"
+    },
+    {
+      "key": "chamnuan_nak_kila",
+      "label": "Chamnuan Nak Kila",
+      "type": "number"
+    },
+    {
+      "key": "thong",
+      "label": "Thong",
+      "type": "number"
+    },
+    {
+      "key": "ngoen",
+      "label": "Ngoen",
+      "type": "number"
+    },
+    {
+      "key": "thongdaeng",
+      "label": "Thongdaeng",
+      "type": "number"
+    },
+    {
+      "key": "ruam",
+      "label": "Ruam",
+      "type": "number"
+    },
+    {
+      "key": "andap",
+      "label": "Andap",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kan_khaeng_khan": "นิวยอร์ก 1984 / สโตก แมนเดวิลล์ 1984",
+      "pi_kho_so": 1984,
+      "chamnuan_nak_kila": 4,
+      "thong": 0,
+      "ngoen": 0,
+      "thongdaeng": 0,
+      "ruam": 0,
+      "andap": ""
+    },
+    {
+      "kan_khaeng_khan": "โซล 1988",
+      "pi_kho_so": 1988,
+      "chamnuan_nak_kila": 10,
+      "thong": 0,
+      "ngoen": 1,
+      "thongdaeng": 0,
+      "ruam": 1,
+      "andap": 45
+    },
+    {
+      "kan_khaeng_khan": "บาร์เซโลนา 1992",
+      "pi_kho_so": 1992,
+      "chamnuan_nak_kila": 5,
+      "thong": 0,
+      "ngoen": 0,
+      "thongdaeng": 1,
+      "ruam": 1,
+      "andap": 50
+    },
+    {
+      "kan_khaeng_khan": "แอตแลนตา 1996",
+      "pi_kho_so": 1996,
+      "chamnuan_nak_kila": 7,
+      "thong": 0,
+      "ngoen": 0,
+      "thongdaeng": 2,
+      "ruam": 2,
+      "andap": 57
+    },
+    {
+      "kan_khaeng_khan": "ซิดนีย์ 2000",
+      "pi_kho_so": 2000,
+      "chamnuan_nak_kila": 41,
+      "thong": 5,
+      "ngoen": 4,
+      "thongdaeng": 2,
+      "ruam": 11,
+      "andap": 30
+    },
+    {
+      "kan_khaeng_khan": "เอเธนส์ 2004",
+      "pi_kho_so": 2004,
+      "chamnuan_nak_kila": 43,
+      "thong": 3,
+      "ngoen": 6,
+      "thongdaeng": 6,
+      "ruam": 15,
+      "andap": 35
+    },
+    {
+      "kan_khaeng_khan": "ปักกิ่ง 2008",
+      "pi_kho_so": 2008,
+      "chamnuan_nak_kila": 40,
+      "thong": 1,
+      "ngoen": 5,
+      "thongdaeng": 7,
+      "ruam": 13,
+      "andap": 41
+    },
+    {
+      "kan_khaeng_khan": "ลอนดอน 2012",
+      "pi_kho_so": 2012,
+      "chamnuan_nak_kila": 49,
+      "thong": 4,
+      "ngoen": 2,
+      "thongdaeng": 2,
+      "ruam": 8,
+      "andap": 31
+    },
+    {
+      "kan_khaeng_khan": "รีโอเดจาเนโร 2016",
+      "pi_kho_so": 2016,
+      "chamnuan_nak_kila": 45,
+      "thong": 6,
+      "ngoen": 6,
+      "thongdaeng": 6,
+      "ruam": 18,
+      "andap": 23
+    },
+    {
+      "kan_khaeng_khan": "โตเกียว 2020",
+      "pi_kho_so": 2020,
+      "chamnuan_nak_kila": 76,
+      "thong": 5,
+      "ngoen": 5,
+      "thongdaeng": 8,
+      "ruam": 18,
+      "andap": 25
+    },
+    {
+      "kan_khaeng_khan": "ปารีส 2024",
+      "pi_kho_so": 2024,
+      "chamnuan_nak_kila": 79,
+      "thong": 6,
+      "ngoen": 11,
+      "thongdaeng": 13,
+      "ruam": 30,
+      "andap": 21
+    }
+  ],
+  "meta": {
+    "title": "ประเทศไทยในพาราลิมปิกฤดูร้อน — เหรียญรางวัลรายครั้ง (1984–2024) - ดาวน์โหลดฟรี",
+    "description": "จำนวนนักกีฬา เหรียญทอง เงิน ทองแดง รวม และอันดับในตารางเหรียญของทัพนักกีฬาคนพิการไทยในการแข่งขันพาราลิมปิกฤดูร้อนแต่ละครั้งที่เข้าร่วม ตั้งแต่ปี 1984 ถึง 2024 มีทั้งหมด 11 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "ประเทศไทยในพาราลิมปิกฤดูร้อน — เหรียญรางวัลรายครั้ง (1984–2024) | ListBase",
+    "seo_description": "ดาวน์โหลด ประเทศไทยในพาราลิมปิกฤดูร้อน — เหรียญรางวัลรายครั้ง (1984–2024) — 11 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 11 รายการ / 8 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://th.wikipedia.org/wiki/ประเทศไทยในพาราลิมปิก"
+    ]
+  }
+}
