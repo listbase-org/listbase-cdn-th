@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-08T02:23:03.852Z",
-  "total_datasets": 865,
-  "total_records": 315498,
+  "generated": "2026-12-08T02:23:13.108Z",
+  "total_datasets": 866,
+  "total_records": 315528,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -24285,6 +24285,32 @@
         "xlsx": {
           "name": "th-nak-muay-champ-lok-chao-thai_TH.xlsx",
           "size": 10987
+        }
+      }
+    },
+    {
+      "id": "th-phu-dai-rian-paralympic-2024",
+      "name": "นักกีฬาไทยผู้ได้รับเหรียญในพาราลิมปิกฤดูร้อน 2024 (ปารีส)",
+      "category": "sports",
+      "record_count": 30,
+      "columns": [
+        "rian",
+        "chue",
+        "kila",
+        "run",
+        "wanthi"
+      ],
+      "source": "https://th.wikipedia.org/wiki/ประเทศไทยในพาราลิมปิกฤดูร้อน_2024",
+      "updated": "2026-12",
+      "size": 10527,
+      "files": {
+        "csv": {
+          "name": "th-phu-dai-rian-paralympic-2024_TH.csv",
+          "size": 4716
+        },
+        "xlsx": {
+          "name": "th-phu-dai-rian-paralympic-2024_TH.xlsx",
+          "size": 8419
         }
       }
     },
