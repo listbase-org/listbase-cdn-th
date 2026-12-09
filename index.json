@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-09T02:28:37.784Z",
-  "total_datasets": 868,
-  "total_records": 315544,
+  "generated": "2026-12-09T02:28:48.589Z",
+  "total_datasets": 869,
+  "total_records": 315629,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -1243,6 +1243,31 @@
         "xlsx": {
           "name": "th-rongrian-pracham-changwat_TH.xlsx",
           "size": 14884
+        }
+      }
+    },
+    {
+      "id": "th-rongrian-sathit",
+      "name": "รายชื่อโรงเรียนสาธิตในประเทศไทย",
+      "category": "education",
+      "record_count": 85,
+      "columns": [
+        "school",
+        "university",
+        "university_type",
+        "note"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายชื่อโรงเรียนสาธิตในประเทศไทย",
+      "updated": "2026-12",
+      "size": 34642,
+      "files": {
+        "csv": {
+          "name": "th-rongrian-sathit_TH.csv",
+          "size": 23971
+        },
+        "xlsx": {
+          "name": "th-rongrian-sathit_TH.xlsx",
+          "size": 10016
         }
       }
     },
