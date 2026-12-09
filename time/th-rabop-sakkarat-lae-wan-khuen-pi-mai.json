@@ -1,0 +1,106 @@
+{
+  "id": "th-rabop-sakkarat-lae-wan-khuen-pi-mai",
+  "name": "ระบบศักราชและวันขึ้นปีใหม่ที่ใช้ในราชการไทยตามยุคสมัย",
+  "title": "ระบบศักราชและวันขึ้นปีใหม่ที่ใช้ในราชการไทยตามยุคสมัย",
+  "description": "วิวัฒนาการของปฏิทินไทยตั้งแต่สมัยสุโขทัยถึงปัจจุบัน: ช่วงปี พ.ศ. ประเภทปฏิทิน (จันทรคติ/สุริยคติ) ระบบศักราชที่ใช้ในราชการ วันเริ่มปีใหม่ และปีสุดท้ายที่ใช้งาน",
+  "category": "time",
+  "source": "https://th.wikipedia.org/wiki/ปฏิทินไทย",
+  "source_url": "https://th.wikipedia.org/wiki/ปฏิทินไทย",
+  "updated": "2026-12",
+  "record_count": 5,
+  "columns": [
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    },
+    {
+      "key": "buddhist_era_years",
+      "label": "Buddhist Era Years",
+      "type": "number"
+    },
+    {
+      "key": "calendar_type",
+      "label": "Calendar Type",
+      "type": "string"
+    },
+    {
+      "key": "official_era",
+      "label": "Official Era",
+      "type": "string"
+    },
+    {
+      "key": "new_year_day",
+      "label": "New Year Day",
+      "type": "string"
+    },
+    {
+      "key": "last_year_used",
+      "label": "Last Year Used",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "period": "สุโขทัย - อยุธยา เสียกรุงครั้งที่ 1",
+      "buddhist_era_years": "1792",
+      "calendar_type": "จันทรคติ",
+      "official_era": "มหาศักราช",
+      "new_year_day": "วันขึ้น 1 ค่ำ เดือนอ้าย",
+      "last_year_used": "ม.ศ. 1491 (เทียบ พ.ศ. 2112)",
+      "note": "เปลี่ยนจากมหาศักราชเป็นจุลศักราช"
+    },
+    {
+      "period": "อยุธยา - รัชกาลที่ 5",
+      "buddhist_era_years": "2112–2431",
+      "calendar_type": "จันทรคติ",
+      "official_era": "จุลศักราช",
+      "new_year_day": "วันเถลิงศก",
+      "last_year_used": "จ.ศ. 1250 (เทียบ พ.ศ. 2431)",
+      "note": "เปลี่ยนจากจุลศักราชเป็นรัตนโกสินทรศก (ยังคงมีการใช้พุทธศักราชควบคู่ไป)"
+    },
+    {
+      "period": "รัชกาลที่ 5 - รัชกาลที่ 6",
+      "buddhist_era_years": "2431–2455",
+      "calendar_type": "สุริยคติ",
+      "official_era": "รัตนโกสินทรศก",
+      "new_year_day": "1 เมษายน",
+      "last_year_used": "ร.ศ. 131 (เทียบ พ.ศ. 2455)",
+      "note": "เปลี่ยนจากรัตนโกสินทรศกเป็นพุทธศักราช"
+    },
+    {
+      "period": "รัชกาลที่ 6 - รัชกาลที่ 8",
+      "buddhist_era_years": "2456–2483",
+      "calendar_type": "สุริยคติ",
+      "official_era": "พุทธศักราช",
+      "new_year_day": "1 เมษายน",
+      "last_year_used": "พ.ศ. 2483",
+      "note": ""
+    },
+    {
+      "period": "รัชกาลที่ 8 - ปัจจุบัน",
+      "buddhist_era_years": "2484–ปัจจุบัน",
+      "calendar_type": "สุริยคติ",
+      "official_era": "พุทธศักราช",
+      "new_year_day": "1 มกราคม",
+      "last_year_used": "",
+      "note": ""
+    }
+  ],
+  "meta": {
+    "title": "ระบบศักราชและวันขึ้นปีใหม่ที่ใช้ในราชการไทยตามยุคสมัย - ดาวน์โหลดฟรี",
+    "description": "วิวัฒนาการของปฏิทินไทยตั้งแต่สมัยสุโขทัยถึงปัจจุบัน: ช่วงปี พ.ศ. ประเภทปฏิทิน (จันทรคติ/สุริยคติ) ระบบศักราชที่ใช้ในราชการ วันเริ่มปีใหม่ และปีสุดท้ายที่ใช้งาน มีทั้งหมด 5 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "ระบบศักราชและวันขึ้นปีใหม่ที่ใช้ในราชการไทยตามยุคสมัย | ListBase",
+    "seo_description": "ดาวน์โหลด ระบบศักราชและวันขึ้นปีใหม่ที่ใช้ในราชการไทยตามยุคสมัย — 5 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 5 รายการ / 7 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://th.wikipedia.org/wiki/ปฏิทินไทย"
+    ]
+  }
+}

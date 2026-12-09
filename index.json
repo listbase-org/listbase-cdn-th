@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-08T02:23:22.832Z",
-  "total_datasets": 867,
-  "total_records": 315539,
+  "generated": "2026-12-09T02:28:37.784Z",
+  "total_datasets": 868,
+  "total_records": 315544,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -25027,6 +25027,34 @@
         "xlsx": {
           "name": "th-nalika-hok-chua-mong_TH.xlsx",
           "size": 7776
+        }
+      }
+    },
+    {
+      "id": "th-rabop-sakkarat-lae-wan-khuen-pi-mai",
+      "name": "ระบบศักราชและวันขึ้นปีใหม่ที่ใช้ในราชการไทยตามยุคสมัย",
+      "category": "time",
+      "record_count": 5,
+      "columns": [
+        "period",
+        "buddhist_era_years",
+        "calendar_type",
+        "official_era",
+        "new_year_day",
+        "last_year_used",
+        "note"
+      ],
+      "source": "https://th.wikipedia.org/wiki/ปฏิทินไทย",
+      "updated": "2026-12",
+      "size": 5714,
+      "files": {
+        "csv": {
+          "name": "th-rabop-sakkarat-lae-wan-khuen-pi-mai_TH.csv",
+          "size": 1578
+        },
+        "xlsx": {
+          "name": "th-rabop-sakkarat-lae-wan-khuen-pi-mai_TH.xlsx",
+          "size": 7409
         }
       }
     },
