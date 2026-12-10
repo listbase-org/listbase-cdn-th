@@ -1,0 +1,7352 @@
+{
+  "id": "th-mulkha-laktrap-tam-rakha-talat-tam-utsahakam",
+  "name": "มูลค่าหลักทรัพย์ตามราคาตลาด จำแนกตามกลุ่มอุตสาหกรรม (รายไตรมาส 2563–2569)",
+  "title": "มูลค่าหลักทรัพย์ตามราคาตลาด จำแนกตามกลุ่มอุตสาหกรรม (รายไตรมาส 2563–2569)",
+  "description": "มูลค่าหลักทรัพย์ตามราคาตลาด (ล้านบาท) ของตลาดหลักทรัพย์แห่งประเทศไทย (SET) และตลาด mai จำแนกตามกลุ่มอุตสาหกรรม รายไตรมาส ตั้งแต่ปี ค.ศ. 2020 (พ.ศ. 2563) จากสำนักงาน ก.ล.ต.",
+  "category": "economy",
+  "source": "https://data.go.th/dataset/dataset_70_0008",
+  "source_url": "https://data.go.th/dataset/dataset_70_0008",
+  "updated": "2026-12",
+  "record_count": 912,
+  "columns": [
+    {
+      "key": "talat",
+      "label": "Talat",
+      "type": "string"
+    },
+    {
+      "key": "rahat_utsahakam",
+      "label": "Rahat Utsahakam",
+      "type": "string"
+    },
+    {
+      "key": "klum_utsahakam",
+      "label": "Klum Utsahakam",
+      "type": "string"
+    },
+    {
+      "key": "pi_kho_so",
+      "label": "Pi Kho So",
+      "type": "number"
+    },
+    {
+      "key": "trai_mat",
+      "label": "Trai Mat",
+      "type": "number"
+    },
+    {
+      "key": "mulkha_talat_lan_baht",
+      "label": "Mulkha Talat Lan Baht",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 13477.63
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 19251.39
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 22233.94
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 24070.46
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 29874.76
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 27847.87
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 27455.56
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 27241.25
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 26595.28
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 24860.88
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 24810.67
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 24741.37
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 24842.82
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 28037.01
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 30890.11
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 27440.51
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 28637.7
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 30534.51
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 30775.35
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 30270.5
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 24338.6
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 21141.92
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 22758.06
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 22141.55
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 23244.89
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "AGRO",
+      "klum_utsahakam": "เกษตรและอุตสาหกรรมอาหาร",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 26759.37
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 9444
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 14702.3
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 15322.92
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 16565.74
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 23367.44
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 36749.31
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 40716.88
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 42106.34
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 39547.92
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 32444.66
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 28498.75
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 30028.67
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 31399.34
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 26770.99
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 27699.99
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 30373.33
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 36558.15
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 29683.29
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 27105.86
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 23640.81
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 18003.58
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 12726.1
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 14314.41
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 12555.05
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 12142.86
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "CONSUMP",
+      "klum_utsahakam": "สินค้าอุปโภคบริโภค",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 11764.86
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 13180.27
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 17053
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 17685.77
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 14483.4
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 28481.77
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 27785.98
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 29110.41
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 32461.49
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 31878.55
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 32306.32
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 31771.17
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 30132.09
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 29772.74
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 25697.51
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 26000.69
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 25813.59
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 24804
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 23260.38
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 22408.3
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 21053.57
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 17423.57
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 16552.01
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 18392.94
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 16949.51
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 13570.14
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "FINCIAL",
+      "klum_utsahakam": "ธุรกิจการเงิน",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 13273.75
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 23762.35
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 32045.23
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 32874.78
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 38893.34
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 59112.07
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 66091.64
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 69004.08
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 64101.56
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 65133.9
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 60750.49
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 59966.39
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 58545.61
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 55945.77
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 46858.37
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 46306.92
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 42976.29
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 45122.78
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 44810.08
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 46470.31
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 39368.55
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 33943.28
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 30332.23
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 33986.72
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 31637.22
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 32791.45
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "INDUS",
+      "klum_utsahakam": "สินค้าอุตสาหกรรม",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 37532.54
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 17150.19
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 19616.13
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 19503.74
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 21392.93
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 30012.57
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 34789.69
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 39788.57
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 75393.52
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 121518.53
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 107917.73
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 143534.48
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 134295.03
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 117278.37
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 103646.53
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 97401.71
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 83103.51
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 80758
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 68448.72
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 69923.22
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 53285.48
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 30754.53
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 30465.2
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 36000.3
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 29445.64
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 29339.61
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "PROPCON",
+      "klum_utsahakam": "อสังหาริมทรัพย์และก่อสร้าง",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 23238.86
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 12803.15
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 18995.75
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 24027.74
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 20850.79
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 31300.75
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 34218.58
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 34153.68
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 26863.64
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 30929.4
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 27521.43
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 25294.38
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 24563.77
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 22331.1
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 15765.41
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 15226.88
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 14687.2
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 13516.85
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 11547.23
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 12107.45
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 10203.58
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 7795.51
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 11162.7
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 10447.2
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 9456.19
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 9213.33
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "RESOURC",
+      "klum_utsahakam": "ทรัพยากร",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 9498.58
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 38222.53
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 55047.01
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 65712.82
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 67960.3
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 86346.2
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 93736.73
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 103148.21
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 125953.49
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 133829.43
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 134815.51
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 150710.01
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 139820.05
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 162097.97
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 136012.45
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 137945.11
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 138218.83
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 138275.47
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 125958.38
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 110746.5
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 90456.72
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 74625.76
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 80473.95
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 87619
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 73860.5
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 71271.67
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "SERVICE",
+      "klum_utsahakam": "บริการ",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 73421.19
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 19725.73
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 28351.71
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 29873.95
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 29054.97
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 35863.68
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 40348.93
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 51843.04
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 65478.94
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 74080.7
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 72773.71
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 88603.86
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 85341.03
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 76517.72
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 73132.34
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 69794.25
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 63017.76
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 43450.91
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 31406.79
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 36567.28
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 30662.15
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 28865.52
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 23168.87
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 21347.83
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 19321.96
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 19155.56
+    },
+    {
+      "talat": "MAI",
+      "rahat_utsahakam": "TECH",
+      "klum_utsahakam": "เทคโนโลยี",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 18247.44
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 41255.77
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 76497.92
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 76066.42
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 82221.42
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 115739.23
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 109361.8
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 106284.43
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 107934.74
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 100727.05
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 95024.15
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 90836.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 92136.63
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 90305.12
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 74211.76
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 66634.62
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 69386.46
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 78743.64
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 81146.23
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 92556.25
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 80511.13
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 72067.13
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 68622.21
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 74245.49
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 78417.37
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 93832.27
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AGRI",
+      "klum_utsahakam": "ธุรกิจการเกษตร",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 84318.89
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 46660.3
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 55429.48
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 53154.06
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 64093.47
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 71816.77
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 79731.08
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 75626.89
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 79451.04
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 76627.12
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 72655.24
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 74219.84
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 81565.8
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 78248.48
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 106167.05
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 105721.73
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 98049.84
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 93257.97
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 74902.07
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 74949.45
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 65652.62
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 58478.55
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 59635.78
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 64530.68
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 65594.97
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 64560.73
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "AUTO",
+      "klum_utsahakam": "ยานยนต์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 72872.09
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1191148.54
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1259817.37
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1093358.89
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1478179.32
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1759489.19
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1526540.92
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1676187.9
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1818293.84
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1858027.84
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1756095.4
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1764921.28
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1847845.74
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1767042.76
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1847618.74
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1848979.88
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1819718.79
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1804212.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1701214.33
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1917043.83
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1938491.71
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 2012031.51
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1873755.42
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 2039667.47
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 2280916.24
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 2414501.43
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "BANK",
+      "klum_utsahakam": "ธนาคาร",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 2734092.85
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1362704.19
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1644090.88
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1568591.97
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1540168.32
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1776482.22
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1675625.49
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1762881.94
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1988801.87
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 2062655.22
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1871584.98
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1844429.54
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 2128791.85
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 2015065.48
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1890616.15
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1821112.15
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1692770.25
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1662757.05
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1530868.72
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1732206.99
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1552174.82
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1321273.87
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1080607.22
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1250473.07
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1108261.38
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1130435.27
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "COMM",
+      "klum_utsahakam": "พาณิชย์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1223785.76
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 579443.96
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 676431.38
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 615366.63
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 699924.68
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 758691.9
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 812197.7
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 782208.13
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 750719.79
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 732230.6
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 710636.01
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 660831.04
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 687822.69
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 637916.8
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 624573.99
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 579825.18
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 592688.91
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 525117.5
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 475235.5
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 505416.49
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 392927.53
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 351581.86
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 349768.67
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 439468.41
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 374184.39
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 401491.73
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONMAT",
+      "klum_utsahakam": "วัสดุก่อสร้าง",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 462742.72
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 80343.83
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 109463.42
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 99740.03
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 107369.12
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 129695.78
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 135612.96
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 135031.26
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 145299.78
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 138047.96
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 132072.91
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 133969.77
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 139586.8
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 129040.85
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 106426.86
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 109724.43
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 99213.65
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 107983.66
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 96622.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 101494.45
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 86175.91
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 66273.84
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 65903.84
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 82846.36
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 69029.15
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 83260.59
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "CONS",
+      "klum_utsahakam": "บริการรับเหมาก่อสร้าง",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 107576.08
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 2621312.29
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 3300561.36
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 2845074.47
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 3537503.31
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 4080284.29
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 4014084.45
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 4072607.46
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 4228519.22
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 4342883.44
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 4152943.49
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 4234856.68
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 4401637.74
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 3992646.32
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 3734465.46
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 3691574.7
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 3638287.07
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 3544096.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 3200275.57
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 3449364.99
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 3120229.23
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 2803796.36
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 2689898.77
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 3033219.73
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 2933034.6
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 3560218.24
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ENERG",
+      "klum_utsahakam": "พลังงานและสาธารณูปโภค",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 3552540.97
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 92911.62
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 136939.95
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 299547.76
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 724053.32
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 519273.18
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 920563.8
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 794014.19
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 769081.6
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 676207.77
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 586453.11
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 965753.66
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1210790.58
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1588546.34
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1272943.17
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1184649.94
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1258206.48
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1061013.87
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1197521.78
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1479399.61
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 2081122.7
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 935761.29
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1312220.35
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 2101851.53
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 2265006.02
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 3356744.54
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ETRON",
+      "klum_utsahakam": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 4244082.61
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 46081.93
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 47757
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 46866.5
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 48184.11
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 52843.08
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 51772.28
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 52964.67
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 59128.74
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 55592.53
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 49067.42
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 49006.89
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 74550.05
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 79371.11
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 74870.39
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 77796.1
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 72840.74
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 70303.6
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 64409.37
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 61609.92
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 56472.62
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 55489.03
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 50056.36
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 49952.93
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 43294.1
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 41678.69
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FASHION",
+      "klum_utsahakam": "แฟชั่น",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 42728.21
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 375774
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 467809.41
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 464635.46
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 659236.97
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 816394.49
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 862722.72
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 791753.14
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 915705.78
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 906069.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 808865.23
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 763021.46
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 839271.38
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 743859.25
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 672239.3
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 648736.4
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 602914.02
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 601387.58
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 505461.02
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 596030.41
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 546730.89
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 444854.39
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 359467.8
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 457393.31
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 391075.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 375523.85
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FIN",
+      "klum_utsahakam": "เงินทุนและหลักทรัพย์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 419634.23
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 810633.35
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1001331.19
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 990406.79
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1021742.87
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1170624.15
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1198058.13
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1180693.24
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1165203.29
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1159008.79
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1168758.34
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1092682.86
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1308634.02
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1236348.79
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 986967.17
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 982405.19
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 963230.6
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 913773.9
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 968722.33
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 978138.77
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 906074.48
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 787894.72
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 734837.38
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 806866.67
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 740512.8
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 757148.15
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "FOOD",
+      "klum_utsahakam": "อาหารและเครื่องดื่ม",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 781639.34
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 606142.22
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 698913.23
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 622239.02
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 679180.14
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 726901.74
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 796165.39
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 807907.15
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 834170.41
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 920322.26
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 941444.98
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1064496.6
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1001766.46
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1009246.11
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 951194.48
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 979779.11
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 939956.14
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 938127.61
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 900835.36
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 955654.98
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 819131.05
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 691214.57
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 635588.43
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 678404.28
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 628802.6
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 622863.21
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HELTH",
+      "klum_utsahakam": "การแพทย์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 650005.82
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 11257.48
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 13669.96
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 14066.42
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 15489.33
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 18472
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 20962.45
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 20273.05
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 19647.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 19563.64
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 20128.49
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 18673.35
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 17890.14
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 17490.69
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 15655.78
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 15106.45
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 14017.57
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 14612.11
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 13995.28
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 13359.76
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 12197.66
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 11386.55
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 11730.98
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 11514.49
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 11306.55
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 11159.87
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "HOME",
+      "klum_utsahakam": "ของใช้ในครัวเรือนและสำนักงาน",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 11218.6
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1269395.75
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1270112.67
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1177707.23
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1236512.59
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1273322.16
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1315086.7
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1517196.27
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1801421.43
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 2020913.31
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1634073.66
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1593728.02
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1562897.36
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1580303.74
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1465759.73
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1534235.79
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1421305.38
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1459897.83
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1506111.82
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1863660.41
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1912780.45
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1772452.59
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1490634.85
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1541199.23
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1632112.34
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1930357.03
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "ICT",
+      "klum_utsahakam": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1870788.33
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 53849.33
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 62606.24
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 62880.75
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 65441.12
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 68242.87
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 68678.89
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 82310.65
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 80509.12
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 79732.28
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 73770.34
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 70097.05
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 53330.06
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 51003.38
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 15938.87
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 27953.3
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 21302.36
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 22285.73
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 28995
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 28650.4
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 28333.5
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 26607.86
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 26902.5
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 28811.92
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 27579.72
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 27783.14
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "IMM",
+      "klum_utsahakam": "วัสดุอุตสาหกรรมและเครื่องจักร",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 35552.33
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 130777.1
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 164885.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 167910.56
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 184813.65
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 193382.57
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 203673.86
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 199872.82
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 234553.26
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 225325.59
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 227437.77
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 396620.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 363541.88
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 326874.89
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 306228.79
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 320228.27
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 249860.58
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 244419.31
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 224639.25
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 270708.85
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 259764.88
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 246798.39
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 228111.36
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 247272.94
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 237584.05
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 245796.63
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "INSUR",
+      "klum_utsahakam": "ประกันภัยและประกันชีวิต",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 275722.07
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 119947.02
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 163769.45
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 150674.99
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 170993.37
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 201556.37
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 202423.06
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 203672.87
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 243925.59
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 252891.28
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 230399.39
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 207426.37
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 209518.57
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 196817.82
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 168727.1
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 149883.42
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 138708.65
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 134103.76
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 111804.75
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 135161.93
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 170366.92
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 132932.45
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 104663.55
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 97292.71
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 78750.85
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 81554.77
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MEDIA",
+      "klum_utsahakam": "สื่อและสิ่งพิมพ์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 81695.39
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MINE",
+      "klum_utsahakam": "เหมืองแร่",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 904
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "MINE",
+      "klum_utsahakam": "เหมืองแร่",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1299.5
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 4485
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 7345
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 9360
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 8450
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 12740
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 13715
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 10595
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 11830
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 10660
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 10660
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 10660
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 10725
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 8710
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 7020
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 7735
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 7735
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 7150
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 7215
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 7150
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 5102.5
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 5070
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 4940
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 4972.5
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 4875
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 4777.5
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PAPER",
+      "klum_utsahakam": "กระดาษและวัสดุการพิมพ์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 5200
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 13636.8
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 17790.51
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 127284.76
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 127595.55
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 148187.9
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 147995.88
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 119381.1
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 120229.8
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 102235.76
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 73412.54
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 64138.35
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 60646.28
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 59871.27
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 55123.65
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 53856.3
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 56800.37
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 61781.09
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 82343.18
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 87367.89
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 78646.15
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 64866.8
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 58684.01
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 62049.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 64921.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 72345.99
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PERSON",
+      "klum_utsahakam": "ของใช้ส่วนตัวและเวชภัณฑ์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 69147.52
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 318867.95
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 438195.19
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 372618.12
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 561369.09
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 635689.84
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 602755.63
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 644479.88
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 618852.01
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 559943.62
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 537408.75
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 477149.03
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 512003.03
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 473858.28
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 432920.56
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 350543.89
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 370761.19
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 352522.13
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 295549
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 320303.78
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 289238.83
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 221492.61
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 231789.72
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 266272.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 213595.36
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 333640.09
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PETRO",
+      "klum_utsahakam": "ปิโตรเคมีและเคมีภัณฑ์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 303405.8
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 342465.24
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 381140.16
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 356518.72
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 345489.36
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 354894.05
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 364168.1
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 341455.45
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 345949.54
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 334280.35
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 316154.74
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 319530.6
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 328190.56
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 319101.61
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 299714.12
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 274949.51
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 286954.56
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 277174.77
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 257670.21
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 308396.83
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 297806.41
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 286180.59
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 268076.68
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 288450.58
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 302731.74
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 298922.72
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PF&REIT",
+      "klum_utsahakam": "กองทุนรวมอสังหาริมทรัพย์และกองทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 325666.48
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 40163.99
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 59083.68
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 71243.17
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 249690.6
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 280916.55
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 348380.43
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 345885.65
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 381491.27
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 343928.19
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 320760.49
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 304833.17
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 324768.32
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 273100.13
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 226222.24
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 227260.19
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 213323.4
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 178735.77
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 202089.09
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 185105.67
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 139666.59
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 107776.35
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 120640.99
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 132692.08
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 120355.49
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 138659
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PKG",
+      "klum_utsahakam": "บรรจุภัณฑ์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 180317.14
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 9038.54
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 12995.91
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 10521.24
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 14142.97
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 18115.2
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 18098.07
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 17952.3
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 22147.48
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 23507.58
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 20947.19
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 24782.83
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 26306.74
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 42589.87
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 47723.3
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 42764.81
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 45075.55
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 49004
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 43649.59
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 43269.69
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 36246.92
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 21713.59
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 19145.97
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 18460.28
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 16526.43
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 16535.44
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROF",
+      "klum_utsahakam": "บริการเฉพาะกิจ",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 15794.29
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 716108.18
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 861579.64
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 768081.6
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 911903.65
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1049612.99
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 997337.38
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1007911.47
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1085240.3
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1130718.53
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1054806.91
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1112246.97
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1225351.2
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1186993.14
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1096888.17
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1052192.8
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1053011.57
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1024984.42
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 894215.89
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1001830.76
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 903795.46
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 705171.68
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 620951.02
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 726075.25
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 689170.37
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 745454.83
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "PROP",
+      "klum_utsahakam": "พัฒนาอสังหาริมทรัพย์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 810876.83
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 27063.11
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 36838.12
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 36524.1
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 46845.51
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 66754.24
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 86125.71
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 89803.15
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 87349.38
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 95178.06
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 74190.49
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 67951.21
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 64961.39
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 60953.12
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 51609.83
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 51042.61
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 47558.92
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 45316.43
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 42122.7
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 41954.08
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 33805.04
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 32513.44
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 32623.14
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 34026.97
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 31497.19
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 35766.07
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "STEEL",
+      "klum_utsahakam": "เหล็ก และ ผลิตภัณฑ์โลหะ",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 33482.62
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 66721.11
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 85083.55
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 78900.59
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 84269.4
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 108760.65
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 106608.35
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 108802.89
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 108577.36
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 121120.47
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 136813.86
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 142112.72
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 148626.43
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 161728.28
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 333000.52
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 316120.13
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 294991.88
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 319052.44
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 293090.04
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 295744.93
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 268118.4
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 248029.56
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 213792.25
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 224336.35
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 234531.07
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 216414.52
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TOURISM",
+      "klum_utsahakam": "การท่องเที่ยวและสันทนาการ",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 242904.48
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2020,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1117757.34
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2020,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1341088.33
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2020,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1236724.4
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2020,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1416531.93
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2021,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1568968.53
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2021,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1499989.35
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2021,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1466211.13
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2021,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1454844.72
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2022,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1516711.26
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2022,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1568908.06
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2022,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1570836.12
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2022,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1636964.55
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2023,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1551314.31
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2023,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1526438.44
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2023,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1495612.53
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2023,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1340693.4
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2024,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1408614.73
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2024,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1282537.68
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2024,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1398550.24
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2024,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1328528
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2025,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 925023.41
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2025,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 758414.59
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2025,
+      "trai_mat": 3,
+      "mulkha_talat_lan_baht": 1288807.68
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2025,
+      "trai_mat": 4,
+      "mulkha_talat_lan_baht": 1275130.83
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2026,
+      "trai_mat": 1,
+      "mulkha_talat_lan_baht": 1239851.28
+    },
+    {
+      "talat": "SET",
+      "rahat_utsahakam": "TRANS",
+      "klum_utsahakam": "ขนส่งและโลจิสติกส์",
+      "pi_kho_so": 2026,
+      "trai_mat": 2,
+      "mulkha_talat_lan_baht": 1458320.49
+    }
+  ],
+  "meta": {
+    "title": "มูลค่าหลักทรัพย์ตามราคาตลาด จำแนกตามกลุ่มอุตสาหกรรม (รายไตรมาส 2563–2569) - ดาวน์โหลดฟรี",
+    "description": "มูลค่าหลักทรัพย์ตามราคาตลาด (ล้านบาท) ของตลาดหลักทรัพย์แห่งประเทศไทย (SET) และตลาด mai จำแนกตามกลุ่มอุตสาหกรรม รายไตรมาส ตั้งแต่ปี ค.ศ. 2020 (พ.ศ. 2563) จากสำนักงาน ก.ล.ต. มีทั้งหมด 912 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "มูลค่าหลักทรัพย์ตามราคาตลาด จำแนกตามกลุ่มอุตสาหกรรม (รายไตรมาส 2563–2569) | ListBase",
+    "seo_description": "ดาวน์โหลด มูลค่าหลักทรัพย์ตามราคาตลาด จำแนกตามกลุ่มอุตสาหกรรม (รายไตรมาส 2563–2569) — 912 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 912 รายการ / 6 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://data.go.th/dataset/dataset_70_0008"
+    ]
+  }
+}

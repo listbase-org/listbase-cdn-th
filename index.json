@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-10T02:21:11.750Z",
-  "total_datasets": 870,
-  "total_records": 316073,
+  "generated": "2026-12-10T02:21:21.100Z",
+  "total_datasets": 871,
+  "total_records": 316985,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -826,6 +826,33 @@
         "xlsx": {
           "name": "th-kha-chang-khan-tam-rai-changwat-2568_TH.xlsx",
           "size": 9041
+        }
+      }
+    },
+    {
+      "id": "th-mulkha-laktrap-tam-rakha-talat-tam-utsahakam",
+      "name": "มูลค่าหลักทรัพย์ตามราคาตลาด จำแนกตามกลุ่มอุตสาหกรรม (รายไตรมาส 2563–2569)",
+      "category": "economy",
+      "record_count": 912,
+      "columns": [
+        "talat",
+        "rahat_utsahakam",
+        "klum_utsahakam",
+        "pi_kho_so",
+        "trai_mat",
+        "mulkha_talat_lan_baht"
+      ],
+      "source": "https://data.go.th/dataset/dataset_70_0008",
+      "updated": "2026-12",
+      "size": 221516,
+      "files": {
+        "csv": {
+          "name": "th-mulkha-laktrap-tam-rakha-talat-tam-utsahakam_TH.csv",
+          "size": 86863
+        },
+        "xlsx": {
+          "name": "th-mulkha-laktrap-tam-rakha-talat-tam-utsahakam_TH.xlsx",
+          "size": 31679
         }
       }
     },
