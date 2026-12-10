@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-10T02:21:21.100Z",
-  "total_datasets": 871,
-  "total_records": 316985,
+  "generated": "2026-12-10T02:21:30.492Z",
+  "total_datasets": 872,
+  "total_records": 317032,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -2459,6 +2459,29 @@
         "xlsx": {
           "name": "world-currencies_TH.xlsx",
           "size": 9930
+        }
+      }
+    },
+    {
+      "id": "th-ahan-phuen-mueang-chiang-rai",
+      "name": "อาหารพื้นเมืองจังหวัดเชียงราย จำแนกตามอำเภอ",
+      "category": "food",
+      "record_count": 47,
+      "columns": [
+        "chue_ahan",
+        "amphoe"
+      ],
+      "source": "https://data.go.th/dataset/dataset_20_13",
+      "updated": "2026-12",
+      "size": 8161,
+      "files": {
+        "csv": {
+          "name": "th-ahan-phuen-mueang-chiang-rai_TH.csv",
+          "size": 3309
+        },
+        "xlsx": {
+          "name": "th-ahan-phuen-mueang-chiang-rai_TH.xlsx",
+          "size": 7994
         }
       }
     },
