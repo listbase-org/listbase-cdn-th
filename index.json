@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-09T02:28:48.589Z",
-  "total_datasets": 869,
-  "total_records": 315629,
+  "generated": "2026-12-10T02:21:11.750Z",
+  "total_datasets": 870,
+  "total_records": 316073,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -1463,6 +1463,37 @@
         "xlsx": {
           "name": "th-nangsao-thai_TH.xlsx",
           "size": 13525
+        }
+      }
+    },
+    {
+      "id": "th-phapphayon-sayongkhwan-thai",
+      "name": "รายชื่อภาพยนตร์สยองขวัญของไทย (พ.ศ. 2476–2566)",
+      "category": "entertainment",
+      "record_count": 444,
+      "columns": [
+        "pi_por_so",
+        "wan_chai",
+        "chue_rueang",
+        "chue_phasa_angkrit",
+        "phu_kamkap",
+        "phu_sadaeng_nam_chai",
+        "phu_sadaeng_nam_ying",
+        "phu_sadaeng_somthop",
+        "khwam_yao_nathi",
+        "raidai_baht"
+      ],
+      "source": "https://data.go.th/dataset/dataset_61_04",
+      "updated": "2026-12",
+      "size": 345761,
+      "files": {
+        "csv": {
+          "name": "th-phapphayon-sayongkhwan-thai_TH.csv",
+          "size": 227144
+        },
+        "xlsx": {
+          "name": "th-phapphayon-sayongkhwan-thai_TH.xlsx",
+          "size": 71201
         }
       }
     },
