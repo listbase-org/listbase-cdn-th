@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-10T02:21:30.492Z",
-  "total_datasets": 872,
-  "total_records": 317032,
+  "generated": "2026-12-11T02:22:17.377Z",
+  "total_datasets": 873,
+  "total_records": 317068,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "math",
@@ -9798,6 +9798,30 @@
         "xlsx": {
           "name": "th-ratthamontri-yuttitham_TH.xlsx",
           "size": 12203
+        }
+      }
+    },
+    {
+      "id": "th-san-changwat-mi-dai-tang-tam-khet-changwat",
+      "name": "ศาลจังหวัดที่มิได้ตั้งตามเขตจังหวัด",
+      "category": "law",
+      "record_count": 36,
+      "columns": [
+        "san",
+        "changwat",
+        "phak"
+      ],
+      "source": "https://th.wikipedia.org/wiki/ศาลจังหวัด",
+      "updated": "2026-12",
+      "size": 10367,
+      "files": {
+        "csv": {
+          "name": "th-san-changwat-mi-dai-tang-tam-khet-changwat_TH.csv",
+          "size": 5540
+        },
+        "xlsx": {
+          "name": "th-san-changwat-mi-dai-tang-tam-khet-changwat_TH.xlsx",
+          "size": 7982
         }
       }
     },
