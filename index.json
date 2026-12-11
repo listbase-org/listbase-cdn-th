@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-11T02:22:17.377Z",
-  "total_datasets": 873,
-  "total_records": 317068,
+  "generated": "2026-12-11T02:22:27.116Z",
+  "total_datasets": 874,
+  "total_records": 317081,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -9106,6 +9106,30 @@
         "xlsx": {
           "name": "th-bukkhon-thai-thi-unesco-chalong-wara-khrop-rop_TH.xlsx",
           "size": 11111
+        }
+      }
+    },
+    {
+      "id": "th-kabot-nai-prathet-thai",
+      "name": "รายชื่อกบฏในประเทศไทย",
+      "category": "history",
+      "record_count": 13,
+      "columns": [
+        "kabot",
+        "wan_thi",
+        "phu_nam_rue_khana"
+      ],
+      "source": "https://th.wikipedia.org/wiki/กบฏในประเทศไทย",
+      "updated": "2026-12",
+      "size": 5676,
+      "files": {
+        "csv": {
+          "name": "th-kabot-nai-prathet-thai_TH.csv",
+          "size": 2471
+        },
+        "xlsx": {
+          "name": "th-kabot-nai-prathet-thai_TH.xlsx",
+          "size": 7712
         }
       }
     },
