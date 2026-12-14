@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-14T02:40:29.836Z",
-  "total_datasets": 875,
-  "total_records": 317112,
+  "generated": "2026-12-14T02:40:39.499Z",
+  "total_datasets": 876,
+  "total_records": 317142,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -8943,6 +8943,30 @@
         "xlsx": {
           "name": "th-rongphayaban-ekachon-tam-khrueakhai_TH.xlsx",
           "size": 12504
+        }
+      }
+    },
+    {
+      "id": "th-rongphayaban-mahawitthayalai",
+      "name": "รายชื่อโรงพยาบาลมหาวิทยาลัยในประเทศไทย",
+      "category": "health",
+      "record_count": 30,
+      "columns": [
+        "chue_rongphayaban",
+        "sangkat",
+        "praphet"
+      ],
+      "source": "https://th.wikipedia.org/wiki/โรงพยาบาลมหาวิทยาลัย",
+      "updated": "2026-12",
+      "size": 13624,
+      "files": {
+        "csv": {
+          "name": "th-rongphayaban-mahawitthayalai_TH.csv",
+          "size": 8627
+        },
+        "xlsx": {
+          "name": "th-rongphayaban-mahawitthayalai_TH.xlsx",
+          "size": 8275
         }
       }
     },
