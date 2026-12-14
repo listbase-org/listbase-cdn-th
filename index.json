@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-11T02:22:27.116Z",
-  "total_datasets": 874,
-  "total_records": 317081,
+  "generated": "2026-12-14T02:40:29.836Z",
+  "total_datasets": 875,
+  "total_records": 317112,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -10411,6 +10411,36 @@
         "xlsx": {
           "name": "prime-ministers_TH.xlsx",
           "size": 8334
+        }
+      }
+    },
+    {
+      "id": "th-kan-lueaktang-so-so-thuapai",
+      "name": "การเลือกตั้งสมาชิกสภาผู้แทนราษฎรไทยเป็นการทั่วไปทุกครั้ง",
+      "category": "politics",
+      "record_count": 31,
+      "columns": [
+        "kan_lueaktang",
+        "rup_baep",
+        "jamnuan_so_so",
+        "phu_mi_sitthi",
+        "phu_ma_chai_sitthi",
+        "ratsa_phu_ma_chai_sitthi",
+        "phak_thi_chana",
+        "thi_nang_phak_thi_chana",
+        "khanaen_phak_thi_chana"
+      ],
+      "source": "https://th.wikipedia.org/wiki/การเลือกตั้งในประเทศไทย",
+      "updated": "2026-12",
+      "size": 19219,
+      "files": {
+        "csv": {
+          "name": "th-kan-lueaktang-so-so-thuapai_TH.csv",
+          "size": 7672
+        },
+        "xlsx": {
+          "name": "th-kan-lueaktang-so-so-thuapai_TH.xlsx",
+          "size": 9450
         }
       }
     },

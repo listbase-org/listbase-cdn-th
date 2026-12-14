@@ -1,0 +1,412 @@
+{
+  "id": "th-kan-lueaktang-so-so-thuapai",
+  "name": "การเลือกตั้งสมาชิกสภาผู้แทนราษฎรไทยเป็นการทั่วไปทุกครั้ง",
+  "title": "การเลือกตั้งสมาชิกสภาผู้แทนราษฎรไทยเป็นการทั่วไปทุกครั้ง",
+  "description": "สถิติการเลือกตั้ง ส.ส. ทั่วไปของไทยทุกครั้งตั้งแต่ พ.ศ. 2476: รูปแบบการเลือกตั้ง จำนวน ส.ส. ผู้มีสิทธิ ผู้มาใช้สิทธิและร้อยละ พรรคที่ได้ที่นั่งมากที่สุดพร้อมจำนวนที่นั่งและคะแนน",
+  "category": "politics",
+  "source": "https://th.wikipedia.org/wiki/การเลือกตั้งในประเทศไทย",
+  "source_url": "https://th.wikipedia.org/wiki/การเลือกตั้งในประเทศไทย",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "kan_lueaktang",
+      "label": "Kan Lueaktang",
+      "type": "string"
+    },
+    {
+      "key": "rup_baep",
+      "label": "Rup Baep",
+      "type": "string"
+    },
+    {
+      "key": "jamnuan_so_so",
+      "label": "Jamnuan So So",
+      "type": "string"
+    },
+    {
+      "key": "phu_mi_sitthi",
+      "label": "Phu Mi Sitthi",
+      "type": "number"
+    },
+    {
+      "key": "phu_ma_chai_sitthi",
+      "label": "Phu Ma Chai Sitthi",
+      "type": "number"
+    },
+    {
+      "key": "ratsa_phu_ma_chai_sitthi",
+      "label": "Ratsa Phu Ma Chai Sitthi",
+      "type": "number"
+    },
+    {
+      "key": "phak_thi_chana",
+      "label": "Phak Thi Chana",
+      "type": "string"
+    },
+    {
+      "key": "thi_nang_phak_thi_chana",
+      "label": "Thi Nang Phak Thi Chana",
+      "type": "number"
+    },
+    {
+      "key": "khanaen_phak_thi_chana",
+      "label": "Khanaen Phak Thi Chana",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kan_lueaktang": "ครั้งที่ 1 (พ.ศ. 2476)",
+      "rup_baep": "ทางอ้อม",
+      "jamnuan_so_so": "78 จาก 156",
+      "phu_mi_sitthi": 4278231,
+      "phu_ma_chai_sitthi": 1773532,
+      "ratsa_phu_ma_chai_sitthi": 41.45,
+      "phak_thi_chana": "ไม่มี ส.ส. คนใดสังกัดพรรค",
+      "thi_nang_phak_thi_chana": "",
+      "khanaen_phak_thi_chana": ""
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 2 (พ.ศ. 2480)",
+      "rup_baep": "แบ่งเขตคะแนนสูงสุด",
+      "jamnuan_so_so": "91 จาก 182",
+      "phu_mi_sitthi": 6123239,
+      "phu_ma_chai_sitthi": 2462535,
+      "ratsa_phu_ma_chai_sitthi": 40.22,
+      "phak_thi_chana": "ไม่มี ส.ส. คนใดสังกัดพรรค",
+      "thi_nang_phak_thi_chana": "",
+      "khanaen_phak_thi_chana": ""
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 3 (พ.ศ. 2481)",
+      "rup_baep": "แบ่งเขตคะแนนสูงสุด",
+      "jamnuan_so_so": "91 จาก 182",
+      "phu_mi_sitthi": 6310172,
+      "phu_ma_chai_sitthi": 2210332,
+      "ratsa_phu_ma_chai_sitthi": 35.05,
+      "phak_thi_chana": "ไม่มี ส.ส. คนใดสังกัดพรรค",
+      "thi_nang_phak_thi_chana": "",
+      "khanaen_phak_thi_chana": ""
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 4 (มกราคม พ.ศ. 2489)",
+      "rup_baep": "แบ่งเขตคะแนนสูงสุด",
+      "jamnuan_so_so": "96 จาก 192",
+      "phu_mi_sitthi": 6431827,
+      "phu_ma_chai_sitthi": 2091827,
+      "ratsa_phu_ma_chai_sitthi": 32.52,
+      "phak_thi_chana": "ไม่มี ส.ส. คนใดสังกัดพรรค",
+      "thi_nang_phak_thi_chana": "",
+      "khanaen_phak_thi_chana": ""
+    },
+    {
+      "kan_lueaktang": "เพิ่มเติม (สิงหาคม พ.ศ. 2489)",
+      "rup_baep": "แบ่งเขตคะแนนสูงสุด",
+      "jamnuan_so_so": "82 จาก 186",
+      "phu_mi_sitthi": 5819662,
+      "phu_ma_chai_sitthi": 2026823,
+      "ratsa_phu_ma_chai_sitthi": 34.92,
+      "phak_thi_chana": "แนวรัฐธรรมนูญ",
+      "thi_nang_phak_thi_chana": 57,
+      "khanaen_phak_thi_chana": ""
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 5 (พ.ศ. 2491)",
+      "rup_baep": "แบ่งเขตหลายเบอร์ (รวมเขตจังหวัด)",
+      "jamnuan_so_so": "99 จาก 186",
+      "phu_mi_sitthi": 7176891,
+      "phu_ma_chai_sitthi": 2177464,
+      "ratsa_phu_ma_chai_sitthi": 29.5,
+      "phak_thi_chana": "ประชาธิปัตย์",
+      "thi_nang_phak_thi_chana": 53,
+      "khanaen_phak_thi_chana": ""
+    },
+    {
+      "kan_lueaktang": "เพิ่มเติม (พ.ศ. 2492)",
+      "rup_baep": "แบ่งเขตหลายเบอร์ (รวมเขตจังหวัด)",
+      "jamnuan_so_so": "21 จาก 207",
+      "phu_mi_sitthi": 3518276,
+      "phu_ma_chai_sitthi": 870208,
+      "ratsa_phu_ma_chai_sitthi": 24.27,
+      "phak_thi_chana": "ไม่มี ส.ส. คนใดสังกัดพรรค",
+      "thi_nang_phak_thi_chana": "",
+      "khanaen_phak_thi_chana": ""
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 6 (พ.ศ. 2495)",
+      "rup_baep": "แบ่งเขตหลายเบอร์ (รวมเขตจังหวัด)",
+      "jamnuan_so_so": "123 จาก 246",
+      "phu_mi_sitthi": 7602591,
+      "phu_ma_chai_sitthi": 2961191,
+      "ratsa_phu_ma_chai_sitthi": 38.95,
+      "phak_thi_chana": "ไม่มี ส.ส. คนใดสังกัดพรรค",
+      "thi_nang_phak_thi_chana": "",
+      "khanaen_phak_thi_chana": ""
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 7 (กุมภาพันธ์ พ.ศ. 2500)",
+      "rup_baep": "แบ่งเขตหลายเบอร์ (รวมเขตจังหวัด)",
+      "jamnuan_so_so": "160 จาก 283",
+      "phu_mi_sitthi": 9859039,
+      "phu_ma_chai_sitthi": 5668666,
+      "ratsa_phu_ma_chai_sitthi": 57.5,
+      "phak_thi_chana": "เสรีมนังคศิลา",
+      "thi_nang_phak_thi_chana": 86,
+      "khanaen_phak_thi_chana": ""
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 8 (ธันวาคม พ.ศ. 2500)",
+      "rup_baep": "แบ่งเขตหลายเบอร์ (รวมเขตจังหวัด)",
+      "jamnuan_so_so": "160 จาก 281",
+      "phu_mi_sitthi": 9917417,
+      "phu_ma_chai_sitthi": 4370789,
+      "ratsa_phu_ma_chai_sitthi": 44.07,
+      "phak_thi_chana": "สหภูมิ",
+      "thi_nang_phak_thi_chana": 44,
+      "khanaen_phak_thi_chana": ""
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 9 (พ.ศ. 2512)",
+      "rup_baep": "แบ่งเขตหลายเบอร์ (รวมเขตจังหวัด)",
+      "jamnuan_so_so": "219",
+      "phu_mi_sitthi": 14820400,
+      "phu_ma_chai_sitthi": 7289837,
+      "ratsa_phu_ma_chai_sitthi": 49.16,
+      "phak_thi_chana": "สหประชาไทย",
+      "thi_nang_phak_thi_chana": 75,
+      "khanaen_phak_thi_chana": ""
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 10 (พ.ศ. 2518)",
+      "rup_baep": "แบ่งเขตหลายเบอร์",
+      "jamnuan_so_so": "269",
+      "phu_mi_sitthi": 20243791,
+      "phu_ma_chai_sitthi": 9549924,
+      "ratsa_phu_ma_chai_sitthi": 47.17,
+      "phak_thi_chana": "ประชาธิปัตย์",
+      "thi_nang_phak_thi_chana": 72,
+      "khanaen_phak_thi_chana": "17.23%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 11 (พ.ศ. 2519)",
+      "rup_baep": "แบ่งเขตหลายเบอร์",
+      "jamnuan_so_so": "279",
+      "phu_mi_sitthi": 20623430,
+      "phu_ma_chai_sitthi": 9072629,
+      "ratsa_phu_ma_chai_sitthi": 43.69,
+      "phak_thi_chana": "ประชาธิปัตย์",
+      "thi_nang_phak_thi_chana": 114,
+      "khanaen_phak_thi_chana": "25.31%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 12 (พ.ศ. 2522)",
+      "rup_baep": "แบ่งเขตหลายเบอร์",
+      "jamnuan_so_so": "301",
+      "phu_mi_sitthi": 21283790,
+      "phu_ma_chai_sitthi": 9344045,
+      "ratsa_phu_ma_chai_sitthi": 43.9,
+      "phak_thi_chana": "กิจสังคม (ฝ่ายค้าน)",
+      "thi_nang_phak_thi_chana": 88,
+      "khanaen_phak_thi_chana": "21.26%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 13 (พ.ศ. 2526)",
+      "rup_baep": "แบ่งเขตหลายเบอร์",
+      "jamnuan_so_so": "324",
+      "phu_mi_sitthi": 24224470,
+      "phu_ma_chai_sitthi": 12295339,
+      "ratsa_phu_ma_chai_sitthi": 50.76,
+      "phak_thi_chana": "ชาติไทย (ฝ่ายค้าน)",
+      "thi_nang_phak_thi_chana": 110,
+      "khanaen_phak_thi_chana": "23.8%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 14 (พ.ศ. 2529)",
+      "rup_baep": "แบ่งเขตหลายเบอร์",
+      "jamnuan_so_so": "347",
+      "phu_mi_sitthi": 26224470,
+      "phu_ma_chai_sitthi": 16670957,
+      "ratsa_phu_ma_chai_sitthi": 61.43,
+      "phak_thi_chana": "ประชาธิปัตย์",
+      "thi_nang_phak_thi_chana": 100,
+      "khanaen_phak_thi_chana": "22.52%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 15 (พ.ศ. 2531)",
+      "rup_baep": "แบ่งเขตหลายเบอร์",
+      "jamnuan_so_so": "357",
+      "phu_mi_sitthi": 26658638,
+      "phu_ma_chai_sitthi": 16944931,
+      "ratsa_phu_ma_chai_sitthi": 63.56,
+      "phak_thi_chana": "ชาติไทย",
+      "thi_nang_phak_thi_chana": 87,
+      "khanaen_phak_thi_chana": "19.29%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 16 (มีนาคม พ.ศ. 2535)",
+      "rup_baep": "แบ่งเขตหลายเบอร์",
+      "jamnuan_so_so": "360",
+      "phu_mi_sitthi": 31660156,
+      "phu_ma_chai_sitthi": 19622322,
+      "ratsa_phu_ma_chai_sitthi": 59.24,
+      "phak_thi_chana": "สามัคคีธรรม",
+      "thi_nang_phak_thi_chana": 79,
+      "khanaen_phak_thi_chana": "19.27%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 17 (กันยายน พ.ศ. 2535)",
+      "rup_baep": "แบ่งเขตหลายเบอร์",
+      "jamnuan_so_so": "360",
+      "phu_mi_sitthi": 31660156,
+      "phu_ma_chai_sitthi": 19622322,
+      "ratsa_phu_ma_chai_sitthi": 61.59,
+      "phak_thi_chana": "ประชาธิปัตย์",
+      "thi_nang_phak_thi_chana": 79,
+      "khanaen_phak_thi_chana": "21.02%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 18 (พ.ศ. 2538)",
+      "rup_baep": "แบ่งเขตหลายเบอร์",
+      "jamnuan_so_so": "391",
+      "phu_mi_sitthi": 37817983,
+      "phu_ma_chai_sitthi": 23462748,
+      "ratsa_phu_ma_chai_sitthi": 62.04,
+      "phak_thi_chana": "ชาติไทย",
+      "thi_nang_phak_thi_chana": 92,
+      "khanaen_phak_thi_chana": "22.83%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 19 (พ.ศ. 2539)",
+      "rup_baep": "แบ่งเขตหลายเบอร์",
+      "jamnuan_so_so": "395",
+      "phu_mi_sitthi": 38564836,
+      "phu_ma_chai_sitthi": 24040836,
+      "ratsa_phu_ma_chai_sitthi": 62.42,
+      "phak_thi_chana": "ความหวังใหม่",
+      "thi_nang_phak_thi_chana": 125,
+      "khanaen_phak_thi_chana": "29.14%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 20 (พ.ศ. 2544)",
+      "rup_baep": "ระบบคู่ขนาน (แบ่งเขตคะแนนสูงสุด + บัญชีรายชื่อ)",
+      "jamnuan_so_so": "500 (400+100)",
+      "phu_mi_sitthi": 42759001,
+      "phu_ma_chai_sitthi": 29909271,
+      "ratsa_phu_ma_chai_sitthi": 69.95,
+      "phak_thi_chana": "ไทยรักไทย",
+      "thi_nang_phak_thi_chana": 248,
+      "khanaen_phak_thi_chana": "39.91%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 21 (พ.ศ. 2548)",
+      "rup_baep": "ระบบคู่ขนาน (แบ่งเขตคะแนนสูงสุด + บัญชีรายชื่อ)",
+      "jamnuan_so_so": "500 (400+100)",
+      "phu_mi_sitthi": 44572101,
+      "phu_ma_chai_sitthi": 32341330,
+      "ratsa_phu_ma_chai_sitthi": 72.56,
+      "phak_thi_chana": "ไทยรักไทย",
+      "thi_nang_phak_thi_chana": 377,
+      "khanaen_phak_thi_chana": "60.48%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 22 (พ.ศ. 2549)",
+      "rup_baep": "ระบบคู่ขนาน (แบ่งเขตคะแนนสูงสุด + บัญชีรายชื่อ)",
+      "jamnuan_so_so": "500 (400+100)",
+      "phu_mi_sitthi": 44778628,
+      "phu_ma_chai_sitthi": 29088209,
+      "ratsa_phu_ma_chai_sitthi": 64.77,
+      "phak_thi_chana": "ไทยรักไทย",
+      "thi_nang_phak_thi_chana": 461,
+      "khanaen_phak_thi_chana": "59.91%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 22 (พ.ศ. 2549)",
+      "rup_baep": "ระบบคู่ขนาน (แบ่งเขตคะแนนสูงสุด + บัญชีรายชื่อ)",
+      "jamnuan_so_so": "500 (400+100)",
+      "phu_mi_sitthi": 44778628,
+      "phu_ma_chai_sitthi": 29088209,
+      "ratsa_phu_ma_chai_sitthi": 64.77,
+      "phak_thi_chana": "การเลือกตั้งเป็นโมฆะ",
+      "thi_nang_phak_thi_chana": "การเลือกตั้งเป็นโมฆะ",
+      "khanaen_phak_thi_chana": "การเลือกตั้งเป็นโมฆะ"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 23 (พ.ศ. 2550)",
+      "rup_baep": "ระบบคู่ขนาน (แบ่งเขตหลายเบอร์ + สัดส่วน)",
+      "jamnuan_so_so": "480 (400+80)",
+      "phu_mi_sitthi": 44002593,
+      "phu_ma_chai_sitthi": 32792246,
+      "ratsa_phu_ma_chai_sitthi": 74.52,
+      "phak_thi_chana": "พลังประชาชน",
+      "thi_nang_phak_thi_chana": 233,
+      "khanaen_phak_thi_chana": "38.61%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 24 (พ.ศ. 2554)",
+      "rup_baep": "ระบบคู่ขนาน (แบ่งเขตคะแนนสูงสุด + บัญชีรายชื่อ)",
+      "jamnuan_so_so": "500 (375+125)",
+      "phu_mi_sitthi": 46939549,
+      "phu_ma_chai_sitthi": 35220208,
+      "ratsa_phu_ma_chai_sitthi": 75.03,
+      "phak_thi_chana": "เพื่อไทย",
+      "thi_nang_phak_thi_chana": 265,
+      "khanaen_phak_thi_chana": "47.03%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 25 (พ.ศ. 2557)",
+      "rup_baep": "ระบบคู่ขนาน (แบ่งเขตคะแนนสูงสุด + บัญชีรายชื่อ)",
+      "jamnuan_so_so": "500 (375+125)",
+      "phu_mi_sitthi": 43024042,
+      "phu_ma_chai_sitthi": 20531073,
+      "ratsa_phu_ma_chai_sitthi": 47.72,
+      "phak_thi_chana": "การเลือกตั้งเป็นโมฆะ",
+      "thi_nang_phak_thi_chana": "การเลือกตั้งเป็นโมฆะ",
+      "khanaen_phak_thi_chana": "การเลือกตั้งเป็นโมฆะ"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 26 (พ.ศ. 2562)",
+      "rup_baep": "ระบบเสียงเดียวผสม (แบ่งเขตคะแนนสูงสุด + บัญชีรายชื่อ)",
+      "jamnuan_so_so": "500 (350+150)",
+      "phu_mi_sitthi": 51239638,
+      "phu_ma_chai_sitthi": 38268375,
+      "ratsa_phu_ma_chai_sitthi": 74.69,
+      "phak_thi_chana": "เพื่อไทย (ฝ่ายค้าน)",
+      "thi_nang_phak_thi_chana": 136,
+      "khanaen_phak_thi_chana": "21.92%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 27 (พ.ศ. 2566)",
+      "rup_baep": "ระบบคู่ขนาน (แบ่งเขตคะแนนสูงสุด + บัญชีรายชื่อ)",
+      "jamnuan_so_so": "500 (400+100)",
+      "phu_mi_sitthi": 52287045,
+      "phu_ma_chai_sitthi": 39293867,
+      "ratsa_phu_ma_chai_sitthi": 75.22,
+      "phak_thi_chana": "ก้าวไกล (ฝ่ายค้าน)",
+      "thi_nang_phak_thi_chana": 151,
+      "khanaen_phak_thi_chana": "36.54%"
+    },
+    {
+      "kan_lueaktang": "ครั้งที่ 28 (พ.ศ. 2569)",
+      "rup_baep": "ระบบคู่ขนาน (แบ่งเขตคะแนนสูงสุด + บัญชีรายชื่อ)",
+      "jamnuan_so_so": "500 (400+100)",
+      "phu_mi_sitthi": 52933610,
+      "phu_ma_chai_sitthi": 37807812,
+      "ratsa_phu_ma_chai_sitthi": 71.43,
+      "phak_thi_chana": "ภูมิใจไทย",
+      "thi_nang_phak_thi_chana": 192,
+      "khanaen_phak_thi_chana": "18.64%"
+    }
+  ],
+  "meta": {
+    "title": "การเลือกตั้งสมาชิกสภาผู้แทนราษฎรไทยเป็นการทั่วไปทุกครั้ง - ดาวน์โหลดฟรี",
+    "description": "สถิติการเลือกตั้ง ส.ส. ทั่วไปของไทยทุกครั้งตั้งแต่ พ.ศ. 2476: รูปแบบการเลือกตั้ง จำนวน ส.ส. ผู้มีสิทธิ ผู้มาใช้สิทธิและร้อยละ พรรคที่ได้ที่นั่งมากที่สุดพร้อมจำนวนที่นั่งและคะแนน มีทั้งหมด 31 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "การเลือกตั้งสมาชิกสภาผู้แทนราษฎรไทยเป็นการทั่วไปทุกครั้ง | ListBase",
+    "seo_description": "ดาวน์โหลด การเลือกตั้งสมาชิกสภาผู้แทนราษฎรไทยเป็นการทั่วไปทุกครั้ง — 31 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 31 รายการ / 9 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://th.wikipedia.org/wiki/การเลือกตั้งในประเทศไทย"
+    ]
+  }
+}
