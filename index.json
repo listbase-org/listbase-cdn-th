@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-14T02:40:39.499Z",
-  "total_datasets": 876,
-  "total_records": 317142,
+  "generated": "2026-12-14T02:40:48.418Z",
+  "total_datasets": 877,
+  "total_records": 317258,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "economy",
@@ -727,6 +727,30 @@
         "xlsx": {
           "name": "th-sinlapin-haeng-chat_TH.xlsx",
           "size": 17884
+        }
+      }
+    },
+    {
+      "id": "th-sinlapin-sinlapathon",
+      "name": "ทะเบียนศิลปินศิลปาธร (ศิลปินร่วมสมัยดีเด่น)",
+      "category": "culture",
+      "record_count": 116,
+      "columns": [
+        "pi_thi_dai_rap",
+        "chue",
+        "sakha"
+      ],
+      "source": "https://data.go.th/dataset/silpathorn",
+      "updated": "2026-12",
+      "size": 23126,
+      "files": {
+        "csv": {
+          "name": "th-sinlapin-sinlapathon_TH.csv",
+          "size": 12520
+        },
+        "xlsx": {
+          "name": "th-sinlapin-sinlapathon_TH.xlsx",
+          "size": 10675
         }
       }
     },
