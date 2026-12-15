@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-14T02:40:48.418Z",
-  "total_datasets": 877,
-  "total_records": 317258,
+  "generated": "2026-12-15T02:22:01.686Z",
+  "total_datasets": 878,
+  "total_records": 317336,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -8813,6 +8813,38 @@
         "xlsx": {
           "name": "thailand-regions_TH.xlsx",
           "size": 7672
+        }
+      }
+    },
+    {
+      "id": "th-attra-kan-kha-tua-tai-rai-changwat-2561",
+      "name": "อัตราการฆ่าตัวตายสำเร็จรายจังหวัด พ.ศ. 2561",
+      "category": "health",
+      "record_count": 78,
+      "columns": [
+        "changwat",
+        "khet_sukkhaphap",
+        "prachakon_chai",
+        "prachakon_ying",
+        "prachakon_ruam",
+        "khatuatai_chai",
+        "khatuatai_ying",
+        "khatuatai_ruam",
+        "attra_tor_saen_chai",
+        "attra_tor_saen_ying",
+        "attra_tor_saen_ruam"
+      ],
+      "source": "https://catalog.dmh.go.th/dataset/45ef2f32-2b75-47be-b3e6-5bc7e5b280a4",
+      "updated": "2026-12",
+      "size": 32402,
+      "files": {
+        "csv": {
+          "name": "th-attra-kan-kha-tua-tai-rai-changwat-2561_TH.csv",
+          "size": 7473
+        },
+        "xlsx": {
+          "name": "th-attra-kan-kha-tua-tai-rai-changwat-2561_TH.xlsx",
+          "size": 12499
         }
       }
     },
