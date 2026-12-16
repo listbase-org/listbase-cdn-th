@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-16T02:21:16.632Z",
-  "total_datasets": 879,
-  "total_records": 317364,
+  "generated": "2026-12-16T02:24:55.514Z",
+  "total_datasets": 880,
+  "total_records": 319613,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "economy",
@@ -462,6 +462,30 @@
         "xlsx": {
           "name": "th-dok-mai-pracham-changwat_TH.xlsx",
           "size": 10205
+        }
+      }
+    },
+    {
+      "id": "th-khana-nak-sadaeng-phuenban",
+      "name": "ทำเนียบคณะนักแสดงพื้นบ้านทั่วประเทศไทย",
+      "category": "culture",
+      "record_count": 2249,
+      "columns": [
+        "troupe_name",
+        "performance_type",
+        "province"
+      ],
+      "source": "https://culture.gdcatalog.go.th/dataset/d3fb54f8-f1f2-47f7-b266-945bd25daca3",
+      "updated": "2026-12",
+      "size": 432746,
+      "files": {
+        "csv": {
+          "name": "th-khana-nak-sadaeng-phuenban_TH.csv",
+          "size": 250162
+        },
+        "xlsx": {
+          "name": "th-khana-nak-sadaeng-phuenban_TH.xlsx",
+          "size": 72196
         }
       }
     },
