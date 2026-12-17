@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-16T02:24:55.514Z",
-  "total_datasets": 880,
-  "total_records": 319613,
+  "generated": "2026-12-17T02:19:14.156Z",
+  "total_datasets": 881,
+  "total_records": 319672,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -25693,6 +25693,34 @@
         "xlsx": {
           "name": "th-ratthamontri-thongthiao-lae-kila_TH.xlsx",
           "size": 8052
+        }
+      }
+    },
+    {
+      "id": "th-rup-pan-sung-thi-sut",
+      "name": "รูปปั้นที่สูงที่สุดในประเทศไทย",
+      "category": "tourism",
+      "record_count": 59,
+      "columns": [
+        "rank",
+        "name",
+        "location",
+        "province",
+        "height_m",
+        "depicts",
+        "completed"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายชื่อรูปปั้นที่สูงที่สุดในประเทศไทย",
+      "updated": "2026-12",
+      "size": 27806,
+      "files": {
+        "csv": {
+          "name": "th-rup-pan-sung-thi-sut_TH.csv",
+          "size": 16925
+        },
+        "xlsx": {
+          "name": "th-rup-pan-sung-thi-sut_TH.xlsx",
+          "size": 11695
         }
       }
     },
