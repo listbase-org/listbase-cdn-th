@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-18T02:16:05.386Z",
-  "total_datasets": 882,
-  "total_records": 319707,
+  "generated": "2026-12-18T02:16:15.362Z",
+  "total_datasets": 883,
+  "total_records": 319725,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1265,6 +1265,32 @@
         "xlsx": {
           "name": "th-ratthamontri-sueksathikan_TH.xlsx",
           "size": 12289
+        }
+      }
+    },
+    {
+      "id": "th-rongrian-chulabhorn",
+      "name": "รายชื่อโรงเรียนวิทยาศาสตร์จุฬาภรณราชวิทยาลัย",
+      "category": "education",
+      "record_count": 18,
+      "columns": [
+        "number",
+        "school",
+        "founded_date",
+        "service_area_provinces",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 13279,
+      "files": {
+        "csv": {
+          "name": "th-rongrian-chulabhorn_TH.csv",
+          "size": 8647
+        },
+        "xlsx": {
+          "name": "th-rongrian-chulabhorn_TH.xlsx",
+          "size": 8550
         }
       }
     },
