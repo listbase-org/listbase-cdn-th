@@ -1,0 +1,336 @@
+{
+  "id": "th-thesaban-nakhon",
+  "name": "รายชื่อเทศบาลนครในประเทศไทย",
+  "title": "รายชื่อเทศบาลนครในประเทศไทย",
+  "description": "รายชื่อเทศบาลนครทั้งหมดในประเทศไทย พร้อมจังหวัด พื้นที่ (ตร.กม.) และจำนวนประชากร ณ สิ้นปี พ.ศ. 2568",
+  "category": "society",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "municipality",
+      "label": "Municipality",
+      "type": "string"
+    },
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "area_sq_km",
+      "label": "Area Sq Km",
+      "type": "number"
+    },
+    {
+      "key": "population_2568",
+      "label": "Population 2568",
+      "type": "number"
+    },
+    {
+      "key": "density_per_sq_km",
+      "label": "Density Per Sq Km",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "municipality": "เทศบาลนครนนทบุรี",
+      "province": "นนทบุรี",
+      "area_sq_km": 38.9,
+      "population_2568": 239041,
+      "density_per_sq_km": 6145.01
+    },
+    {
+      "rank": 2,
+      "municipality": "เทศบาลนครปากเกร็ด",
+      "province": "นนทบุรี",
+      "area_sq_km": 36.04,
+      "population_2568": 187449,
+      "density_per_sq_km": 5201.14
+    },
+    {
+      "rank": 3,
+      "municipality": "เทศบาลนครเจ้าพระยาสุรศักดิ์",
+      "province": "ชลบุรี",
+      "area_sq_km": 276.98,
+      "population_2568": 162222,
+      "density_per_sq_km": 585.68
+    },
+    {
+      "rank": 4,
+      "municipality": "เทศบาลนครหาดใหญ่",
+      "province": "สงขลา",
+      "area_sq_km": 21,
+      "population_2568": 138582,
+      "density_per_sq_km": 6599.14
+    },
+    {
+      "rank": 5,
+      "municipality": "เทศบาลนครสุราษฎร์ธานี",
+      "province": "สุราษฎร์ธานี",
+      "area_sq_km": 68.97,
+      "population_2568": 130122,
+      "density_per_sq_km": 1886.64
+    },
+    {
+      "rank": 6,
+      "municipality": "เทศบาลนครอุดรธานี",
+      "province": "อุดรธานี",
+      "area_sq_km": 47.7,
+      "population_2568": 112331,
+      "density_per_sq_km": 2354.95
+    },
+    {
+      "rank": 7,
+      "municipality": "เทศบาลนครเชียงใหม่",
+      "province": "เชียงใหม่",
+      "area_sq_km": 40.22,
+      "population_2568": 111809,
+      "density_per_sq_km": 2779.94
+    },
+    {
+      "rank": 8,
+      "municipality": "เทศบาลนครนครราชสีมา",
+      "province": "นครราชสีมา",
+      "area_sq_km": 37.5,
+      "population_2568": 110641,
+      "density_per_sq_km": 2950.43
+    },
+    {
+      "rank": 9,
+      "municipality": "เทศบาลนครขอนแก่น",
+      "province": "ขอนแก่น",
+      "area_sq_km": 46,
+      "population_2568": 98460,
+      "density_per_sq_km": 2140.43
+    },
+    {
+      "rank": 10,
+      "municipality": "เทศบาลนครแหลมฉบัง",
+      "province": "ชลบุรี",
+      "area_sq_km": 88.59,
+      "population_2568": 94051,
+      "density_per_sq_km": 1061.64
+    },
+    {
+      "rank": 11,
+      "municipality": "เทศบาลนครนครศรีธรรมราช",
+      "province": "นครศรีธรรมราช",
+      "area_sq_km": 22.56,
+      "population_2568": 93617,
+      "density_per_sq_km": 4149.69
+    },
+    {
+      "rank": 12,
+      "municipality": "เทศบาลนครรังสิต",
+      "province": "ปทุมธานี",
+      "area_sq_km": 20.8,
+      "population_2568": 85078,
+      "density_per_sq_km": 4090.29
+    },
+    {
+      "rank": 13,
+      "municipality": "เทศบาลนครมาบตาพุด",
+      "province": "ระยอง",
+      "area_sq_km": 144.57,
+      "population_2568": 81100,
+      "density_per_sq_km": 560.97
+    },
+    {
+      "rank": 14,
+      "municipality": "เทศบาลนครเชียงราย",
+      "province": "เชียงราย",
+      "area_sq_km": 60.85,
+      "population_2568": 73712,
+      "density_per_sq_km": 1211.37
+    },
+    {
+      "rank": 15,
+      "municipality": "เทศบาลนครนครสวรรค์",
+      "province": "นครสวรรค์",
+      "area_sq_km": 27.87,
+      "population_2568": 74399,
+      "density_per_sq_km": 2669.5
+    },
+    {
+      "rank": 16,
+      "municipality": "เทศบาลนครเกาะสมุย",
+      "province": "สุราษฎร์ธานี",
+      "area_sq_km": 252,
+      "population_2568": 70999,
+      "density_per_sq_km": 281.74
+    },
+    {
+      "rank": 17,
+      "municipality": "เทศบาลนครภูเก็ต",
+      "province": "ภูเก็ต",
+      "area_sq_km": 12,
+      "population_2568": 69690,
+      "density_per_sq_km": 5807.5
+    },
+    {
+      "rank": 18,
+      "municipality": "เทศบาลนครบ้านสวน",
+      "province": "ชลบุรี",
+      "area_sq_km": 19.5,
+      "population_2568": 69143,
+      "density_per_sq_km": 3545.79
+    },
+    {
+      "rank": 19,
+      "municipality": "เทศบาลนครอุบลราชธานี",
+      "province": "อุบลราชธานี",
+      "area_sq_km": 29.04,
+      "population_2568": 67555,
+      "density_per_sq_km": 2326.27
+    },
+    {
+      "rank": 20,
+      "municipality": "เทศบาลนครนครปฐม",
+      "province": "นครปฐม",
+      "area_sq_km": 19.85,
+      "population_2568": 64980,
+      "density_per_sq_km": 3273.55
+    },
+    {
+      "rank": 21,
+      "municipality": "เทศบาลนครหัวหิน",
+      "province": "ประจวบคีรีขันธ์",
+      "area_sq_km": 86.36,
+      "population_2568": 60950,
+      "density_per_sq_km": 705.77
+    },
+    {
+      "rank": 22,
+      "municipality": "เทศบาลนครพิษณุโลก",
+      "province": "พิษณุโลก",
+      "area_sq_km": 18.26,
+      "population_2568": 60108,
+      "density_per_sq_km": 3291.79
+    },
+    {
+      "rank": 23,
+      "municipality": "เทศบาลนครยะลา",
+      "province": "ยะลา",
+      "area_sq_km": 19,
+      "population_2568": 58429,
+      "density_per_sq_km": 3075.21
+    },
+    {
+      "rank": 24,
+      "municipality": "เทศบาลนครระยอง",
+      "province": "ระยอง",
+      "area_sq_km": 16.95,
+      "population_2568": 57614,
+      "density_per_sq_km": 3399.06
+    },
+    {
+      "rank": 25,
+      "municipality": "เทศบาลนครอ้อมน้อย",
+      "province": "สมุทรสาคร",
+      "area_sq_km": 30.4,
+      "population_2568": 53755,
+      "density_per_sq_km": 1768.26
+    },
+    {
+      "rank": 26,
+      "municipality": "เทศบาลนครตรัง",
+      "province": "ตรัง",
+      "area_sq_km": 14.77,
+      "population_2568": 53216,
+      "density_per_sq_km": 3602.98
+    },
+    {
+      "rank": 27,
+      "municipality": "เทศบาลนครสงขลา",
+      "province": "สงขลา",
+      "area_sq_km": 9.27,
+      "population_2568": 52583,
+      "density_per_sq_km": 5672.38
+    },
+    {
+      "rank": 28,
+      "municipality": "เทศบาลนครบางบัวทอง",
+      "province": "นนทบุรี",
+      "area_sq_km": 13.5,
+      "population_2568": 52518,
+      "density_per_sq_km": 3890.22
+    },
+    {
+      "rank": 29,
+      "municipality": "เทศบาลนครบุรีรัมย์",
+      "province": "บุรีรัมย์",
+      "area_sq_km": 75.44,
+      "population_2568": 50203,
+      "density_per_sq_km": 665.47
+    },
+    {
+      "rank": 30,
+      "municipality": "เทศบาลนครสกลนคร",
+      "province": "สกลนคร",
+      "area_sq_km": 54.54,
+      "population_2568": 49423,
+      "density_per_sq_km": 906.18
+    },
+    {
+      "rank": 31,
+      "municipality": "เทศบาลนครสมุทรสาคร",
+      "province": "สมุทรสาคร",
+      "area_sq_km": 10.33,
+      "population_2568": 49349,
+      "density_per_sq_km": 4777.25
+    },
+    {
+      "rank": 32,
+      "municipality": "เทศบาลนครลำปาง",
+      "province": "ลำปาง",
+      "area_sq_km": 22.17,
+      "population_2568": 46965,
+      "density_per_sq_km": 2118.4
+    },
+    {
+      "rank": 33,
+      "municipality": "เทศบาลนครพระนครศรีอยุธยา",
+      "province": "พระนครศรีอยุธยา",
+      "area_sq_km": 14.84,
+      "population_2568": 46428,
+      "density_per_sq_km": 3128.57
+    },
+    {
+      "rank": 34,
+      "municipality": "เทศบาลนครสมุทรปราการ",
+      "province": "สมุทรปราการ",
+      "area_sq_km": 7.33,
+      "population_2568": 43618,
+      "density_per_sq_km": 5950.61
+    },
+    {
+      "rank": 35,
+      "municipality": "เทศบาลนครแม่สอด",
+      "province": "ตาก",
+      "area_sq_km": 27.2,
+      "population_2568": 42787,
+      "density_per_sq_km": 1573.05
+    }
+  ],
+  "meta": {
+    "title": "รายชื่อเทศบาลนครในประเทศไทย - ดาวน์โหลดฟรี",
+    "description": "รายชื่อเทศบาลนครทั้งหมดในประเทศไทย พร้อมจังหวัด พื้นที่ (ตร.กม.) และจำนวนประชากร ณ สิ้นปี พ.ศ. 2568 มีทั้งหมด 35 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "รายชื่อเทศบาลนครในประเทศไทย | ListBase",
+    "seo_description": "ดาวน์โหลด รายชื่อเทศบาลนครในประเทศไทย — 35 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 35 รายการ / 6 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: open data"
+    ]
+  }
+}

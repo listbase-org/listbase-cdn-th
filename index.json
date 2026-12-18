@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-17T02:19:14.156Z",
-  "total_datasets": 881,
-  "total_records": 319672,
+  "generated": "2026-12-18T02:16:05.386Z",
+  "total_datasets": 882,
+  "total_records": 319707,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -24484,6 +24484,33 @@
         "xlsx": {
           "name": "th-sokanatakam-phaibat_TH.xlsx",
           "size": 122455
+        }
+      }
+    },
+    {
+      "id": "th-thesaban-nakhon",
+      "name": "รายชื่อเทศบาลนครในประเทศไทย",
+      "category": "society",
+      "record_count": 35,
+      "columns": [
+        "rank",
+        "municipality",
+        "province",
+        "area_sq_km",
+        "population_2568",
+        "density_per_sq_km"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11009,
+      "files": {
+        "csv": {
+          "name": "th-thesaban-nakhon_TH.csv",
+          "size": 3980
+        },
+        "xlsx": {
+          "name": "th-thesaban-nakhon_TH.xlsx",
+          "size": 8727
         }
       }
     },
