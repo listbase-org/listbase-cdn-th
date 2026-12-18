@@ -1,0 +1,408 @@
+{
+  "id": "th-datchani-set-raipi",
+  "name": "ดัชนีราคาหุ้นตลาดหลักทรัพย์แห่งประเทศไทย (SET Index) รายปี",
+  "title": "ดัชนีราคาหุ้นตลาดหลักทรัพย์แห่งประเทศไทย (SET Index) รายปี",
+  "description": "ข้อมูลดัชนีราคาหุ้นตลาดหลักทรัพย์แห่งประเทศไทย (SET Index) ณ วันปิดปี การเปลี่ยนแปลงเป็นจุดและร้อยละตั้งแต่ปี พ.ศ. 2518 ถึงปัจจุบัน",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 51,
+  "columns": [
+    {
+      "key": "year_be",
+      "label": "Year Be",
+      "type": "number"
+    },
+    {
+      "key": "year_ce",
+      "label": "Year Ce",
+      "type": "number"
+    },
+    {
+      "key": "closing_index",
+      "label": "Closing Index",
+      "type": "number"
+    },
+    {
+      "key": "change_points",
+      "label": "Change Points",
+      "type": "number"
+    },
+    {
+      "key": "change_percent",
+      "label": "Change Percent",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year_be": 2518,
+      "year_ce": 1975,
+      "closing_index": 84.08,
+      "change_points": "",
+      "change_percent": ""
+    },
+    {
+      "year_be": 2519,
+      "year_ce": 1976,
+      "closing_index": 82.7,
+      "change_points": -1.38,
+      "change_percent": -1.64
+    },
+    {
+      "year_be": 2520,
+      "year_ce": 1977,
+      "closing_index": 181.59,
+      "change_points": 98.89,
+      "change_percent": 119.58
+    },
+    {
+      "year_be": 2521,
+      "year_ce": 1978,
+      "closing_index": 257.73,
+      "change_points": 76.14,
+      "change_percent": 41.93
+    },
+    {
+      "year_be": 2522,
+      "year_ce": 1979,
+      "closing_index": 149.4,
+      "change_points": -108.33,
+      "change_percent": -42.03
+    },
+    {
+      "year_be": 2523,
+      "year_ce": 1980,
+      "closing_index": 124.67,
+      "change_points": -24.73,
+      "change_percent": -16.55
+    },
+    {
+      "year_be": 2524,
+      "year_ce": 1981,
+      "closing_index": 106.62,
+      "change_points": -18.05,
+      "change_percent": -14.48
+    },
+    {
+      "year_be": 2525,
+      "year_ce": 1982,
+      "closing_index": 123.5,
+      "change_points": 16.88,
+      "change_percent": 15.83
+    },
+    {
+      "year_be": 2526,
+      "year_ce": 1983,
+      "closing_index": 134.47,
+      "change_points": 10.97,
+      "change_percent": 8.88
+    },
+    {
+      "year_be": 2527,
+      "year_ce": 1984,
+      "closing_index": 142.29,
+      "change_points": 7.82,
+      "change_percent": 5.82
+    },
+    {
+      "year_be": 2528,
+      "year_ce": 1985,
+      "closing_index": 134.95,
+      "change_points": -7.34,
+      "change_percent": -5.16
+    },
+    {
+      "year_be": 2529,
+      "year_ce": 1986,
+      "closing_index": 207.2,
+      "change_points": 72.25,
+      "change_percent": 53.54
+    },
+    {
+      "year_be": 2530,
+      "year_ce": 1987,
+      "closing_index": 284.94,
+      "change_points": 77.74,
+      "change_percent": 37.52
+    },
+    {
+      "year_be": 2531,
+      "year_ce": 1988,
+      "closing_index": 386.73,
+      "change_points": 101.79,
+      "change_percent": 35.72
+    },
+    {
+      "year_be": 2532,
+      "year_ce": 1989,
+      "closing_index": 879.19,
+      "change_points": 492.46,
+      "change_percent": 127.34
+    },
+    {
+      "year_be": 2533,
+      "year_ce": 1990,
+      "closing_index": 612.86,
+      "change_points": -266.33,
+      "change_percent": -30.29
+    },
+    {
+      "year_be": 2534,
+      "year_ce": 1991,
+      "closing_index": 711.36,
+      "change_points": 98.5,
+      "change_percent": 16.07
+    },
+    {
+      "year_be": 2535,
+      "year_ce": 1992,
+      "closing_index": 893.42,
+      "change_points": 182.06,
+      "change_percent": 25.59
+    },
+    {
+      "year_be": 2536,
+      "year_ce": 1993,
+      "closing_index": 1682.85,
+      "change_points": 789.43,
+      "change_percent": 88.36
+    },
+    {
+      "year_be": 2537,
+      "year_ce": 1994,
+      "closing_index": 1360.09,
+      "change_points": -322.76,
+      "change_percent": -19.18
+    },
+    {
+      "year_be": 2538,
+      "year_ce": 1995,
+      "closing_index": 1280.81,
+      "change_points": -79.28,
+      "change_percent": -5.83
+    },
+    {
+      "year_be": 2539,
+      "year_ce": 1996,
+      "closing_index": 831.57,
+      "change_points": -449.24,
+      "change_percent": -35.07
+    },
+    {
+      "year_be": 2540,
+      "year_ce": 1997,
+      "closing_index": 372.69,
+      "change_points": -458.88,
+      "change_percent": -55.18
+    },
+    {
+      "year_be": 2541,
+      "year_ce": 1998,
+      "closing_index": 355.81,
+      "change_points": -16.88,
+      "change_percent": -4.53
+    },
+    {
+      "year_be": 2542,
+      "year_ce": 1999,
+      "closing_index": 481.92,
+      "change_points": 126.11,
+      "change_percent": 35.44
+    },
+    {
+      "year_be": 2543,
+      "year_ce": 2000,
+      "closing_index": 269.19,
+      "change_points": -212.73,
+      "change_percent": -44.14
+    },
+    {
+      "year_be": 2544,
+      "year_ce": 2001,
+      "closing_index": 303.85,
+      "change_points": 34.66,
+      "change_percent": 12.88
+    },
+    {
+      "year_be": 2545,
+      "year_ce": 2002,
+      "closing_index": 356.48,
+      "change_points": 52.63,
+      "change_percent": 17.32
+    },
+    {
+      "year_be": 2546,
+      "year_ce": 2003,
+      "closing_index": 772.15,
+      "change_points": 415.67,
+      "change_percent": 116.6
+    },
+    {
+      "year_be": 2547,
+      "year_ce": 2004,
+      "closing_index": 668.1,
+      "change_points": -104.05,
+      "change_percent": -13.48
+    },
+    {
+      "year_be": 2548,
+      "year_ce": 2005,
+      "closing_index": 713.73,
+      "change_points": 45.63,
+      "change_percent": 6.83
+    },
+    {
+      "year_be": 2549,
+      "year_ce": 2006,
+      "closing_index": 679.84,
+      "change_points": -33.89,
+      "change_percent": -4.75
+    },
+    {
+      "year_be": 2550,
+      "year_ce": 2007,
+      "closing_index": 858.1,
+      "change_points": 178.26,
+      "change_percent": 26.22
+    },
+    {
+      "year_be": 2551,
+      "year_ce": 2008,
+      "closing_index": 449.96,
+      "change_points": -408.14,
+      "change_percent": -47.56
+    },
+    {
+      "year_be": 2552,
+      "year_ce": 2009,
+      "closing_index": 734.54,
+      "change_points": 284.58,
+      "change_percent": 63.25
+    },
+    {
+      "year_be": 2553,
+      "year_ce": 2010,
+      "closing_index": 1032.76,
+      "change_points": 298.22,
+      "change_percent": 40.6
+    },
+    {
+      "year_be": 2554,
+      "year_ce": 2011,
+      "closing_index": 1025.32,
+      "change_points": -7.44,
+      "change_percent": -0.72
+    },
+    {
+      "year_be": 2555,
+      "year_ce": 2012,
+      "closing_index": 1391.93,
+      "change_points": 366.61,
+      "change_percent": 35.76
+    },
+    {
+      "year_be": 2556,
+      "year_ce": 2013,
+      "closing_index": 1298.71,
+      "change_points": -93.22,
+      "change_percent": -6.7
+    },
+    {
+      "year_be": 2557,
+      "year_ce": 2014,
+      "closing_index": 1497.67,
+      "change_points": 198.96,
+      "change_percent": 15.32
+    },
+    {
+      "year_be": 2558,
+      "year_ce": 2015,
+      "closing_index": 1288.02,
+      "change_points": -209.65,
+      "change_percent": -14
+    },
+    {
+      "year_be": 2559,
+      "year_ce": 2016,
+      "closing_index": 1542.94,
+      "change_points": 254.92,
+      "change_percent": 19.79
+    },
+    {
+      "year_be": 2560,
+      "year_ce": 2017,
+      "closing_index": 1753.71,
+      "change_points": 210.77,
+      "change_percent": 13.66
+    },
+    {
+      "year_be": 2561,
+      "year_ce": 2018,
+      "closing_index": 1563.88,
+      "change_points": -189.83,
+      "change_percent": -10.82
+    },
+    {
+      "year_be": 2562,
+      "year_ce": 2019,
+      "closing_index": 1579.84,
+      "change_points": 15.96,
+      "change_percent": 1.02
+    },
+    {
+      "year_be": 2563,
+      "year_ce": 2020,
+      "closing_index": 1449.35,
+      "change_points": -130.49,
+      "change_percent": -8.26
+    },
+    {
+      "year_be": 2564,
+      "year_ce": 2021,
+      "closing_index": 1657.62,
+      "change_points": 208.27,
+      "change_percent": 14.37
+    },
+    {
+      "year_be": 2565,
+      "year_ce": 2022,
+      "closing_index": 1668.66,
+      "change_points": 11.04,
+      "change_percent": 0.67
+    },
+    {
+      "year_be": 2566,
+      "year_ce": 2023,
+      "closing_index": 1415.85,
+      "change_points": -252.81,
+      "change_percent": -15.15
+    },
+    {
+      "year_be": 2567,
+      "year_ce": 2024,
+      "closing_index": 1400.21,
+      "change_points": -15.64,
+      "change_percent": -1.1
+    },
+    {
+      "year_be": 2568,
+      "year_ce": 2025,
+      "closing_index": 1259.67,
+      "change_points": -140.54,
+      "change_percent": -10.04
+    }
+  ],
+  "meta": {
+    "title": "ดัชนีราคาหุ้นตลาดหลักทรัพย์แห่งประเทศไทย (SET Index) รายปี - ดาวน์โหลดฟรี",
+    "description": "ข้อมูลดัชนีราคาหุ้นตลาดหลักทรัพย์แห่งประเทศไทย (SET Index) ณ วันปิดปี การเปลี่ยนแปลงเป็นจุดและร้อยละตั้งแต่ปี พ.ศ. 2518 ถึงปัจจุบัน มีทั้งหมด 51 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "ดัชนีราคาหุ้นตลาดหลักทรัพย์แห่งประเทศไทย (SET Index) รายปี | ListBase",
+    "seo_description": "ดาวน์โหลด ดัชนีราคาหุ้นตลาดหลักทรัพย์แห่งประเทศไทย (SET Index) รายปี — 51 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 51 รายการ / 5 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: open data"
+    ]
+  }
+}

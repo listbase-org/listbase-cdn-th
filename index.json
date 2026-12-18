@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-18T02:16:15.362Z",
-  "total_datasets": 883,
-  "total_records": 319725,
+  "generated": "2026-12-18T02:16:24.848Z",
+  "total_datasets": 884,
+  "total_records": 319776,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -826,6 +826,32 @@
         "xlsx": {
           "name": "th-borisat-mahachon_TH.xlsx",
           "size": 20914
+        }
+      }
+    },
+    {
+      "id": "th-datchani-set-raipi",
+      "name": "ดัชนีราคาหุ้นตลาดหลักทรัพย์แห่งประเทศไทย (SET Index) รายปี",
+      "category": "economy",
+      "record_count": 51,
+      "columns": [
+        "year_be",
+        "year_ce",
+        "closing_index",
+        "change_points",
+        "change_percent"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10470,
+      "files": {
+        "csv": {
+          "name": "th-datchani-set-raipi_TH.csv",
+          "size": 2111
+        },
+        "xlsx": {
+          "name": "th-datchani-set-raipi_TH.xlsx",
+          "size": 8473
         }
       }
     },
