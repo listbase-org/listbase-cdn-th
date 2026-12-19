@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-18T02:16:24.848Z",
-  "total_datasets": 884,
-  "total_records": 319776,
+  "generated": "2026-12-19T02:18:36.996Z",
+  "total_datasets": 885,
+  "total_records": 319798,
   "categories": [
     {
       "id": "agriculture",
@@ -106,7 +106,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 8
+      "dataset_count": 9
     }
   ],
   "datasets": [
@@ -26357,6 +26357,31 @@
         "xlsx": {
           "name": "th-matra-beaufort_TH.xlsx",
           "size": 8528
+        }
+      }
+    },
+    {
+      "id": "th-nuai-anuphat-si",
+      "name": "หน่วยอนุพัทธ์เอสไอ (SI) ที่มีชื่อเฉพาะ",
+      "category": "units",
+      "record_count": 22,
+      "columns": [
+        "nuai",
+        "sanyalak",
+        "pariman",
+        "nuai_than"
+      ],
+      "source": "https://th.wikipedia.org/wiki/หน่วยอนุพัทธ์เอสไอ",
+      "updated": "2026-12",
+      "size": 6490,
+      "files": {
+        "csv": {
+          "name": "th-nuai-anuphat-si_TH.csv",
+          "size": 2075
+        },
+        "xlsx": {
+          "name": "th-nuai-anuphat-si_TH.xlsx",
+          "size": 7929
         }
       }
     },

@@ -1,0 +1,178 @@
+{
+  "id": "th-nuai-anuphat-si",
+  "name": "หน่วยอนุพัทธ์เอสไอ (SI) ที่มีชื่อเฉพาะ",
+  "title": "หน่วยอนุพัทธ์เอสไอ (SI) ที่มีชื่อเฉพาะ",
+  "description": "หน่วยอนุพัทธ์ในระบบหน่วยวัดระหว่างประเทศ (SI) ที่มีชื่อและสัญลักษณ์เฉพาะ พร้อมปริมาณที่วัดและการแสดงในรูปหน่วยฐาน",
+  "category": "units",
+  "source": "https://th.wikipedia.org/wiki/หน่วยอนุพัทธ์เอสไอ",
+  "source_url": "https://th.wikipedia.org/wiki/หน่วยอนุพัทธ์เอสไอ",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "nuai",
+      "label": "Nuai",
+      "type": "string"
+    },
+    {
+      "key": "sanyalak",
+      "label": "Sanyalak",
+      "type": "string"
+    },
+    {
+      "key": "pariman",
+      "label": "Pariman",
+      "type": "string"
+    },
+    {
+      "key": "nuai_than",
+      "label": "Nuai Than",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nuai": "เฮิรตซ์",
+      "sanyalak": "Hz",
+      "pariman": "ความถี่",
+      "nuai_than": "s −1"
+    },
+    {
+      "nuai": "เรเดียน",
+      "sanyalak": "rad",
+      "pariman": "มุม",
+      "nuai_than": "m·m −1 (ไม่มีไดเมนชัน)"
+    },
+    {
+      "nuai": "สเตอเรเดียน",
+      "sanyalak": "sr",
+      "pariman": "มุมตัน",
+      "nuai_than": "m 2 ·m −2 (ไม่มีไดเมนชัน)"
+    },
+    {
+      "nuai": "นิวตัน",
+      "sanyalak": "N",
+      "pariman": "แรง",
+      "nuai_than": "kg m s −2"
+    },
+    {
+      "nuai": "จูล",
+      "sanyalak": "J",
+      "pariman": "พลังงาน",
+      "nuai_than": "N m = kg m 2 s −2"
+    },
+    {
+      "nuai": "วัตต์",
+      "sanyalak": "W",
+      "pariman": "กำลัง",
+      "nuai_than": "J/s = kg m 2 s −3"
+    },
+    {
+      "nuai": "ปาสคาล",
+      "sanyalak": "Pa",
+      "pariman": "ความดัน",
+      "nuai_than": "N/m 2 = kg m −1 s −2"
+    },
+    {
+      "nuai": "ลูเมน",
+      "sanyalak": "lm",
+      "pariman": "ฟลักซ์ส่องสว่าง",
+      "nuai_than": "cd sr = cd"
+    },
+    {
+      "nuai": "ลักซ์",
+      "sanyalak": "lx",
+      "pariman": "ความสว่าง",
+      "nuai_than": "cd sr m −2"
+    },
+    {
+      "nuai": "คูลอมบ์",
+      "sanyalak": "C",
+      "pariman": "ประจุไฟฟ้า",
+      "nuai_than": "A s"
+    },
+    {
+      "nuai": "โวลต์",
+      "sanyalak": "V",
+      "pariman": "ความต่างศักย์",
+      "nuai_than": "J/C = kg m 2 A −1 s −3"
+    },
+    {
+      "nuai": "โอห์ม",
+      "sanyalak": "Ω",
+      "pariman": "ความต้านทานไฟฟ้า",
+      "nuai_than": "V/A = kg m 2 A −2 s −3"
+    },
+    {
+      "nuai": "ฟารัด",
+      "sanyalak": "F",
+      "pariman": "ความจุไฟฟ้า",
+      "nuai_than": "Ω −1 s = A 2 s 4 kg −1 m −2"
+    },
+    {
+      "nuai": "เวเบอร์",
+      "sanyalak": "Wb",
+      "pariman": "ฟลักซ์แม่เหล็ก",
+      "nuai_than": "kg m 2 s −2 A −1"
+    },
+    {
+      "nuai": "เทสลา",
+      "sanyalak": "T",
+      "pariman": "ความหนาแน่นฟลักซ์แม่เหล็ก",
+      "nuai_than": "Wb/m 2 = kg s −2 A −1"
+    },
+    {
+      "nuai": "เฮนรี",
+      "sanyalak": "H",
+      "pariman": "ความเหนี่ยวนำไฟฟ้า",
+      "nuai_than": "Ω s = kg m 2 A −2 s −2"
+    },
+    {
+      "nuai": "ซีเมนส์",
+      "sanyalak": "S",
+      "pariman": "ความนำ",
+      "nuai_than": "Ω −1 = kg −1 m −2 A 2 s 3"
+    },
+    {
+      "nuai": "เบ็กแรล",
+      "sanyalak": "Bq",
+      "pariman": "กันมันตภาพรังสี",
+      "nuai_than": "s −1"
+    },
+    {
+      "nuai": "เกรย์",
+      "sanyalak": "Gy",
+      "pariman": "ขนาดกำหนดของการดูดกลืนรังสี",
+      "nuai_than": "J/kg = m 2 s −2"
+    },
+    {
+      "nuai": "ซีเวิร์ต",
+      "sanyalak": "Sv",
+      "pariman": "ขนาดกำหนดของกัมมันตภาพรังสี",
+      "nuai_than": "J/kg = m 2 s −2"
+    },
+    {
+      "nuai": "องศาเซลเซียส",
+      "sanyalak": "°C",
+      "pariman": "อุณหภูมิอุณหพลวัต",
+      "nuai_than": "K − 273.15"
+    },
+    {
+      "nuai": "คาทัล",
+      "sanyalak": "kat",
+      "pariman": "อำนาจการเร่งปฏิกิริยา",
+      "nuai_than": "mol/s = s −1 ·mol"
+    }
+  ],
+  "meta": {
+    "title": "หน่วยอนุพัทธ์เอสไอ (SI) ที่มีชื่อเฉพาะ - ดาวน์โหลดฟรี",
+    "description": "หน่วยอนุพัทธ์ในระบบหน่วยวัดระหว่างประเทศ (SI) ที่มีชื่อและสัญลักษณ์เฉพาะ พร้อมปริมาณที่วัดและการแสดงในรูปหน่วยฐาน มีทั้งหมด 22 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "หน่วยอนุพัทธ์เอสไอ (SI) ที่มีชื่อเฉพาะ | ListBase",
+    "seo_description": "ดาวน์โหลด หน่วยอนุพัทธ์เอสไอ (SI) ที่มีชื่อเฉพาะ — 22 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 22 รายการ / 4 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://th.wikipedia.org/wiki/หน่วยอนุพัทธ์เอสไอ"
+    ]
+  }
+}
