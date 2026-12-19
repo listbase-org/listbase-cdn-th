@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-19T02:18:55.290Z",
-  "total_datasets": 887,
-  "total_records": 319817,
+  "generated": "2026-12-19T02:19:04.091Z",
+  "total_datasets": 888,
+  "total_records": 319854,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -24353,6 +24353,28 @@
         "xlsx": {
           "name": "th-kan-sanghan-mu-nai-prathet-thai_TH.xlsx",
           "size": 9505
+        }
+      }
+    },
+    {
+      "id": "th-mulanithi-nai-prathet-thai",
+      "name": "มูลนิธิในประเทศไทย",
+      "category": "society",
+      "record_count": 37,
+      "columns": [
+        "mulanithi"
+      ],
+      "source": "https://th.wikipedia.org/wiki/หมวดหมู่:มูลนิธิในประเทศไทย",
+      "updated": "2026-12",
+      "size": 6378,
+      "files": {
+        "csv": {
+          "name": "th-mulanithi-nai-prathet-thai_TH.csv",
+          "size": 3271
+        },
+        "xlsx": {
+          "name": "th-mulanithi-nai-prathet-thai_TH.xlsx",
+          "size": 7844
         }
       }
     },
