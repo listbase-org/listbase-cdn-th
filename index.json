@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-19T02:18:36.996Z",
-  "total_datasets": 885,
-  "total_records": 319798,
+  "generated": "2026-12-19T02:18:46.280Z",
+  "total_datasets": 886,
+  "total_records": 319805,
   "categories": [
     {
       "id": "agriculture",
@@ -106,7 +106,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 9
+      "dataset_count": 10
     }
   ],
   "datasets": [
@@ -26382,6 +26382,31 @@
         "xlsx": {
           "name": "th-nuai-anuphat-si_TH.xlsx",
           "size": 7929
+        }
+      }
+    },
+    {
+      "id": "th-nuai-phuenthan-si",
+      "name": "หน่วยพื้นฐานเอสไอ 7 หน่วย",
+      "category": "units",
+      "record_count": 7,
+      "columns": [
+        "nuai",
+        "sanyalak",
+        "pariman",
+        "niyam_patchuban"
+      ],
+      "source": "https://th.wikipedia.org/wiki/หน่วยพื้นฐานเอสไอ",
+      "updated": "2026-12",
+      "size": 7874,
+      "files": {
+        "csv": {
+          "name": "th-nuai-phuenthan-si_TH.csv",
+          "size": 4977
+        },
+        "xlsx": {
+          "name": "th-nuai-phuenthan-si_TH.xlsx",
+          "size": 8080
         }
       }
     },
