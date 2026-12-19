@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-19T02:18:46.280Z",
-  "total_datasets": 886,
-  "total_records": 319805,
+  "generated": "2026-12-19T02:18:55.290Z",
+  "total_datasets": 887,
+  "total_records": 319817,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -25335,6 +25335,30 @@
         "xlsx": {
           "name": "chinese-zodiac_TH.xlsx",
           "size": 8510
+        }
+      }
+    },
+    {
+      "id": "th-chue-duen-chanthrakhati-thai",
+      "name": "ชื่อเดือนจันทรคติไทยและชื่อตามดาวนักษัตร",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "lamdap",
+        "chue_duen_chanthrakhati",
+        "chue_nakkhattaroek"
+      ],
+      "source": "https://th.wikipedia.org/wiki/ปฏิทินจันทรคติไทย",
+      "updated": "2026-12",
+      "size": 4997,
+      "files": {
+        "csv": {
+          "name": "th-chue-duen-chanthrakhati-thai_TH.csv",
+          "size": 1259
+        },
+        "xlsx": {
+          "name": "th-chue-duen-chanthrakhati-thai_TH.xlsx",
+          "size": 7237
         }
       }
     },

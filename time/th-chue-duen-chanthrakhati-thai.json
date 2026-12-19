@@ -1,0 +1,101 @@
+{
+  "id": "th-chue-duen-chanthrakhati-thai",
+  "name": "ชื่อเดือนจันทรคติไทยและชื่อตามดาวนักษัตร",
+  "title": "ชื่อเดือนจันทรคติไทยและชื่อตามดาวนักษัตร",
+  "description": "ชื่อเดือนทั้งสิบสองของปฏิทินจันทรคติไทย (เดือนอ้ายถึงเดือนสิบสอง) พร้อมชื่อเดือนที่มาจากดาวนักษัตร เช่น มิคสิรมาส ปุษยมาส",
+  "category": "time",
+  "source": "https://th.wikipedia.org/wiki/ปฏิทินจันทรคติไทย",
+  "source_url": "https://th.wikipedia.org/wiki/ปฏิทินจันทรคติไทย",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "lamdap",
+      "label": "Lamdap",
+      "type": "number"
+    },
+    {
+      "key": "chue_duen_chanthrakhati",
+      "label": "Chue Duen Chanthrakhati",
+      "type": "string"
+    },
+    {
+      "key": "chue_nakkhattaroek",
+      "label": "Chue Nakkhattaroek",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "lamdap": 1,
+      "chue_duen_chanthrakhati": "เดือนอ้าย",
+      "chue_nakkhattaroek": "มิคสิระ หรือมิคสิรมาส"
+    },
+    {
+      "lamdap": 2,
+      "chue_duen_chanthrakhati": "เดือนยี่",
+      "chue_nakkhattaroek": "ปุษยะ หรือปุษยมาส"
+    },
+    {
+      "lamdap": 3,
+      "chue_duen_chanthrakhati": "เดือนสาม",
+      "chue_nakkhattaroek": "มาฆะ หรือมาฆมาส"
+    },
+    {
+      "lamdap": 4,
+      "chue_duen_chanthrakhati": "เดือนสี่",
+      "chue_nakkhattaroek": "ผัคคุณะ หรือผคุณมาส"
+    },
+    {
+      "lamdap": 5,
+      "chue_duen_chanthrakhati": "เดือนห้า",
+      "chue_nakkhattaroek": "จิตระ หรือจิตรมาส"
+    },
+    {
+      "lamdap": 6,
+      "chue_duen_chanthrakhati": "เดือนหก",
+      "chue_nakkhattaroek": "วิสาขะ หรือวิสาขมาส"
+    },
+    {
+      "lamdap": 7,
+      "chue_duen_chanthrakhati": "เดือนเจ็ด",
+      "chue_nakkhattaroek": "เชษฐะ หรือเชษฐมาส"
+    },
+    {
+      "lamdap": 8,
+      "chue_duen_chanthrakhati": "เดือนแปด",
+      "chue_nakkhattaroek": "อาสาฬหะ หรืออาสาฬหมาส"
+    },
+    {
+      "lamdap": 9,
+      "chue_duen_chanthrakhati": "เดือนเก้า",
+      "chue_nakkhattaroek": "สาวนะ ศราวณะ หรือสาวนมาส"
+    },
+    {
+      "lamdap": 10,
+      "chue_duen_chanthrakhati": "เดือนสิบ",
+      "chue_nakkhattaroek": "ภัทรบท หรือภัทรบทมาส"
+    },
+    {
+      "lamdap": 11,
+      "chue_duen_chanthrakhati": "เดือนสิบเอ็ด",
+      "chue_nakkhattaroek": "อัศวยุช หรืออัศวิน หรืออัสวยุชมาส/อัสวินมาส"
+    },
+    {
+      "lamdap": 12,
+      "chue_duen_chanthrakhati": "เดือนสิบสอง",
+      "chue_nakkhattaroek": "กัตติกา หรือกฤติกา หรือกัตติกมาส"
+    }
+  ],
+  "meta": {
+    "title": "ชื่อเดือนจันทรคติไทยและชื่อตามดาวนักษัตร - ดาวน์โหลดฟรี",
+    "description": "ชื่อเดือนทั้งสิบสองของปฏิทินจันทรคติไทย (เดือนอ้ายถึงเดือนสิบสอง) พร้อมชื่อเดือนที่มาจากดาวนักษัตร เช่น มิคสิรมาส ปุษยมาส มีทั้งหมด 12 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "ชื่อเดือนจันทรคติไทยและชื่อตามดาวนักษัตร | ListBase",
+    "seo_description": "ดาวน์โหลด ชื่อเดือนจันทรคติไทยและชื่อตามดาวนักษัตร — 12 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 12 รายการ / 3 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://th.wikipedia.org/wiki/ปฏิทินจันทรคติไทย"
+    ]
+  }
+}
