@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-20T02:24:00.356Z",
-  "total_datasets": 889,
-  "total_records": 319867,
+  "generated": "2026-12-20T02:24:10.885Z",
+  "total_datasets": 890,
+  "total_records": 319896,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -10369,6 +10369,28 @@
         "xlsx": {
           "name": "th-khrueang-dontri-thai_TH.xlsx",
           "size": 7917
+        }
+      }
+    },
+    {
+      "id": "th-phleng-luk-krung",
+      "name": "เพลงลูกกรุง",
+      "category": "music",
+      "record_count": 29,
+      "columns": [
+        "song"
+      ],
+      "source": "https://th.wikipedia.org/wiki/หมวดหมู่:เพลงลูกกรุง",
+      "updated": "2026-12",
+      "size": 3610,
+      "files": {
+        "csv": {
+          "name": "th-phleng-luk-krung_TH.csv",
+          "size": 1105
+        },
+        "xlsx": {
+          "name": "th-phleng-luk-krung_TH.xlsx",
+          "size": 7344
         }
       }
     },
