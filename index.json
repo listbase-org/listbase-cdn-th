@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-20T02:24:10.885Z",
-  "total_datasets": 890,
-  "total_records": 319896,
+  "generated": "2026-12-20T02:24:20.975Z",
+  "total_datasets": 891,
+  "total_records": 319948,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -1501,6 +1501,28 @@
         "xlsx": {
           "name": "th-highest-grossing-thai-films_TH.xlsx",
           "size": 9489
+        }
+      }
+    },
+    {
+      "id": "th-katun-thai",
+      "name": "การ์ตูนไทย",
+      "category": "entertainment",
+      "record_count": 52,
+      "columns": [
+        "title"
+      ],
+      "source": "https://th.wikipedia.org/wiki/หมวดหมู่:การ์ตูนไทย",
+      "updated": "2026-12",
+      "size": 5749,
+      "files": {
+        "csv": {
+          "name": "th-katun-thai_TH.csv",
+          "size": 2726
+        },
+        "xlsx": {
+          "name": "th-katun-thai_TH.xlsx",
+          "size": 8092
         }
       }
     },
