@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-19T02:19:04.091Z",
-  "total_datasets": 888,
-  "total_records": 319854,
+  "generated": "2026-12-20T02:24:00.356Z",
+  "total_datasets": 889,
+  "total_records": 319867,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -2688,6 +2688,28 @@
         "xlsx": {
           "name": "th-khanom-thai_TH.xlsx",
           "size": 13987
+        }
+      }
+    },
+    {
+      "id": "th-khrueang-duem-thai",
+      "name": "เครื่องดื่มไทย",
+      "category": "food",
+      "record_count": 13,
+      "columns": [
+        "drink"
+      ],
+      "source": "https://th.wikipedia.org/wiki/หมวดหมู่:เครื่องดื่มไทย",
+      "updated": "2026-12",
+      "size": 2676,
+      "files": {
+        "csv": {
+          "name": "th-khrueang-duem-thai_TH.csv",
+          "size": 360
+        },
+        "xlsx": {
+          "name": "th-khrueang-duem-thai_TH.xlsx",
+          "size": 6948
         }
       }
     },
