@@ -1,0 +1,1804 @@
+{
+  "id": "th-sat-liang-luk-duai-nom-thi-phop-nai-prathet-thai",
+  "name": "รายชื่อสัตว์เลี้ยงลูกด้วยนมที่พบในประเทศไทย",
+  "title": "รายชื่อสัตว์เลี้ยงลูกด้วยนมที่พบในประเทศไทย",
+  "description": "รายชื่อสัตว์เลี้ยงลูกด้วยนมที่พบในประเทศไทย จำแนกตามอันดับ พร้อมชื่อภาษาอังกฤษและชื่อวิทยาศาสตร์",
+  "category": "environment",
+  "source": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A7%E0%B9%8C%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%9E%E0%B8%9A%E0%B9%83%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2",
+  "source_url": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A7%E0%B9%8C%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%9E%E0%B8%9A%E0%B9%83%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2",
+  "updated": "2026-12",
+  "record_count": 293,
+  "columns": [
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "string"
+    },
+    {
+      "key": "thai_name",
+      "label": "Thai Name",
+      "type": "string"
+    },
+    {
+      "key": "english_name",
+      "label": "English Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "order": "อันดับลิ่น",
+      "thai_name": "ลิ่นจีน",
+      "english_name": "Chinese pangolin",
+      "scientific_name": "Manis pentadactyla"
+    },
+    {
+      "order": "อันดับลิ่น",
+      "thai_name": "ลิ่นซุนดา",
+      "english_name": "Sunda pangolin",
+      "scientific_name": "Manis javanica"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "หนูเหม็น, สาโท",
+      "english_name": "Moonrat, Gymnure",
+      "scientific_name": "Echinosorex gymnurus"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "หนูผีหางหมู",
+      "english_name": "Lesser moonrat",
+      "scientific_name": "Hylomys suilus"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "ตุ่นโคลส, ติ่ง",
+      "english_name": "Kloss's mole",
+      "scientific_name": "Euroscaptor klossi"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "หนูผีหางยาวฟันแดง",
+      "english_name": "Red-toothed shrew",
+      "scientific_name": "Soriculus parca"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "หนูผีป่าหางจู๋",
+      "english_name": "Mole shrew",
+      "scientific_name": "Anourosorex squamipes"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "หนูผีบ้าน",
+      "english_name": "House shrew",
+      "scientific_name": "Suncus murinus"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "หนูผีจิ๋ว",
+      "english_name": "Dwarf shrew",
+      "scientific_name": "Suncus etruscus"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "หนูผีมลายู, หนูผีป่า",
+      "english_name": "Malay shrew",
+      "scientific_name": "Suncus malayanus"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "หนูผีนา",
+      "english_name": "Southeast Asian white-toothed shrew",
+      "scientific_name": "Crocidura fuliginosa"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "หนูผีเทาหางสั้น",
+      "english_name": "Grey shrew",
+      "scientific_name": "Crocidura attenuata"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "หนูผีอ่างกา",
+      "english_name": "Common white-toothed shrew",
+      "scientific_name": "Crocidura gueldenstaedii"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "หนูผีป่าเล็กขนเกรียน",
+      "english_name": "Horsfield's shrew",
+      "scientific_name": "Crocidura horsfieldii"
+    },
+    {
+      "order": "อันดับสัตว์กินแมลงแท้",
+      "thai_name": "หนูผีภูเขา",
+      "english_name": "Mountain shrew",
+      "scientific_name": "Crocidura monticola"
+    },
+    {
+      "order": "อันดับกระแต",
+      "thai_name": "กระแตใต้",
+      "english_name": "Common treeshrew",
+      "scientific_name": "Tupaia glis"
+    },
+    {
+      "order": "อันดับกระแต",
+      "thai_name": "กระแตเหนือ",
+      "english_name": "Northern treeshrew",
+      "scientific_name": "Tupaia belangeri"
+    },
+    {
+      "order": "อันดับกระแต",
+      "thai_name": "กระแตเล็ก",
+      "english_name": "Lesser treeshew",
+      "scientific_name": "Tupaia minor"
+    },
+    {
+      "order": "อันดับกระแต",
+      "thai_name": "กระแตหางหนู",
+      "english_name": "Northern smooth-tailed treeshrew",
+      "scientific_name": "Dendrogale murina"
+    },
+    {
+      "order": "อันดับกระแต",
+      "thai_name": "กระแตหางขนนก",
+      "english_name": "Pen-tailed treeshrew",
+      "scientific_name": "Ptilocercus lowii"
+    },
+    {
+      "order": "อันดับบ่าง",
+      "thai_name": "บ่าง, พุงจง, พะจง",
+      "english_name": "Malayan flying lemur",
+      "scientific_name": "Galeopterus variegatus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวแม่ไก่เกาะ",
+      "english_name": "Small flying fox",
+      "scientific_name": "Pteropus hypomelanus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวแม่ไก่นครสวรรค์",
+      "english_name": "Intermedins flying fox",
+      "scientific_name": "Pteropus intermedius"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวแม่ไก่ป่าฝน",
+      "english_name": "Large flying fox",
+      "scientific_name": "Pteropus vampyrus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวแม่ไก่ภาคกลาง",
+      "english_name": "Lyle's flying fox",
+      "scientific_name": "Pteropus lylei"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวบังฟันรี",
+      "english_name": "Leschenaulti",
+      "scientific_name": "Rousettus leschenaulti"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวบังฟันกลม",
+      "english_name": "Geoffroy's rousette",
+      "scientific_name": "Rousettus amplexicaudata"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวขอบหูขาวเล็ก",
+      "english_name": "Lesser short-nosed fruit bat",
+      "scientific_name": "Cynopterus brachyotis"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวขอบหูขาวกลาง",
+      "english_name": "Short short-nosed fruit bat",
+      "scientific_name": "Cynopterus sphinx"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวขอบหูขาวใหญ่",
+      "english_name": "Horsfield's fruit bat",
+      "scientific_name": "Cynopterus horsfieldi"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวขอบหูดำใต้",
+      "english_name": "Southern tail-less fruit bat",
+      "scientific_name": "Megaerops ecaudatus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวขอบหูดำเหนือ",
+      "english_name": "Northern tail-less fruit bat",
+      "scientific_name": "Megaerops niphanae"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวดายัค",
+      "english_name": "Dyak fruit bat",
+      "scientific_name": "Dyacopterus spadiceus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหัวดำ",
+      "english_name": "Black-headed fruit bat",
+      "scientific_name": "Chironax melanocephalus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวดอย, ค้างคาวผลไม้ภูเขา",
+      "english_name": "Blandford's fruit bat",
+      "scientific_name": "Sphaerias blanfordi"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวปีกจุด",
+      "english_name": "Spotted-winged fruit bat",
+      "scientific_name": "Balionycteris maculata"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวเล็บกุด",
+      "english_name": "Dawn bat, Cave bat fruit bat",
+      "scientific_name": "Eonycteris spelaea"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายาวเล็ก",
+      "english_name": "Common long-tongued fruit bat",
+      "scientific_name": "Macroglossus minimus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายาวใหญ่",
+      "english_name": "Hill long-tongued fruit bat",
+      "scientific_name": "Macroglossus sobrinus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหางโผล่",
+      "english_name": "Lesser sheath-tailed bat",
+      "scientific_name": "Emballonura monticola"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวปีกถุงเคราดำ",
+      "english_name": "Black-tomb bat",
+      "scientific_name": "Taphozous melanopogon"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวปีกถุงต่อมคาง",
+      "english_name": "Long-winged tomb bat",
+      "scientific_name": "Taphozous longimanus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวปีกถุงใหญ่",
+      "english_name": "Theobald's bat",
+      "scientific_name": "Taphozous theobaldi"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวคุณกิตติ",
+      "english_name": "Hog-nosed bat, Bamblebee bat",
+      "scientific_name": "Craseonycteris thonglongyai"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้าร่อง",
+      "english_name": "-",
+      "scientific_name": "Nycteris tragata"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวแวมไพร์แปลงเล็ก",
+      "english_name": "Lesser false vampire bat",
+      "scientific_name": "Megaderma spasma"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวแวมไพร์แปลงใหญ่",
+      "english_name": "Greater false vampire bat",
+      "scientific_name": "Megaderma lyra"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎสามใบพัด",
+      "english_name": "Trefoil horseshoe bat",
+      "scientific_name": "Rhinolophus trifoliatus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎใหญ่",
+      "english_name": "Wolly horseshoe bat",
+      "scientific_name": "Rhinolophus luctus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎหูโตใหญ่",
+      "english_name": "Bourret's horseshoe bat",
+      "scientific_name": "Rhinolophus paradoxolophus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎมาร์แชล",
+      "english_name": "Marshall's horseshoe bat",
+      "scientific_name": "Rhinolophus marshalli"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎหูโต",
+      "english_name": "Big-eared horseshoe bat",
+      "scientific_name": "Rhinolophus macrotis"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎปลอมเล็ก",
+      "english_name": "Croslet horseshoe bat",
+      "scientific_name": "Rhinolophus coelophyllus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎปลอมใหญ่",
+      "english_name": "Shamel's horseshoe bat",
+      "scientific_name": "Rhinolophus shameli"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎจมูกยาวเล็ก",
+      "english_name": "Pearson's horseshoe bat",
+      "scientific_name": "Rhinolophus pearsonii"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎจมูกยาวใหญ่",
+      "english_name": "Dobson's horseshoe bat",
+      "scientific_name": "Rhinolophus yunanensis"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎยอดสั้นใหญ่",
+      "english_name": "Acuminate horseshoe bat",
+      "scientific_name": "Rhinolophus acuminatus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎจมูกแหลมเหนือ",
+      "english_name": "Blyth's horseshoe bat",
+      "scientific_name": "Rhinolophus lepidus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎจิ๋ว",
+      "english_name": "Least horseshoe bat",
+      "scientific_name": "Rhinolophus pusillus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฏเล็ก",
+      "english_name": "Smaller horseshoe bat",
+      "scientific_name": "Rhinolophus megaphyllus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "-",
+      "english_name": "-",
+      "scientific_name": "Rhinolophus nereis"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฏมลายู",
+      "english_name": "Malayanus horseshoe bat",
+      "scientific_name": "Rhinolophus malayanus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎยอดสั้นเล็ก",
+      "english_name": "Thomas's horseshoe bat",
+      "scientific_name": "Rhinolophus thomasi"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมงกุฎเทาแดง",
+      "english_name": "Intermediate horseshoe bat",
+      "scientific_name": "Rhinolophus affinis"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายักษ์เล็กสองสี",
+      "english_name": "Southern bicoloured roundleaf bat",
+      "scientific_name": "Hipposideros bicolor"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายักษ์เล็ก",
+      "english_name": "Northern bicoloured roundleaf bat",
+      "scientific_name": "Hipposideros pomona"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายักษ์เล็กดำ",
+      "english_name": "Dusky leafed-nosed bat",
+      "scientific_name": "Hipposideros ater"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายักษ์สีจาง",
+      "english_name": "Least leaf-nosed bat",
+      "scientific_name": "Hipposideros cineraceus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายักษ์เล็กจมูกปุ่ม",
+      "english_name": "-",
+      "scientific_name": "Hipposideros halophyllus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายักษ์สองหลืบ",
+      "english_name": "Cantor's leaf-nosed bat",
+      "scientific_name": "Hipposideros galeritus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายักษ์กระบังหน้า",
+      "english_name": "Shield-aced leaf-nosed bat",
+      "scientific_name": "Hipposideros lylei"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายักษ์ทศกัณฐ์",
+      "english_name": "Himalayan leaf-nosed bat",
+      "scientific_name": "Hipposideros armiger"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายักษ์กุมภกรรณ",
+      "english_name": "Lesser leaf-nosed bat",
+      "scientific_name": "Hipposideros turpis"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายักษ์สามหลืบ",
+      "english_name": "Horsfield's leaf-nosed bat",
+      "scientific_name": "Hipposideros larvatus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายักษ์หมอนโค้ง",
+      "english_name": "Diadem leaf-nosed bat",
+      "scientific_name": "Hipposideros diadema"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหน้ายักษ์หมอบุญส่ง",
+      "english_name": "Lekagul's leaf-nosed bat",
+      "scientific_name": "Hipposideros lekaguli"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวสามศร",
+      "english_name": "Stoliczka's trident bat",
+      "scientific_name": "Aselliscus stoliczkanus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวอ้ายแหว่งเล็ก",
+      "english_name": "Tail-less leaf-nosed bat",
+      "scientific_name": "Coelops frithii"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวอ้ายแหว่งใหญ่",
+      "english_name": "Malayan Tail-less leaf-nosed bat",
+      "scientific_name": "Coelops robinsoni"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหูหนูยักษ์",
+      "english_name": "Large myotis",
+      "scientific_name": "Myotis chinensis"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหูหนูดอยอ่างขาง",
+      "english_name": "Doi Ang Khang myotis",
+      "scientific_name": "Myotis altarium"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหูหนูตีนเล็กเขี้ยวสั้น",
+      "english_name": "Himalayan whisered bat",
+      "scientific_name": "Myotis siligorensis"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหูหนูมือตีนปุ่ม",
+      "english_name": "Thick-thumbed myotis",
+      "scientific_name": "Myotis rosseti"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหูหนูตีนเล็กเขี้ยวยาว",
+      "english_name": "-",
+      "scientific_name": "Myotis muricola"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหูหนูพม่า",
+      "english_name": "Burmese bat",
+      "scientific_name": "Myotis montivagus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหูหนูหน้าขน",
+      "english_name": "Hairy-faced bat",
+      "scientific_name": "Myotis annectans"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหูหนูตีนโตเล็ก",
+      "english_name": "Deignan's bat",
+      "scientific_name": "Myotis horsfieldii"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวหูหนูตีนโตใหญ่",
+      "english_name": "Lesser large-footed bat",
+      "scientific_name": "Myotis hasseltii"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวดอยหลังลายขาว",
+      "english_name": "Harlequin bat",
+      "scientific_name": "Scotomanes ornatus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวเพดานเล็ก",
+      "english_name": "Asiatic lesser yellow house bat",
+      "scientific_name": "Scotophilus kuhlii"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวเพดานใหญ่",
+      "english_name": "Asiatic greater yellow house bat",
+      "scientific_name": "Scotophilus heathii"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวท้องสีน้ำตาลใหญ่",
+      "english_name": "Serotine",
+      "scientific_name": "Eptesicus serotinus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวท้องสีน้ำตาลหูหนา",
+      "english_name": "Thick-eared bat",
+      "scientific_name": "Eptesicus pachyotis"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวท้องสีน้ำตาลสุราษฎร์",
+      "english_name": "Surat serotine",
+      "scientific_name": "Eptesicus demissus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวอีอาอีโอ",
+      "english_name": "Great evening bat",
+      "scientific_name": "Ia io"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวไผ่หัวแบนเล็ก",
+      "english_name": "Bamboo flat-headed bat",
+      "scientific_name": "Tylonycteris pachypus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวไผ่หัวแบนใหญ่",
+      "english_name": "Greater flat-headed bat",
+      "scientific_name": "Tylonycteris robustula"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวลูกหนูบ้าน",
+      "english_name": "Javan pipistrelle",
+      "scientific_name": "Pipistrellus javanicus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวลูกหนูอินเดีย",
+      "english_name": "Indian pipistrelle",
+      "scientific_name": "Pipistrellus coromandra"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวลูกหนูจิ๋ว",
+      "english_name": "Least pipistrelle",
+      "scientific_name": "Pipistrellus tenuis"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวลูกหนูถ้ำ",
+      "english_name": "Chinese pipistrelle",
+      "scientific_name": "Pipistrellus pulveratus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวลูกหนูกรามหน้าบนเล็ก",
+      "english_name": "Cardona's pipistrelle",
+      "scientific_name": "Pipistrellus cadornae"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวลูกหนูดำเหลือบ",
+      "english_name": "Black gilded pipistrelle",
+      "scientific_name": "Pipistrellus circumdatus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "-",
+      "english_name": "-",
+      "scientific_name": "Pipistrellus lophurus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวมือปุ่ม",
+      "english_name": "Thick-thumbed pipistrellus",
+      "scientific_name": "Glischropus tylopus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวกินแมลงนิ้วสั้น",
+      "english_name": "Noctuta",
+      "scientific_name": "Nyctalus noctula"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวฟันหน้าซ้อนใหญ่",
+      "english_name": "Tickell's bat",
+      "scientific_name": "Hesperoptenus tickelli"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวฟันหน้าซ้อนหลังดำ",
+      "english_name": "-",
+      "scientific_name": "Hesperoptenus tomesi"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวฟันหน้าซ้อนเล็ก",
+      "english_name": "Blanford's bat",
+      "scientific_name": "Hesperoptenus blandfordi"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวปีกพับใหญ่",
+      "english_name": "Schreibers' long-fingerd bat",
+      "scientific_name": "Miniopterus schreibersii"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวปีกพับดำใหญ่",
+      "english_name": "-",
+      "scientific_name": "Miniopterus magnater"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวปีกพับกลาง",
+      "english_name": "-",
+      "scientific_name": "Miniopterus medius"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวปีกพับเล็ก",
+      "english_name": "-",
+      "scientific_name": "Miniopterus pusillus"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวจมูกหลอดท้องขาว",
+      "english_name": "Greater tube-nosed bat",
+      "scientific_name": "Murina leucogaster"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวจมูกหลอดเล็ก",
+      "english_name": "Little tube-nosed bat",
+      "scientific_name": "Murina aurata"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวจมูกหลอดแดง",
+      "english_name": "-",
+      "scientific_name": "Murina tubinaris"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวจมูกหลอดหูยาว",
+      "english_name": "Hutton's tube-nosed bat",
+      "scientific_name": "Murina huttonii"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวจมูกหลอดหูสั้น",
+      "english_name": "Round-eared tube-nosed bat",
+      "scientific_name": "Murina cyclotis"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวปีกขนเหนือ",
+      "english_name": "-",
+      "scientific_name": "Harpiocephalus mordax"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวยอดกล้วยป่า",
+      "english_name": "-",
+      "scientific_name": "Kerivoula whiteheadi"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวยอดกล้วยผีเสื้อ",
+      "english_name": "Painted bat",
+      "scientific_name": "Kerivoula picta"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวยอดกล้วยเล็ก",
+      "english_name": "Least forest bat",
+      "scientific_name": "Kerivoula minuta"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวยอดกล้วยปีกใส",
+      "english_name": "Hardwick's forest bat",
+      "scientific_name": "Kerivoula hardwickii"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวฟันร่อง",
+      "english_name": "Groove-tooth bat",
+      "scientific_name": "Phoniscus atrox"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวปากย่นใหญ่",
+      "english_name": "European free-tailed bat",
+      "scientific_name": "Tadarida teniotis"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวปากย่น",
+      "english_name": "Wrinkle-lipped free-tailed bat",
+      "scientific_name": "Tadarida plicata"
+    },
+    {
+      "order": "อันดับค้างคาว",
+      "thai_name": "ค้างคาวขุนช้าง",
+      "english_name": "Hairless bat, Naked bat",
+      "scientific_name": "Cheiromeles torquatus"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ลิงลมเหนือ, นางอายเหนือ",
+      "english_name": "Bengal slow loris",
+      "scientific_name": "Nycticebus bengalensis"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ลิงลมใต้, นางอายใต้",
+      "english_name": "Sunda slow loris",
+      "scientific_name": "Nycticebus coucang"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ลิงกัง",
+      "english_name": "Pig-tailed macaque",
+      "scientific_name": "Macaca nemestrina"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ลิงอ้ายเงียะ, ลิงไอ้เงี๊ยะ",
+      "english_name": "Assemese macaque",
+      "scientific_name": "Macaca assemensis"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ลิงแสม",
+      "english_name": "Crab-eating macaque",
+      "scientific_name": "Macaca fascicularis"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ลิงเสน",
+      "english_name": "Stump-tailed macaque",
+      "scientific_name": "Macaca arctoides"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ค่างดำมลายู",
+      "english_name": "Banded langur",
+      "scientific_name": "Presbytis femoralis"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ค่างเทา, ค่างหงอก",
+      "english_name": "Silvered langur",
+      "scientific_name": "Trachypithecus cristatus"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ค่างแว่นถิ่นใต้",
+      "english_name": "Dusky leaf monkey",
+      "scientific_name": "Trachypithecus obscurus"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ค่างแว่นถิ่นเหนือ",
+      "english_name": "Phayre's langur",
+      "scientific_name": "Trachypithecus phayrei"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ชะนีมือขาว, ชะนีธรรมดา",
+      "english_name": "White-handed gibbon, Lar",
+      "scientific_name": "Hylobates lar"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ชะนีมงกุฎ",
+      "english_name": "Pileated gibbon",
+      "scientific_name": "Hylobates pileatus"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "ชะนีมือดำ",
+      "english_name": "Agile gibbon",
+      "scientific_name": "Hylobates agilis"
+    },
+    {
+      "order": "อันดับวานร",
+      "thai_name": "เซียมมัง, ชะนีดำใหญ่",
+      "english_name": "Siamang",
+      "scientific_name": "Symphalangus syndactylus"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "หมาจิ้งจอก",
+      "english_name": "Golden jackal",
+      "scientific_name": "Canis aureus"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "หมาใน",
+      "english_name": "Dhole, Red dog",
+      "scientific_name": "Cuon alpinus"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "หมีควาย",
+      "english_name": "Asiatic black bear",
+      "scientific_name": "Ursus thibetanus"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "หมีหมา, หมีคน",
+      "english_name": "Malayan honey bear",
+      "scientific_name": "Helarctos malayanus"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "เพียงพอนไซบีเรีย",
+      "english_name": "Siberian weasel, Kolinsky",
+      "scientific_name": "Mustela sibirica"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "เพียงพอนเหลือง",
+      "english_name": "Malayan weasel",
+      "scientific_name": "Mustela nudipes"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "เพียงพอนหลังขาว",
+      "english_name": "Black-striped weasel",
+      "scientific_name": "Mustela strigidorsa"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "หมาไม้",
+      "english_name": "Yellow-throated marten",
+      "scientific_name": "Martes flavigula"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "หมูหริ่ง",
+      "english_name": "Hog badger",
+      "scientific_name": "Arctonyx collaris"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "หมาหริ่งพม่า",
+      "english_name": "Large-toothed ferret badger",
+      "scientific_name": "Melogale personata"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "นากใหญ่ธรรมดา",
+      "english_name": "Common otter",
+      "scientific_name": "Lutra lutra"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "นากจมูกขน",
+      "english_name": "Hairy-nosed otter",
+      "scientific_name": "Lutra sumatrana"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "นากใหญ่ขนเรียบ",
+      "english_name": "Smooth-coated otter",
+      "scientific_name": "Lutrogale perspicillata"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "นากเล็กเล็บสั้น",
+      "english_name": "Small-cawed otter",
+      "scientific_name": "Aonyx cinerea"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "ชะมดแผงหางปล้อง",
+      "english_name": "Large indian civet",
+      "scientific_name": "Viverra zibetha"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "ชะมดแผงสันหางดำ",
+      "english_name": "Large-spotted civet",
+      "scientific_name": "Viverra megaspila"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "ชะมดเช็ด",
+      "english_name": "Small indian civet",
+      "scientific_name": "Viverricula indica"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "ชะมดแปลงลายแถบ",
+      "english_name": "Banded linsang",
+      "scientific_name": "Prionodon linsang"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "ชะมดแปลงลายจุด",
+      "english_name": "Spotted linasang",
+      "scientific_name": "Prionodon pardicolor"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "อีเห็นข้างลาย, อีเห็นธรรมดา",
+      "english_name": "Common palm civet",
+      "scientific_name": "Paradoxurus hermaphroditus"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "อีเห็นลายพาด",
+      "english_name": "Banded palm civet",
+      "scientific_name": "Hemigalus derbyanus"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "อีเห็นเครือ",
+      "english_name": "Masked palm civet",
+      "scientific_name": "Paguma larvata"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "หมีขอ, บินตุรง",
+      "english_name": "Binturong",
+      "scientific_name": "Arctictis binturong"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "อีเห็นหน้าขาว",
+      "english_name": "Small-toothed palm civet",
+      "scientific_name": "Arctogolidia trivirgata"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "อีเห็นน้ำมลายู",
+      "english_name": "Otter civet",
+      "scientific_name": "Cynogale bennttii"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "พังพอน",
+      "english_name": "Javan mongoose",
+      "scientific_name": "Herpestes javanicus"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "พังพอนกินปู, พังพอนยักษ์",
+      "english_name": "Crab-eating mongoose",
+      "scientific_name": "Herpestes urva"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "แมวป่า, เสือกระต่าย",
+      "english_name": "Jungle cat",
+      "scientific_name": "Felis chaus"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "แมวดาว",
+      "english_name": "Leopard cat",
+      "scientific_name": "Prionailurus bengalensis"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "เสือปลา, เสือแผ้ว",
+      "english_name": "Fishing cat",
+      "scientific_name": "Prionailurus viverrinus"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "แมวป่าหัวแบน",
+      "english_name": "Flat-headed cat",
+      "scientific_name": "Prionailurus planiceps"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "เสือไฟ",
+      "english_name": "Fire cat",
+      "scientific_name": "Pardofelis temminckii"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "แมวลายหินอ่อน",
+      "english_name": "Marbled cat",
+      "scientific_name": "Pardofelis marmorata"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "เสือลายเมฆ",
+      "english_name": "Clouded leopard",
+      "scientific_name": "Neofelis nebulosa"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "เสือดาว, เสือดำ",
+      "english_name": "Panther, Leopard",
+      "scientific_name": "Panthera pardus"
+    },
+    {
+      "order": "อันดับสัตว์กินเนื้อ",
+      "thai_name": "เสือโคร่ง, เสือลายพาดกลอน",
+      "english_name": "Tiger",
+      "scientific_name": "Panthera tigris"
+    },
+    {
+      "order": "อันดับพะยูน",
+      "thai_name": "พะยูน, ดูหยง",
+      "english_name": "Dugong",
+      "scientific_name": "Dugong dugong"
+    },
+    {
+      "order": "อันดับช้าง",
+      "thai_name": "ช้างเอเชีย",
+      "english_name": "Asiatic elephant",
+      "scientific_name": "Elephas maximus"
+    },
+    {
+      "order": "อันดับสัตว์กีบคี่",
+      "thai_name": "สมเสร็จ",
+      "english_name": "Malayan tapir",
+      "scientific_name": "Tapirus indicus"
+    },
+    {
+      "order": "อันดับสัตว์กีบคี่",
+      "thai_name": "แรดชวา, แรดนอเดียว",
+      "english_name": "Javan rhinoceros",
+      "scientific_name": "Rhinoceros sondaicus"
+    },
+    {
+      "order": "อันดับสัตว์กีบคี่",
+      "thai_name": "กระซู่, แรดสุมาตรา",
+      "english_name": "Sumatran rhinoceros",
+      "scientific_name": "Dicerorhinus sumatrensis"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "หมูป่า",
+      "english_name": "Boar",
+      "scientific_name": "Sus scrofa"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "กระจงเล็ก, กระจงหนู",
+      "english_name": "Java mouse-deer",
+      "scientific_name": "Tragulus kanchil"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "กระจงใหญ่, กระจงควาย",
+      "english_name": "Greater mouse-deer, Napu",
+      "scientific_name": "Tragulus napu"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "สมัน, เนื้อสมัน",
+      "english_name": "Schomburgk's deer",
+      "scientific_name": "Rucervus schomburgki"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "ละองละมั่ง",
+      "english_name": "Eld's deer",
+      "scientific_name": "Rucervus eldii"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "กวางป่า, กวางม้า",
+      "english_name": "Sambar deer",
+      "scientific_name": "Rusa unicolor"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "เนื้อทราย",
+      "english_name": "Hog deer",
+      "scientific_name": "Axis porcinus"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "เก้ง",
+      "english_name": "Barking deer",
+      "scientific_name": "Muntiacus muntjak"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "เก้งหม้อ, เก้งดำ",
+      "english_name": "Fea's muntjac",
+      "scientific_name": "Muntiacus feae"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "กูปรี, โคไพร",
+      "english_name": "Kouprey",
+      "scientific_name": "Bos sauveli"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "กระทิง, เมย",
+      "english_name": "Gaur",
+      "scientific_name": "Bos gaurus"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วัวแดง",
+      "english_name": "Banteng",
+      "scientific_name": "Bos javanicus"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "ควายป่า",
+      "english_name": "Wild water buffalo",
+      "scientific_name": "Bubalus arnee"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "กวางผาจีน",
+      "english_name": "Chinese goral",
+      "scientific_name": "Nemorhaedus griseus"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "เลียงผาเหนือ",
+      "english_name": "Chinese serow",
+      "scientific_name": "Capricornis milneedwardsii"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "เลียงผาใต้, เลียงผา",
+      "english_name": "Sumatran serow",
+      "scientific_name": "Capricornis sumatraensis"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "โลมาฟันห่าง",
+      "english_name": "Rough-toothed dolphin",
+      "scientific_name": "Steno bredanensis"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "โลมาขาวเทา, โลมาสีชมพู",
+      "english_name": "Pacific humpback dolphin",
+      "scientific_name": "Sousa chinensis"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "โลมาลายจุด",
+      "english_name": "Pantropical spotted dolphin",
+      "scientific_name": "Stenella attenuata"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "โลมาสปินเนอร์, โลมาปากยาว",
+      "english_name": "Spinner dolphin",
+      "scientific_name": "Stenella longirostris"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "โลมาแถบ",
+      "english_name": "Striped dolphinn",
+      "scientific_name": "Stenella coeruleoalba"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "โลมาธรรมดาจะงอยปากยาว",
+      "english_name": "Common dolphin",
+      "scientific_name": "Delphinus capensis"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "โลมาปากขวด",
+      "english_name": "Bottlenose dolphin",
+      "scientific_name": "Tursiops aduncus"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "โลมาหัวแตงโม",
+      "english_name": "Melon-headed dolphin",
+      "scientific_name": "Peponocephala electra"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "โลมาอิรวดี, โลมาหัวบาตรมีครีบหลัง",
+      "english_name": "Irrawaddy dolphin",
+      "scientific_name": "Orcaella brevirostris"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "โลมาเฟรเซอร์",
+      "english_name": "Fraser's dolphin",
+      "scientific_name": "Lagenodelphis hosei"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "โลมาหัวบาตรไร้ครีบหลัง",
+      "english_name": "Finless porpoise",
+      "scientific_name": "Neophocaena phocaenoides"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬเพชฌฆาต",
+      "english_name": "Killer whale, Orca",
+      "scientific_name": "Orcinus orca"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬเพชฌฆาตแปลง, วาฬเพชฌฆาตดำ",
+      "english_name": "False killer whale",
+      "scientific_name": "Pseudorca crassidens"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬเพชฌฆาตเล็ก",
+      "english_name": "Pygmy killer whale",
+      "scientific_name": "Feresa attenuata"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬคูเวียร์",
+      "english_name": "Cuvier's beaked whale",
+      "scientific_name": "Ziphius cavirostris"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬฟันสองซี่",
+      "english_name": "Ginkgo-toothed beaked whale",
+      "scientific_name": "Mesoplodon ginkgodens"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬนำร่องครีบสั้น, โลมาหัวกลม",
+      "english_name": "Short-finned pilot whale",
+      "scientific_name": "Globicephala macrorhynchus"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬสเปิร์ม, วาฬัหัวทุย",
+      "english_name": "Sperm whale",
+      "scientific_name": "Physeter catodon"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬสเปิร์มเล็ก, วาฬหัวทุยเล็ก",
+      "english_name": "Pygmy sperm whale",
+      "scientific_name": "Kogia breviceps"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬสเปิร์มแคระ, วาฬหัวทุยแคระ",
+      "english_name": "Dwarf sperm whale",
+      "scientific_name": "Kogia simus"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬแกลบครีบขาวเทา, วาฬมิงค์",
+      "english_name": "Minke whale",
+      "scientific_name": "Balaenoptera acutorostrata"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬบรูด้า, วาฬแกลบ",
+      "english_name": "Bryde's whale",
+      "scientific_name": "Balaenoptera brydei"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬไซ, วาฬแกลบครีบดำ",
+      "english_name": "Sei whale",
+      "scientific_name": "Balaenoptera borealis"
+    },
+    {
+      "order": "อันดับสัตว์กีบคู่",
+      "thai_name": "วาฬฟิน",
+      "english_name": "Fin whale",
+      "scientific_name": "Balaenoptera physalus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "พญากระรอกดำ, กระด่าง",
+      "english_name": "Black giant squirrel",
+      "scientific_name": "Ratufa bicolor"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "พญากระรอกเหลือง",
+      "english_name": "Pale giant squirrel",
+      "scientific_name": "Ratufa affinis"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกบินเท้าขน",
+      "english_name": "Hairy-footed flying squirrel",
+      "scientific_name": "Belomys pearsonii"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกท้องแดง, กระรอกสวน",
+      "english_name": "Belly-banded squirrel",
+      "scientific_name": "Callosciurus pygerythrus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกหลากสี",
+      "english_name": "Variable squirrel",
+      "scientific_name": "Callosciurus finlaysonii"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกปลายหางดำ",
+      "english_name": "Grey-bellied squirrel",
+      "scientific_name": "Callosciurus caniceps"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกสามสี",
+      "english_name": "Prevost's squirrel",
+      "scientific_name": "Callosciurus prevostii"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกข้างลายท้องแดง",
+      "english_name": "Plantain squirrel",
+      "scientific_name": "Callosciurus notatus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกข้างลายท้องดำ",
+      "english_name": "Black-striped squirrel",
+      "scientific_name": "Callosciurus nigrovittatus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระเล็นขนปลายหูสั้น",
+      "english_name": "Himalayan striped squirrel",
+      "scientific_name": "Tamiops mcclellandii"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระเล็นขนปลายหูยาว",
+      "english_name": "Cambodian striped squirrel",
+      "scientific_name": "Tamiops rodolphii"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกหางม้าจิ๋ว",
+      "english_name": "Low's squirrel",
+      "scientific_name": "Sundasciurus lowii"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกหางม้าเล็ก",
+      "english_name": "Slender squirrel",
+      "scientific_name": "Sundasciurus tenuis"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกหางม้าใหญ่",
+      "english_name": "Horse-tailed squirrel",
+      "scientific_name": "Sundasciurus hippurus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกดินแก้มแดง",
+      "english_name": "Red-cheeked squirrel",
+      "scientific_name": "Dremomys rufigenis"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกคอแดง",
+      "english_name": "Red-throated squirrel",
+      "scientific_name": "Dremomys gularis"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกดินหลังลาย",
+      "english_name": "Three-striped ground squirrel",
+      "scientific_name": "Lariscus insignis"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระจ้อน",
+      "english_name": "Indochinese ground squirrel",
+      "scientific_name": "Menetes berdmorei"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกหน้ากระแต",
+      "english_name": "Shrew-faced squirrel",
+      "scientific_name": "Rhinosciurus laticaudatus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกบินสีเขม่า",
+      "english_name": "Smokey flying squirrel",
+      "scientific_name": "Pteromyscus pulverulentus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกบินหูดำ",
+      "english_name": "Lesser giant flying squirrel",
+      "scientific_name": "Petaurista elegans"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "พญากระรอกบินหูแดง",
+      "english_name": "Red flying squirrel",
+      "scientific_name": "Petaurista petaurista"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "พญากระรอกบินหูดำหางเข้ม",
+      "english_name": "Indian giant flying squirrel",
+      "scientific_name": "Petaurista philippensis"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกบินแก้มสีแดง",
+      "english_name": "Red-cheeked flying squirrel",
+      "scientific_name": "Hylopetes spadiceus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกบินแก้มสีเทา",
+      "english_name": "Grey-cheeked flying squirrel",
+      "scientific_name": "Hylopetes lepidus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกบินเล็กเขาสูง",
+      "english_name": "Parti-colored flying squirrel",
+      "scientific_name": "Hylopetes alboniger"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกบินเล็กแก้มขาว",
+      "english_name": "Phayre's flying squirrel",
+      "scientific_name": "Hylopetes phayrei"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกบินจิ๋วท้องขาว",
+      "english_name": "Temminck's flying squirrel",
+      "scientific_name": "Petinomys setosus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "กระรอกบินจิ๋วมลายู",
+      "english_name": "Vordermann's flying squirrel",
+      "scientific_name": "Petinomys vordermanni"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "พญากระรอกบินสีดำ",
+      "english_name": "Black flying squirrel",
+      "scientific_name": "Aeromys tephomelas"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูหริ่งบ้าน",
+      "english_name": "House mouse",
+      "scientific_name": "Mus musculus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูหริ่งใหญ่",
+      "english_name": "-",
+      "scientific_name": "Mus cookii"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูหริ่งนาหางสั้น",
+      "english_name": "Fawn-colored mouse",
+      "scientific_name": "Mus cervicolor"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูหริ่งนาหางยาว",
+      "english_name": "-",
+      "scientific_name": "Mus caroli"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูหริ่งป่าใหญ่ขนเสี้ยน",
+      "english_name": "-",
+      "scientific_name": "Mus shotridgei"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูหริ่งป่าเล็กขนเสี้ยน",
+      "english_name": "Sikkim mouse",
+      "scientific_name": "Mus pahari"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูมือลิง",
+      "english_name": "Indian long-tailed tree-mouse",
+      "scientific_name": "Vandeleuria oleracea"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูบ้าน, หนูท่อ, หนูสีน้ำตาล",
+      "english_name": "Norway rat",
+      "scientific_name": "Rattus norvegicus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูท้องขาว",
+      "english_name": "House rat",
+      "scientific_name": "Rattus rattus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูป่ามลายู",
+      "english_name": "Malasian wood rat",
+      "scientific_name": "Rattus tiomanicus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูนาเล็ก",
+      "english_name": "Lesser ricefield rat",
+      "scientific_name": "Rattus losea"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูภูหลวง",
+      "english_name": "Bhuluang's rat",
+      "scientific_name": "Rattus osgoodi"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูนาใหญ่",
+      "english_name": "Ricefield rat",
+      "scientific_name": "Rattus argentiventer"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูบ้านชาวเขา",
+      "english_name": "Himalayan rat",
+      "scientific_name": "Rattus nitidus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูจี๊ด",
+      "english_name": "Polynesian rat",
+      "scientific_name": "Rattus exulans"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูเกาะ",
+      "english_name": "-",
+      "scientific_name": "Rattus remotus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูสิกขิม",
+      "english_name": "Sikkim rat",
+      "scientific_name": "Rattus sikkimensis"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูพุกใหญ่",
+      "english_name": "Large banicoot-rat",
+      "scientific_name": "Bandicota indica"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูพุกกลาง",
+      "english_name": "Burmese banicoot-rat",
+      "scientific_name": "Bandicota savilei"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูหริ่งไม้หางพู่",
+      "english_name": "Pencil-tailed tree-mouse",
+      "scientific_name": "Chiropodomys gliroides"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูไผ่เล็บแม่มือแบนใหญ่",
+      "english_name": "Greater marmosed-mouse",
+      "scientific_name": "Hapalomys longicaudatus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูขนเสี้ยนหางยาว",
+      "english_name": "Long-tailed rat",
+      "scientific_name": "Niviventer confucianus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูขนเสี้ยนสีน้ำตาลแดง",
+      "english_name": "Chesnut rat",
+      "scientific_name": "Niviventer fulvescens"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูขนเสี้ยนดอย",
+      "english_name": "Hill rat",
+      "scientific_name": "Niviventer bukit"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูขนเสี้ยนเวียดนาม",
+      "english_name": "Vietnamess rat",
+      "scientific_name": "Niviventer langbianis"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูขนเสี้ยนเขาหินปูน",
+      "english_name": "Limestone rat",
+      "scientific_name": "Niviventer hinpoon"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูขนเสี้ยนปลายหางพู่",
+      "english_name": "Pencil-tailed rat",
+      "scientific_name": "Niviventer cremoriventer"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูไม้เล็บแม่มือแบน",
+      "english_name": "Fea's tree rat",
+      "scientific_name": "Chiromyscus chiropus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูหวาย",
+      "english_name": "Noisy rat",
+      "scientific_name": "Leopoldamys sabanus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูเขาสูง",
+      "english_name": "Edwards's long-tailed rat",
+      "scientific_name": "Leopoldamys edwardsi"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูฟานสีน้ำตาล",
+      "english_name": "Brown rajah rat",
+      "scientific_name": "Maxomys rajah"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูฟานเหลือง",
+      "english_name": "Yellow rajah rat",
+      "scientific_name": "Maxomys surifer"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูฟันขาวเล็ก",
+      "english_name": "Lesser white-toothed rat",
+      "scientific_name": "Berylmys bredmorei"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูฟันขาวใหญ่",
+      "english_name": "Bowess rat",
+      "scientific_name": "Berylmys bowersi"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "หนูน้ำดอยอ่างกา",
+      "english_name": "Pere David's vole",
+      "scientific_name": "Eothenomys melanogaster"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "อ้นกลาง",
+      "english_name": "Hoary bamboo rat",
+      "scientific_name": "Rhizomys pruinosus"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "อ้นใหญ่",
+      "english_name": "Large bamboo rat",
+      "scientific_name": "Rhizomys sumatrensis"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "อ้นเล็ก",
+      "english_name": "Lesser bamboo rat",
+      "scientific_name": "Cannomys badius"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "เม่นใหญ่แผงคอยาว",
+      "english_name": "Malayan porcupine",
+      "scientific_name": "Hystrix brachyura"
+    },
+    {
+      "order": "อันดับสัตว์ฟันแทะ",
+      "thai_name": "เม่นหางพวง",
+      "english_name": "Brush-tailed porcupine",
+      "scientific_name": "Atherurus macrourus"
+    },
+    {
+      "order": "อันดับกระต่าย",
+      "thai_name": "กระต่ายป่า",
+      "english_name": "Burmese hare",
+      "scientific_name": "Lepus peguensis"
+    }
+  ],
+  "meta": {
+    "title": "รายชื่อสัตว์เลี้ยงลูกด้วยนมที่พบในประเทศไทย - ดาวน์โหลดฟรี",
+    "description": "รายชื่อสัตว์เลี้ยงลูกด้วยนมที่พบในประเทศไทย จำแนกตามอันดับ พร้อมชื่อภาษาอังกฤษและชื่อวิทยาศาสตร์ มีทั้งหมด 293 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "รายชื่อสัตว์เลี้ยงลูกด้วยนมที่พบในประเทศไทย | ListBase",
+    "seo_description": "ดาวน์โหลด รายชื่อสัตว์เลี้ยงลูกด้วยนมที่พบในประเทศไทย — 293 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 293 รายการ / 4 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A7%E0%B9%8C%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%9E%E0%B8%9A%E0%B9%83%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2"
+    ]
+  }
+}
