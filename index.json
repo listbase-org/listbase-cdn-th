@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-21T02:25:51.491Z",
-  "total_datasets": 892,
-  "total_records": 320241,
+  "generated": "2026-12-21T02:26:04.031Z",
+  "total_datasets": 893,
+  "total_records": 320253,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -24444,6 +24444,32 @@
         "xlsx": {
           "name": "th-kan-sanghan-mu-nai-prathet-thai_TH.xlsx",
           "size": 9505
+        }
+      }
+    },
+    {
+      "id": "th-khrueang-ratcha-itsariyaphon-thai",
+      "name": "รายชื่อเครื่องราชอิสริยาภรณ์ไทย",
+      "category": "society",
+      "record_count": 12,
+      "columns": [
+        "decoration",
+        "established",
+        "established_by",
+        "note",
+        "recipient_group"
+      ],
+      "source": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AD%E0%B8%B4%E0%B8%AA%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%A0%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B9%84%E0%B8%97%E0%B8%A2",
+      "updated": "2026-12",
+      "size": 10501,
+      "files": {
+        "csv": {
+          "name": "th-khrueang-ratcha-itsariyaphon-thai_TH.csv",
+          "size": 5901
+        },
+        "xlsx": {
+          "name": "th-khrueang-ratcha-itsariyaphon-thai_TH.xlsx",
+          "size": 7787
         }
       }
     },
