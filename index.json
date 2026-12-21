@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-21T02:26:04.031Z",
-  "total_datasets": 893,
-  "total_records": 320253,
+  "generated": "2026-12-21T02:26:15.365Z",
+  "total_datasets": 894,
+  "total_records": 320303,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -10713,6 +10713,32 @@
         "xlsx": {
           "name": "th-kan-lueaktang-so-so-thuapai_TH.xlsx",
           "size": 9450
+        }
+      }
+    },
+    {
+      "id": "th-khu-somrot-nayok-ratthamontri-thai",
+      "name": "รายชื่อคู่สมรสนายกรัฐมนตรีไทย",
+      "category": "politics",
+      "record_count": 50,
+      "columns": [
+        "no",
+        "spouse",
+        "term",
+        "prime_minister",
+        "note"
+      ],
+      "source": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%AA%E0%B8%A1%E0%B8%A3%E0%B8%AA%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B9%84%E0%B8%97%E0%B8%A2",
+      "updated": "2026-12",
+      "size": 20291,
+      "files": {
+        "csv": {
+          "name": "th-khu-somrot-nayok-ratthamontri-thai_TH.csv",
+          "size": 12433
+        },
+        "xlsx": {
+          "name": "th-khu-somrot-nayok-ratthamontri-thai_TH.xlsx",
+          "size": 10115
         }
       }
     },
