@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-22T02:19:26.532Z",
-  "total_datasets": 896,
-  "total_records": 320418,
+  "generated": "2026-12-22T02:19:30.003Z",
+  "total_datasets": 897,
+  "total_records": 320496,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -25029,6 +25029,31 @@
         "xlsx": {
           "name": "th-prathet-thai-nai-sea-games-rian-raikhrang_TH.xlsx",
           "size": 8581
+        }
+      }
+    },
+    {
+      "id": "th-samakhom-kila-tam-chanit-kila",
+      "name": "สมาคมกีฬาของไทยจำแนกตามชนิดกีฬา",
+      "category": "sports",
+      "record_count": 78,
+      "columns": [
+        "sport",
+        "association",
+        "season",
+        "olympic"
+      ],
+      "source": "https://th.wikipedia.org/wiki/การกีฬาแห่งประเทศไทย",
+      "updated": "2026-12",
+      "size": 22551,
+      "files": {
+        "csv": {
+          "name": "th-samakhom-kila-tam-chanit-kila_TH.csv",
+          "size": 13557
+        },
+        "xlsx": {
+          "name": "th-samakhom-kila-tam-chanit-kila_TH.xlsx",
+          "size": 9613
         }
       }
     },
