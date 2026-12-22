@@ -1,0 +1,508 @@
+{
+  "id": "th-satnam-pracham-changwat",
+  "name": "สัตว์น้ำประจำจังหวัดของไทย",
+  "title": "สัตว์น้ำประจำจังหวัดของไทย",
+  "description": "รายการสัตว์น้ำประจำจังหวัดของไทย จำแนกตามจังหวัด พร้อมชื่อวิทยาศาสตร์และวันที่ประกาศ",
+  "category": "agriculture",
+  "source": "https://th.wikipedia.org/wiki/รายการสัตว์น้ำประจำจังหวัดของไทย",
+  "source_url": "https://th.wikipedia.org/wiki/รายการสัตว์น้ำประจำจังหวัดของไทย",
+  "updated": "2026-12",
+  "record_count": 77,
+  "columns": [
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "aquatic_animal",
+      "label": "Aquatic Animal",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "announced",
+      "label": "Announced",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "province": "เชียงราย",
+      "aquatic_animal": "ปลาบึก",
+      "scientific_name": "Pangasianodon gigas",
+      "announced": "12 มกราคม 2558"
+    },
+    {
+      "province": "เชียงใหม่",
+      "aquatic_animal": "ปลากา (ปลาเพี้ย)",
+      "scientific_name": "Labeo chrysophekadion",
+      "announced": "16 มกราคม 2558"
+    },
+    {
+      "province": "น่าน",
+      "aquatic_animal": "ปลาปากหนวด (ปลาปีกแดง)",
+      "scientific_name": "Hypsibarbus vernayi",
+      "announced": "18 มีนาคม 2558"
+    },
+    {
+      "province": "พะเยา",
+      "aquatic_animal": "ปลาบึก",
+      "scientific_name": "Pangasianodon gigas",
+      "announced": "29 มกราคม 2558"
+    },
+    {
+      "province": "แพร่",
+      "aquatic_animal": "ปลากา (ปลาเพี้ย)",
+      "scientific_name": "Labeo chrysophekadion",
+      "announced": "30 มกราคม 2558"
+    },
+    {
+      "province": "แม่ฮ่องสอน",
+      "aquatic_animal": "กบทูด (เขียดแลว)",
+      "scientific_name": "Limnonectes blythii",
+      "announced": "27 มกราคม 2558"
+    },
+    {
+      "province": "ลำปาง",
+      "aquatic_animal": "ปลารากกล้วย ชนิด Acantopsis choirorhynchos",
+      "scientific_name": "Acantopsis choirorhynchos",
+      "announced": "29 มกราคม 2558"
+    },
+    {
+      "province": "ลำพูน",
+      "aquatic_animal": "อึ่งปากขวด (อึ่งเพ้า)",
+      "scientific_name": "Glyphoglossus molossus",
+      "announced": "30 มกราคม 2558"
+    },
+    {
+      "province": "อุตรดิตถ์",
+      "aquatic_animal": "ปลาตะโกก",
+      "scientific_name": "Cyclocheilichthys enoplos",
+      "announced": "3 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "กาฬสินธุ์",
+      "aquatic_animal": "ปลาเกล็ดถี่ (ปลากุ่ม)",
+      "scientific_name": "Thynnichthys thynnoides",
+      "announced": "19 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "ขอนแก่น",
+      "aquatic_animal": "ปลาพรม (ปลาตาแดง)",
+      "scientific_name": "Osteochilus melanopleura",
+      "announced": "15 มกราคม 2558"
+    },
+    {
+      "province": "ชัยภูมิ",
+      "aquatic_animal": "ปลาสลาด (ปลาตอง)",
+      "scientific_name": "Notopterus notopterus",
+      "announced": "9 มีนาคม 2558"
+    },
+    {
+      "province": "นครพนม",
+      "aquatic_animal": "ปลาเผาะ (ปลายาง)",
+      "scientific_name": "Pangasius bocourti",
+      "announced": "29 มกราคม 2558"
+    },
+    {
+      "province": "นครราชสีมา",
+      "aquatic_animal": "ปลาบ้า (ปลาโพง)",
+      "scientific_name": "Leptobarbus hoevenii",
+      "announced": "13 มกราคม 2558"
+    },
+    {
+      "province": "บึงกาฬ",
+      "aquatic_animal": "ปลาบู่กุดทิง (ปลาบู่น้อย)",
+      "scientific_name": "Neodontobutis aurarmus",
+      "announced": "30 มกราคม 2558"
+    },
+    {
+      "province": "บุรีรัมย์",
+      "aquatic_animal": "กุ้งฝอย ชนิด Macrobrachium lanchesteri (กุ้งนา, ตแร็ยกอง)",
+      "scientific_name": "Macrobrachium lanchesteri",
+      "announced": "19 มกราคม 2558"
+    },
+    {
+      "province": "มหาสารคาม",
+      "aquatic_animal": "ปูทูลกระหม่อม (ปูแป้ง)",
+      "scientific_name": "Thaipotamon chulabhorn",
+      "announced": "30 มกราคม 2558"
+    },
+    {
+      "province": "มุกดาหาร",
+      "aquatic_animal": "ปลากดคัง (ปลากดแก้ว)",
+      "scientific_name": "Hemibagrus wyckioides",
+      "announced": "16 มีนาคม 2558"
+    },
+    {
+      "province": "ยโสธร",
+      "aquatic_animal": "ปลาชะโอน (ปลาเซียม)",
+      "scientific_name": "Ompok bimaculatus",
+      "announced": "25 พฤษภาคม 2558"
+    },
+    {
+      "province": "ร้อยเอ็ด",
+      "aquatic_animal": "ปลาหลดจุด",
+      "scientific_name": "Macrognathus siamensis",
+      "announced": "23 ธันวาคม 2557"
+    },
+    {
+      "province": "เลย",
+      "aquatic_animal": "ปลาเพ้า ชนิด Bangana lippus",
+      "scientific_name": "Bangana lippus",
+      "announced": "20 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "ศรีสะเกษ",
+      "aquatic_animal": "กบนา",
+      "scientific_name": "Hoplobatrachus rugulosus",
+      "announced": "6 มีนาคม 2558"
+    },
+    {
+      "province": "สกลนคร",
+      "aquatic_animal": "ปลากา (ปลาอีก่ำ, ปลาอีตู๋)",
+      "scientific_name": "Labeo chrysophekadion",
+      "announced": "30 มกราคม 2558"
+    },
+    {
+      "province": "สุรินทร์",
+      "aquatic_animal": "ปลานวลจันทร์น้ำจืด (ตแร็ยนูนจัน, ปลาพอน)",
+      "scientific_name": "Cirrhinus microlepis",
+      "announced": "13 มีนาคม 2558"
+    },
+    {
+      "province": "หนองคาย",
+      "aquatic_animal": "ปลายี่สก (ปลาเอินตาแดง)",
+      "scientific_name": "Probarbus jullieni",
+      "announced": "28 มกราคม 2558"
+    },
+    {
+      "province": "หนองบัวลำภู",
+      "aquatic_animal": "ปลาสร้อยขาว (ปลาขาวสร้อย)",
+      "scientific_name": "Henicorhynchus siamensis",
+      "announced": "13 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "อำนาจเจริญ",
+      "aquatic_animal": "ปลาสร้อยขาว (ปลาขาวสร้อย)",
+      "scientific_name": "Henicorhynchus siamensis",
+      "announced": "26 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "อุดรธานี",
+      "aquatic_animal": "ปลาสร้อยลูกกล้วย (ปลาซ่า, ปลาคุยลาม)",
+      "scientific_name": "Labiobarbus siamensis",
+      "announced": "30 มกราคม 2558"
+    },
+    {
+      "province": "อุบลราชธานี",
+      "aquatic_animal": "ปลาเทโพ (ปลาปึ่ง)",
+      "scientific_name": "Pangasius larnaudii",
+      "announced": "3 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "กรุงเทพมหานคร",
+      "aquatic_animal": "ปลากระโห้ (ปลากระโห้ไทย)",
+      "scientific_name": "Catlocarpio siamensis",
+      "announced": "30 มิถุนายน 2558"
+    },
+    {
+      "province": "กำแพงเพชร",
+      "aquatic_animal": "ปลาตะพากเหลือง (ปลาตะพาก)",
+      "scientific_name": "Hypsibarbus wetmorei",
+      "announced": "23 มกราคม 2558"
+    },
+    {
+      "province": "ชัยนาท",
+      "aquatic_animal": "ปลาแดง",
+      "scientific_name": "Phalacronotus bleekeri",
+      "announced": "29 มกราคม 2558"
+    },
+    {
+      "province": "นครนายก",
+      "aquatic_animal": "ปลาตะเพียนทอง",
+      "scientific_name": "Barbonymus altus",
+      "announced": "23 มกราคม 2558"
+    },
+    {
+      "province": "นครปฐม",
+      "aquatic_animal": "กุ้งก้ามกราม (กุ้งนาง, กุ้งหลวง, กุ้งแม่น้ำ)",
+      "scientific_name": "Macrobrachium rosenbergii",
+      "announced": "26 มกราคม 2558"
+    },
+    {
+      "province": "นครสวรรค์",
+      "aquatic_animal": "ปลาสวาย",
+      "scientific_name": "Pangasianodon hypophthalmus",
+      "announced": "13 มกราคม 2558"
+    },
+    {
+      "province": "นนทบุรี",
+      "aquatic_animal": "ปลาเทพา",
+      "scientific_name": "Pangasius sanitwongsei",
+      "announced": "24 มีนาคม 2558"
+    },
+    {
+      "province": "ปทุมธานี",
+      "aquatic_animal": "ปลาบู่ทราย",
+      "scientific_name": "Oxyeleotris marmorata",
+      "announced": "11 มีนาคม 2558"
+    },
+    {
+      "province": "พระนครศรีอยุธยา",
+      "aquatic_animal": "กุ้งก้ามกราม (กุ้งนาง, กุ้งหลวง, กุ้งแม่น้ำ)",
+      "scientific_name": "Macrobrachium rosenbergii",
+      "announced": "23 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "พิจิตร",
+      "aquatic_animal": "จระเข้น้ำจืด (จระเข้, จระเข้บึง)",
+      "scientific_name": "Crocodylus siamensis",
+      "announced": "29 มกราคม 2558"
+    },
+    {
+      "province": "พิษณุโลก",
+      "aquatic_animal": "ปลากดคัง (ปลากดแก้ว)",
+      "scientific_name": "Hemibagrus wyckioides",
+      "announced": "9 มกราคม 2558"
+    },
+    {
+      "province": "เพชรบูรณ์",
+      "aquatic_animal": "แมงกะพรุนน้ำจืด ชนิด Craspedacusta sowerbii (แมงยุ้มวะ, แมงยุ้มแยะ)",
+      "scientific_name": "Craspedacusta sowerbii",
+      "announced": "30 มกราคม 2558"
+    },
+    {
+      "province": "ลพบุรี",
+      "aquatic_animal": "ปลาตะเพียนขาว (ปลาตะเพียน, ปลาตะเพียนเงิน)",
+      "scientific_name": "Barbonymus gonionotus",
+      "announced": "23 ธันวาคม 2557"
+    },
+    {
+      "province": "สมุทรปราการ",
+      "aquatic_animal": "ปลาสลิด",
+      "scientific_name": "Trichopodus pectoralis",
+      "announced": "29 ธันวาคม 2557"
+    },
+    {
+      "province": "สมุทรสงคราม",
+      "aquatic_animal": "หอยหลอด ชนิด Solen regularis",
+      "scientific_name": "Solen regularis",
+      "announced": "29 พฤษภาคม 2558"
+    },
+    {
+      "province": "สมุทรสาคร",
+      "aquatic_animal": "ปลาทู",
+      "scientific_name": "Rastrelliger brachysoma",
+      "announced": "12 พฤษภาคม 2558"
+    },
+    {
+      "province": "สระบุรี",
+      "aquatic_animal": "ปูน้ำตกสระบุรี (ปูหิน)",
+      "scientific_name": "Larnaudia larnaudii",
+      "announced": "3 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "สิงห์บุรี",
+      "aquatic_animal": "ปลาช่อน",
+      "scientific_name": "Channa striata",
+      "announced": "30 มกราคม 2558"
+    },
+    {
+      "province": "สุโขทัย",
+      "aquatic_animal": "ปลาก้างพระร่วง",
+      "scientific_name": "Kryptopterus vitreolus",
+      "announced": "17 มีนาคม 2558"
+    },
+    {
+      "province": "สุพรรณบุรี",
+      "aquatic_animal": "ปลาม้า",
+      "scientific_name": "Boesemania microlepis",
+      "announced": "22 มกราคม 2558"
+    },
+    {
+      "province": "อ่างทอง",
+      "aquatic_animal": "ปลาตะเพียนทอง",
+      "scientific_name": "Barbonymus altus",
+      "announced": "22 มกราคม 2558"
+    },
+    {
+      "province": "อุทัยธานี",
+      "aquatic_animal": "ปลาแรด",
+      "scientific_name": "Osphronemus goramy",
+      "announced": "10 มีนาคม 2558"
+    },
+    {
+      "province": "จันทบุรี",
+      "aquatic_animal": "ปลาบู่มหิดล",
+      "scientific_name": "Mahidolia mystacina",
+      "announced": "25 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "ฉะเชิงเทรา",
+      "aquatic_animal": "ปลากะพงขาว (ปลาโจ้โล้)",
+      "scientific_name": "Lates calcarifer",
+      "announced": "6 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "ชลบุรี",
+      "aquatic_animal": "ปลาฉลามกบ",
+      "scientific_name": "Chiloscyllium punctatum",
+      "announced": "30 มกราคม 2558"
+    },
+    {
+      "province": "ตราด",
+      "aquatic_animal": "ปลากะรังจุดฟ้าจุดเล็ก (ปลาย่ำสวาท)",
+      "scientific_name": "Plectropomus leopardus",
+      "announced": "30 เมษายน 2558"
+    },
+    {
+      "province": "ปราจีนบุรี",
+      "aquatic_animal": "ปลาตะโกก",
+      "scientific_name": "Cyclocheilichthys enoplos",
+      "announced": "11 มกราคม 2558"
+    },
+    {
+      "province": "ระยอง",
+      "aquatic_animal": "ปลาพลวงทอง",
+      "scientific_name": "Neolissochilus soroides",
+      "announced": "16 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "สระแก้ว",
+      "aquatic_animal": "ปลาบ้า (ปลาโพง)",
+      "scientific_name": "Leptobarbus hoevenii",
+      "announced": "12 พฤษภาคม 2558"
+    },
+    {
+      "province": "กาญจนบุรี",
+      "aquatic_animal": "ปลายี่สก (ปลายี่สกทอง, ปลายี่สกไทย)",
+      "scientific_name": "Probarbus jullieni",
+      "announced": "2 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "ตาก",
+      "aquatic_animal": "ปลาตะพากส้ม (ปลาจาด)",
+      "scientific_name": "Hypsibarbus malcolmi",
+      "announced": "17 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "ประจวบคีรีขันธ์",
+      "aquatic_animal": "ปลานวลจันทร์ทะเล (ปลานวลจันทร์, ปลาดอกไม้)",
+      "scientific_name": "Chanos chanos",
+      "announced": "30 มกราคม 2558"
+    },
+    {
+      "province": "เพชรบุรี",
+      "aquatic_animal": "ปลาเวียน",
+      "scientific_name": "Tor tambroides",
+      "announced": "30 มกราคม 2558"
+    },
+    {
+      "province": "ราชบุรี",
+      "aquatic_animal": "ปลายี่สก (ปลายี่สกทอง, ปลายี่สกไทย)",
+      "scientific_name": "Probarbus jullieni",
+      "announced": "27 มกราคม 2558"
+    },
+    {
+      "province": "กระบี่",
+      "aquatic_animal": "หอยชักตีน (หอยสังข์ตีนเดียว)",
+      "scientific_name": "Laevistrombus canarium",
+      "announced": "8 เมษายน 2558"
+    },
+    {
+      "province": "ชุมพร",
+      "aquatic_animal": "ปลาทู",
+      "scientific_name": "Rastrelliger brachysoma",
+      "announced": "31 มีนาคม 2558"
+    },
+    {
+      "province": "ตรัง",
+      "aquatic_animal": "พะยูน (ดุหยง)",
+      "scientific_name": "Dugong dugon",
+      "announced": "1 เมษายน 2558"
+    },
+    {
+      "province": "นครศรีธรรมราช",
+      "aquatic_animal": "ปลาหมอ (ปลาหมอไทย)",
+      "scientific_name": "Anabas testudineus",
+      "announced": "3 มีนาคม 2558"
+    },
+    {
+      "province": "นราธิวาส",
+      "aquatic_animal": "ปลาซิวข้างขวานใหญ่ (อีแก บุงโงะ มาแจ)",
+      "scientific_name": "Trigonostigma heteromorpha",
+      "announced": "2 เมษายน 2558"
+    },
+    {
+      "province": "ปัตตานี",
+      "aquatic_animal": "ปลาสลิด",
+      "scientific_name": "Trichopodus pectoralis",
+      "announced": "2 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "พังงา",
+      "aquatic_animal": "เต่าตนุ",
+      "scientific_name": "Chelonia mydas",
+      "announced": "22 มกราคม 2558"
+    },
+    {
+      "province": "พัทลุง",
+      "aquatic_animal": "ปลากระแห (ปลาลำปำ)",
+      "scientific_name": "Barbonymus schwanenfeldii",
+      "announced": "18 กุมภาพันธ์ 2558"
+    },
+    {
+      "province": "ภูเก็ต",
+      "aquatic_animal": "หอยมุกจาน (หอยมุกขอบทอง)",
+      "scientific_name": "Pinctada maxima",
+      "announced": "17 มิถุนายน 2558"
+    },
+    {
+      "province": "ยะลา",
+      "aquatic_animal": "ปลาพลวงชมพู (อีแก กือเลาะฮ)",
+      "scientific_name": "Tor douronensis",
+      "announced": "19 มกราคม 2558"
+    },
+    {
+      "province": "ระนอง",
+      "aquatic_animal": "ปูเจ้าฟ้า (ปูสิรินธร, ปูน้ำตก)",
+      "scientific_name": "Phricotelphusa sirindhorn",
+      "announced": "12 มิถุนายน 2558"
+    },
+    {
+      "province": "สงขลา",
+      "aquatic_animal": "ปลาตะกรับ (ปลาขี้ตัง)",
+      "scientific_name": "Scatophagus argus",
+      "announced": "27 มกราคม 2558"
+    },
+    {
+      "province": "สตูล",
+      "aquatic_animal": "ปลาการ์ตูนส้มขาว",
+      "scientific_name": "Amphiprion ocellaris",
+      "announced": "9 มีนาคม 2558"
+    },
+    {
+      "province": "สุราษฎร์ธานี",
+      "aquatic_animal": "ปลาตะพัดเขียว (ปลาหางเข้)",
+      "scientific_name": "Scleropages formosus",
+      "announced": "9 กุมภาพันธ์ 2558"
+    }
+  ],
+  "meta": {
+    "title": "สัตว์น้ำประจำจังหวัดของไทย - ดาวน์โหลดฟรี",
+    "description": "รายการสัตว์น้ำประจำจังหวัดของไทย จำแนกตามจังหวัด พร้อมชื่อวิทยาศาสตร์และวันที่ประกาศ มีทั้งหมด 77 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "สัตว์น้ำประจำจังหวัดของไทย | ListBase",
+    "seo_description": "ดาวน์โหลด สัตว์น้ำประจำจังหวัดของไทย — 77 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 77 รายการ / 4 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://th.wikipedia.org/wiki/รายการสัตว์น้ำประจำจังหวัดของไทย"
+    ]
+  }
+}
