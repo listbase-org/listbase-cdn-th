@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-22T02:19:22.967Z",
-  "total_datasets": 895,
-  "total_records": 320380,
+  "generated": "2026-12-22T02:19:26.532Z",
+  "total_datasets": 896,
+  "total_records": 320418,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "math",
@@ -10122,6 +10122,29 @@
         "xlsx": {
           "name": "th-san-khwaeng_TH.xlsx",
           "size": 11024
+        }
+      }
+    },
+    {
+      "id": "th-san-thahan",
+      "name": "ศาลทหารในเวลาปกติของไทย",
+      "category": "law",
+      "record_count": 38,
+      "columns": [
+        "court",
+        "details"
+      ],
+      "source": "https://th.wikipedia.org/wiki/ศาลทหาร_(ประเทศไทย)",
+      "updated": "2026-12",
+      "size": 17933,
+      "files": {
+        "csv": {
+          "name": "th-san-thahan_TH.csv",
+          "size": 13913
+        },
+        "xlsx": {
+          "name": "th-san-thahan_TH.xlsx",
+          "size": 9256
         }
       }
     },
