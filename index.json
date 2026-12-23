@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-23T02:50:10.401Z",
-  "total_datasets": 899,
-  "total_records": 320530,
+  "generated": "2026-12-23T02:50:20.263Z",
+  "total_datasets": 900,
+  "total_records": 320626,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -9380,6 +9380,35 @@
         "xlsx": {
           "name": "th-kabot-nai-prathet-thai_TH.xlsx",
           "size": 7712
+        }
+      }
+    },
+    {
+      "id": "th-phra-akkharamahesi",
+      "name": "รายพระนามพระอัครมเหสีในพระมหากษัตริย์ไทย",
+      "category": "history",
+      "record_count": 96,
+      "columns": [
+        "พระนาม",
+        "ตำแหน่ง",
+        "ดำรงตำแหน่ง",
+        "พ้นจากตำแหน่ง",
+        "พระราชสวามี",
+        "หมายเหตุ",
+        "อาณาจักร",
+        "ราชวงศ์"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 65667,
+      "files": {
+        "csv": {
+          "name": "th-phra-akkharamahesi_TH.csv",
+          "size": 32537
+        },
+        "xlsx": {
+          "name": "th-phra-akkharamahesi_TH.xlsx",
+          "size": 12390
         }
       }
     },
