@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-22T02:19:30.003Z",
-  "total_datasets": 897,
-  "total_records": 320496,
+  "generated": "2026-12-23T02:50:00.273Z",
+  "total_datasets": 898,
+  "total_records": 320519,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "math",
-      "dataset_count": 3
+      "dataset_count": 4
     },
     {
       "id": "music",
@@ -10326,6 +10326,35 @@
         "xlsx": {
           "name": "math-laplace-transform_TH.xlsx",
           "size": 8771
+        }
+      }
+    },
+    {
+      "id": "th-khanittayasat-olimpik-radap-chat",
+      "name": "คณิตศาสตร์โอลิมปิกระดับชาติ ประเทศไทย (TMO) ครั้งที่ 1–23",
+      "category": "math",
+      "record_count": 23,
+      "columns": [
+        "ครั้งที่",
+        "เมืองที่จัดการแข่งขัน",
+        "ศูนย์เจ้าภาพ",
+        "วันที่จัดการแข่งขัน",
+        "เว็บไซต์",
+        "อันดับ 1",
+        "อันดับ 2",
+        "อันดับ 3"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 20081,
+      "files": {
+        "csv": {
+          "name": "th-khanittayasat-olimpik-radap-chat_TH.csv",
+          "size": 8556
+        },
+        "xlsx": {
+          "name": "th-khanittayasat-olimpik-radap-chat_TH.xlsx",
+          "size": 9747
         }
       }
     },
