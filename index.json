@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-23T02:50:00.273Z",
-  "total_datasets": 898,
-  "total_records": 320519,
+  "generated": "2026-12-23T02:50:10.401Z",
+  "total_datasets": 899,
+  "total_records": 320530,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "math",
-      "dataset_count": 4
+      "dataset_count": 5
     },
     {
       "id": "music",
@@ -10355,6 +10355,33 @@
         "xlsx": {
           "name": "th-khanittayasat-olimpik-radap-chat_TH.xlsx",
           "size": 9747
+        }
+      }
+    },
+    {
+      "id": "th-tua-lek-thai",
+      "name": "ตัวเลขไทย ๐–๑๐",
+      "category": "math",
+      "record_count": 11,
+      "columns": [
+        "ตัวเลขอาหรับ",
+        "ตัวเลขไทย",
+        "ตัวเขียน",
+        "สัทอักษรสากล",
+        "แบบอดีต",
+        "ศัพทมูลวิทยา"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 7031,
+      "files": {
+        "csv": {
+          "name": "th-tua-lek-thai_TH.csv",
+          "size": 1977
+        },
+        "xlsx": {
+          "name": "th-tua-lek-thai_TH.xlsx",
+          "size": 7718
         }
       }
     },
