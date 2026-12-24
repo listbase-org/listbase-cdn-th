@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-24T02:15:50.886Z",
-  "total_datasets": 901,
-  "total_records": 320700,
+  "generated": "2026-12-24T02:16:01.032Z",
+  "total_datasets": 902,
+  "total_records": 320777,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -26001,6 +26001,30 @@
         "xlsx": {
           "name": "th-historical-parks_TH.xlsx",
           "size": 7545
+        }
+      }
+    },
+    {
+      "id": "th-kham-khwan-pracham-changwat",
+      "name": "คำขวัญประจำจังหวัดของไทย",
+      "category": "tourism",
+      "record_count": 77,
+      "columns": [
+        "province",
+        "region",
+        "slogan"
+      ],
+      "source": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B3%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%84%E0%B8%97%E0%B8%A2",
+      "updated": "2026-12",
+      "size": 37014,
+      "files": {
+        "csv": {
+          "name": "th-kham-khwan-pracham-changwat_TH.csv",
+          "size": 29321
+        },
+        "xlsx": {
+          "name": "th-kham-khwan-pracham-changwat_TH.xlsx",
+          "size": 14233
         }
       }
     },
