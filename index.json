@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-23T02:50:20.263Z",
-  "total_datasets": 900,
-  "total_records": 320626,
+  "generated": "2026-12-24T02:15:50.886Z",
+  "total_datasets": 901,
+  "total_records": 320700,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "business",
-      "dataset_count": 1
+      "dataset_count": 2
     },
     {
       "id": "culture",
@@ -462,6 +462,30 @@
         "xlsx": {
           "name": "business-thailand-industrial-estates_TH.xlsx",
           "size": 12156
+        }
+      }
+    },
+    {
+      "id": "th-borisat-prakanphai",
+      "name": "รายชื่อบริษัทประกันภัยในประเทศไทย",
+      "category": "business",
+      "record_count": 74,
+      "columns": [
+        "company_name",
+        "insurance_type",
+        "status"
+      ],
+      "source": "https://th.wikipedia.org/wiki/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%99%E0%B8%B2%E0%B8%A8%E0%B8%A0%E0%B8%B1%E0%B8%A2",
+      "updated": "2026-12",
+      "size": 21440,
+      "files": {
+        "csv": {
+          "name": "th-borisat-prakanphai_TH.csv",
+          "size": 12961
+        },
+        "xlsx": {
+          "name": "th-borisat-prakanphai_TH.xlsx",
+          "size": 9359
         }
       }
     },
