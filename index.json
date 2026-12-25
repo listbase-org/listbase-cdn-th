@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-24T02:16:11.485Z",
-  "total_datasets": 903,
-  "total_records": 320820,
+  "generated": "2026-12-25T02:32:00.089Z",
+  "total_datasets": 904,
+  "total_records": 320904,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -10595,6 +10595,31 @@
         "xlsx": {
           "name": "th-phleng-luk-krung_TH.xlsx",
           "size": 7344
+        }
+      }
+    },
+    {
+      "id": "th-phleng-na-phat",
+      "name": "รายชื่อเพลงหน้าพาทย์",
+      "category": "music",
+      "record_count": 84,
+      "columns": [
+        "name",
+        "usage",
+        "category",
+        "subcategory"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายชื่อเพลงหน้าพาทย์",
+      "updated": "2026-12",
+      "size": 36074,
+      "files": {
+        "csv": {
+          "name": "th-phleng-na-phat_TH.csv",
+          "size": 26456
+        },
+        "xlsx": {
+          "name": "th-phleng-na-phat_TH.xlsx",
+          "size": 11207
         }
       }
     },
