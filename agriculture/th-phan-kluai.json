@@ -1,0 +1,228 @@
+{
+  "id": "th-phan-kluai",
+  "name": "พันธุ์กล้วย จำแนกตามกลุ่มจีโนม",
+  "title": "พันธุ์กล้วย จำแนกตามกลุ่มจีโนม",
+  "description": "รายชื่อพันธุ์กล้วยจำแนกตามกลุ่มจีโนม (AA, AAA, AAB, ABB ฯลฯ) เช่น กล้วยไข่ กล้วยหอมทอง กล้วยน้ำว้า",
+  "category": "agriculture",
+  "source": "https://th.wikipedia.org/wiki/พันธุ์กล้วย",
+  "source_url": "https://th.wikipedia.org/wiki/พันธุ์กล้วย",
+  "updated": "2026-12",
+  "record_count": 48,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "genome_group",
+      "label": "Genome Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "กล้วยไข่",
+      "genome_group": "กลุ่ม AA"
+    },
+    {
+      "name": "กล้วยเล็บมือนาง",
+      "genome_group": "กลุ่ม AA"
+    },
+    {
+      "name": "กล้วยหอมจันทร์",
+      "genome_group": "กลุ่ม AA"
+    },
+    {
+      "name": "กล้วยไข่ทองร่วง",
+      "genome_group": "กลุ่ม AA"
+    },
+    {
+      "name": "กล้วยไข่จีน",
+      "genome_group": "กลุ่ม AA"
+    },
+    {
+      "name": "กล้วยน้ำนม",
+      "genome_group": "กลุ่ม AA"
+    },
+    {
+      "name": "กล้วยไล",
+      "genome_group": "กลุ่ม AA"
+    },
+    {
+      "name": "กล้วยสา",
+      "genome_group": "กลุ่ม AA"
+    },
+    {
+      "name": "กล้วยหอมจำปา",
+      "genome_group": "กลุ่ม AA"
+    },
+    {
+      "name": "กล้วยทองกาบดำ",
+      "genome_group": "กลุ่ม AA"
+    },
+    {
+      "name": "กล้วยหอมทอง",
+      "genome_group": "กลุ่ม AAA"
+    },
+    {
+      "name": "กล้วยนาก",
+      "genome_group": "กลุ่ม AAA"
+    },
+    {
+      "name": "กล้วยครั่ง",
+      "genome_group": "กลุ่ม AAA"
+    },
+    {
+      "name": "กล้วยหอมเขียว",
+      "genome_group": "กลุ่ม AAA"
+    },
+    {
+      "name": "กล้วยกุ้งเขียว",
+      "genome_group": "กลุ่ม AAA"
+    },
+    {
+      "name": "กล้วยหอมแม้ว",
+      "genome_group": "กลุ่ม AAA"
+    },
+    {
+      "name": "กล้วยไข่พระตะบอง",
+      "genome_group": "กลุ่ม AAA"
+    },
+    {
+      "name": "กล้วยคลองจัง",
+      "genome_group": "กลุ่ม AAA"
+    },
+    {
+      "name": "Musa acuminata โครโมโซม 4 ชุด",
+      "genome_group": "กลุ่ม AAAA"
+    },
+    {
+      "name": "Bodles Altafort banana",
+      "genome_group": "กลุ่ม AAAA"
+    },
+    {
+      "name": "Golden Beauty banana",
+      "genome_group": "กลุ่ม AAAA"
+    },
+    {
+      "name": "Atan banana",
+      "genome_group": "กลุ่ม AAAB"
+    },
+    {
+      "name": "Goldfinger banana",
+      "genome_group": "กลุ่ม AAAB"
+    },
+    {
+      "name": "กล้วยน้ำ",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้วยน้ำฝาด",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้วยนมสวรรค์",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้วยนิ้วมือนาง",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้วยไข่โบราณ",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้วยทองเดช",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้วยศรีนวล",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้วยขม",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้วยนมสาว",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้าย",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้วยงาช้าง",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้วยนิ้วจระเข้",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้วยหิน",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "กล้วยพม่าแหกคุก",
+      "genome_group": "กลุ่ม AAB"
+    },
+    {
+      "name": "Kalamagol banana",
+      "genome_group": "กลุ่ม AABB"
+    },
+    {
+      "name": "Pisang Awak (Ducasse banana)",
+      "genome_group": "กลุ่ม AABB"
+    },
+    {
+      "name": "Ney Poovan banana",
+      "genome_group": "กลุ่ม AB"
+    },
+    {
+      "name": "กล้วยหักมุกเขียว",
+      "genome_group": "กลุ่ม ABB"
+    },
+    {
+      "name": "กล้วยหักมุกนวล",
+      "genome_group": "กลุ่ม ABB"
+    },
+    {
+      "name": "กล้วยเปลือกหนา",
+      "genome_group": "กลุ่ม ABB"
+    },
+    {
+      "name": "กล้วยส้ม",
+      "genome_group": "กลุ่ม ABB"
+    },
+    {
+      "name": "กล้วยนางพญา",
+      "genome_group": "กลุ่ม ABB"
+    },
+    {
+      "name": "กล้วยนมหมี",
+      "genome_group": "กลุ่ม ABB"
+    },
+    {
+      "name": "กล้วยน้ำว้า",
+      "genome_group": "กลุ่ม ABB"
+    },
+    {
+      "name": "กล้วยเล็บช้างกุด",
+      "genome_group": "กลุ่ม BBB"
+    }
+  ],
+  "meta": {
+    "title": "พันธุ์กล้วย จำแนกตามกลุ่มจีโนม - ดาวน์โหลดฟรี",
+    "description": "รายชื่อพันธุ์กล้วยจำแนกตามกลุ่มจีโนม (AA, AAA, AAB, ABB ฯลฯ) เช่น กล้วยไข่ กล้วยหอมทอง กล้วยน้ำว้า มีทั้งหมด 48 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "พันธุ์กล้วย จำแนกตามกลุ่มจีโนม | ListBase",
+    "seo_description": "ดาวน์โหลด พันธุ์กล้วย จำแนกตามกลุ่มจีโนม — 48 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 48 รายการ / 2 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://th.wikipedia.org/wiki/พันธุ์กล้วย"
+    ]
+  }
+}

@@ -1,12 +1,12 @@
 {
   "lang": "th",
-  "generated": "2026-12-25T02:32:09.893Z",
-  "total_datasets": 905,
-  "total_records": 320955,
+  "generated": "2026-12-25T02:32:19.411Z",
+  "total_datasets": 906,
+  "total_records": 321003,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "business",
@@ -255,6 +255,29 @@
         "xlsx": {
           "name": "th-phan-khao_TH.xlsx",
           "size": 9215
+        }
+      }
+    },
+    {
+      "id": "th-phan-kluai",
+      "name": "พันธุ์กล้วย จำแนกตามกลุ่มจีโนม",
+      "category": "agriculture",
+      "record_count": 48,
+      "columns": [
+        "name",
+        "genome_group"
+      ],
+      "source": "https://th.wikipedia.org/wiki/พันธุ์กล้วย",
+      "updated": "2026-12",
+      "size": 7308,
+      "files": {
+        "csv": {
+          "name": "th-phan-kluai_TH.csv",
+          "size": 2785
+        },
+        "xlsx": {
+          "name": "th-phan-kluai_TH.xlsx",
+          "size": 7817
         }
       }
     },
