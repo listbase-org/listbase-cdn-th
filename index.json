@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-25T02:32:00.089Z",
-  "total_datasets": 904,
-  "total_records": 320904,
+  "generated": "2026-12-25T02:32:09.893Z",
+  "total_datasets": 905,
+  "total_records": 320955,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -1284,6 +1284,29 @@
         "xlsx": {
           "name": "th-khana-witsawakam-kao-kae_TH.xlsx",
           "size": 8184
+        }
+      }
+    },
+    {
+      "id": "th-khana-witsayasat",
+      "name": "รายชื่อคณะวิทยาศาสตร์ในประเทศไทย",
+      "category": "education",
+      "record_count": 51,
+      "columns": [
+        "faculty",
+        "university"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รายชื่อคณะวิทยาศาสตร์ในประเทศไทย",
+      "updated": "2026-12",
+      "size": 12363,
+      "files": {
+        "csv": {
+          "name": "th-khana-witsayasat_TH.csv",
+          "size": 7293
+        },
+        "xlsx": {
+          "name": "th-khana-witsayasat_TH.xlsx",
+          "size": 8072
         }
       }
     },
