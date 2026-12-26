@@ -1,0 +1,6460 @@
+{
+  "id": "th-nok-thi-phop-nai-prathet-thai",
+  "name": "รายชื่อนกที่พบในประเทศไทย",
+  "title": "รายชื่อนกที่พบในประเทศไทย",
+  "description": "รายชื่อนกที่พบในประเทศไทย จำแนกตามกลุ่มนก พร้อมชื่อวิทยาศาสตร์และสถานะ เช่น นกประจำถิ่น นกอพยพ และนกพลัดหลง",
+  "category": "environment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 1069,
+  "columns": [
+    {
+      "key": "thai_name",
+      "label": "Thai Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "thai_name": "เป็ดแดง",
+      "scientific_name": "Dendrocygna javanica",
+      "status": "",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "ห่านหัวลาย",
+      "scientific_name": "Anser indicus",
+      "status": "นกอพยพ หายากมาก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "ห่านเทาปากชมพู",
+      "scientific_name": "Anser anser",
+      "status": "นกพลัดหลง",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "ห่านเทาปากดำ",
+      "scientific_name": "Anser cygnoides",
+      "status": "นกพลัดหลง",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "ห่านหน้าผากขาว",
+      "scientific_name": "Anser albifrons",
+      "status": "นกพลัดหลง",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดหงส์",
+      "scientific_name": "Sarkidiornis melanotos",
+      "status": "นกประจำถิ่น หายาก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดพม่า",
+      "scientific_name": "Tadorna ferruginea",
+      "status": "นกอพยพ หายาก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดเชลดัก",
+      "scientific_name": "Tadorna tadorna",
+      "status": "นกอพยพ หายากมาก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดคับแค",
+      "scientific_name": "Nettapus coromandelianus",
+      "status": "",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดแมนดาริน",
+      "scientific_name": "Aix galericulata",
+      "status": "นกพลัดหลง",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดเปียหน้าเหลือง",
+      "scientific_name": "Sibirionetta formosa",
+      "status": "นกพลัดหลง",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดลาย",
+      "scientific_name": "Spatula querquedula",
+      "status": "นกอพยพ",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดปากพลั่ว",
+      "scientific_name": "Spatula clypeata",
+      "status": "นกอพยพ",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดเทาก้นดำ",
+      "scientific_name": "Mareca strepera",
+      "status": "นกอพยพ หายากมาก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดเปียหน้าเขียว",
+      "scientific_name": "Mareca falcata",
+      "status": "",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดปากสั้น",
+      "scientific_name": "Mareca penelope",
+      "status": "นกอพยพ",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดเทา",
+      "scientific_name": "Anas poecilorhyncha",
+      "status": "นกอพยพ หายาก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดเทาพันธุ์จีน",
+      "scientific_name": "Anas zonorhyncha",
+      "status": "นกอพยพ หายาก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดหัวเขียว",
+      "scientific_name": "Anas platyrhynchos",
+      "status": "",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดหางแหลม",
+      "scientific_name": "Anas acuta",
+      "status": "นกอพยพ",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดปีกเขียว",
+      "scientific_name": "Anas crecca",
+      "status": "นกอพยพ",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดก่า",
+      "scientific_name": "Asarcornis scutulata",
+      "status": "หายากมาก อาจสูญพันธุ์ไปแล้วทั่วโลก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดปากแดง",
+      "scientific_name": "Netta rufina",
+      "status": "นกอพยพ หายากมาก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดโปชาดหลังขาว",
+      "scientific_name": "Aythya ferina",
+      "status": "นกอพยพ หายากมาก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดดำหัวสีน้ำตาล",
+      "scientific_name": "Aythya nyroca",
+      "status": "นกอพยพ หายาก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดดำหัวดำ",
+      "scientific_name": "Aythya baeri",
+      "status": "นกอพยพ หายาก อาจสูญพันธุ์ไปแล้วทั่วโลก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดเปีย",
+      "scientific_name": "Aythya fuligula",
+      "status": "นกอพยพ หายาก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดดำหลังขาว",
+      "scientific_name": "Aythya marila",
+      "status": "นกพลัดหลง",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดหางยาว",
+      "scientific_name": "Clangula hyemalis",
+      "status": "นกพลัดหลง",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "เป็ดปากยาวข้างลาย",
+      "scientific_name": "Mergus squamatus",
+      "status": "นกพลัดหลง ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "เป็ดและห่าน"
+    },
+    {
+      "thai_name": "นกกระทาสองเดือย",
+      "scientific_name": "Caloperdix oculeus",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "ไก่จุก",
+      "scientific_name": "Rollulus rouloul",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกกระทาดงคอสีแสด",
+      "scientific_name": "Arborophila rufogularis",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกกระทาดงอกเทา",
+      "scientific_name": "Arborophila campbelli",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกกระทาดงอกสีน้ำตาล",
+      "scientific_name": "Arborophila brunneopectus",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกกระทาดงจันทบูร",
+      "scientific_name": "Arborophila cambodiana",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกกระทาดงแข้งเขียว",
+      "scientific_name": "Arborophila chloropus",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกกระทาดงปักษ์ใต้",
+      "scientific_name": "Arborophila charltonii",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "ไก่นวล",
+      "scientific_name": "Rhizothera longirostris",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกหว้า",
+      "scientific_name": "Argusianus argus",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกยูงไทย",
+      "scientific_name": "Pavo muticus",
+      "status": "ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกแว่นสีน้ำตาล",
+      "scientific_name": "Polyplectron malacense",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกแว่นภูเขา",
+      "scientific_name": "Polyplectron inopinatum",
+      "status": "นกพลัดหลง",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกแว่นสีเทา",
+      "scientific_name": "Polyplectron bicalcaratum",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกคุ่มสี",
+      "scientific_name": "Synoicus chinensis",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกคุ่มญี่ปุ่น",
+      "scientific_name": "Coturnix japonica",
+      "status": "นกอพยพ หายากมาก",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกคุ่มญี่ปุ่น",
+      "scientific_name": "Coturnix coturnix",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกคุ่มอกดำ",
+      "scientific_name": "Coturnix coromandelica",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกกระทาทุ่ง",
+      "scientific_name": "Francolinus pintadeanus",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกกระทาป่าไผ่",
+      "scientific_name": "Bambusicola fytchii",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "ไก่ป่า",
+      "scientific_name": "Gallus gallus",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "ไก่ฟ้าหางลายขวาง",
+      "scientific_name": "Syrmaticus humiae",
+      "status": "หายาก",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "ไก่ฟ้าหลังขาว",
+      "scientific_name": "Lophura nycthemera",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "ไก่ฟ้าหลังเทา",
+      "scientific_name": "Lophura leucomelanos",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "ไก่ฟ้าพญาลอ",
+      "scientific_name": "Lophura diardi",
+      "status": "",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "ไก่ฟ้าหน้าเขียว",
+      "scientific_name": "Lophura ignita",
+      "status": "หายาก",
+      "group": "ไก่ฟ้า นกกระทา และนกคุ่ม"
+    },
+    {
+      "thai_name": "นกฟลามิงโกใหญ่",
+      "scientific_name": "Phoenicopterus roseus",
+      "status": "นกพลัดหลง",
+      "group": "นกฟลามิงโก"
+    },
+    {
+      "thai_name": "นกเป็ดผีเล็ก",
+      "scientific_name": "Tachybaptus ruficollis",
+      "status": "",
+      "group": "นกเป็ดผี"
+    },
+    {
+      "thai_name": "นกเป็ดผีหงอนเหลือง",
+      "scientific_name": "Podiceps auritus",
+      "status": "นกพลัดหลง",
+      "group": "นกเป็ดผี"
+    },
+    {
+      "thai_name": "นกเป็ดผีใหญ่",
+      "scientific_name": "Podiceps cristatus",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกเป็ดผี"
+    },
+    {
+      "thai_name": "นกเป็ดผีคอดำ",
+      "scientific_name": "Podiceps nigricollis",
+      "status": "นกพลัดหลง",
+      "group": "นกเป็ดผี"
+    },
+    {
+      "thai_name": "นกพิราบป่า",
+      "scientific_name": "Columba livia",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกพิราบป่าอกลาย",
+      "scientific_name": "Columba hodgsonii",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกพิราบเขาสูง",
+      "scientific_name": "Columba pulchricollis",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกลุมพูแดง",
+      "scientific_name": "Columba punicea",
+      "status": "หายาก สถานะไม่แน่นอน",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเขาพม่า",
+      "scientific_name": "Streptopelia orientalis",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเขาไฟ",
+      "scientific_name": "Streptopelia tranquebarica",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเขาใหญ่",
+      "scientific_name": "Streptopelia chinensis",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเขาลายใหญ่",
+      "scientific_name": "Macropygia unchall",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเขาลายเล็ก",
+      "scientific_name": "Macropygia ruficeps",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเขาเขียว",
+      "scientific_name": "Chalcophaps indica",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเขาชวา",
+      "scientific_name": "Geopelia striata",
+      "status": "นกประจำถิ่น มีถิ่นกำเนิดในภาคใต้ นำเข้าภาคกลางในประเทศไทย",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกชาปีไหน",
+      "scientific_name": "Caloenas nicobarica",
+      "status": "หายาก",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าเล็กหัวเทา",
+      "scientific_name": "Treron olax",
+      "status": "หายาก",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าคอสีม่วง",
+      "scientific_name": "Treron vernans",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าแดง",
+      "scientific_name": "Treron fulvicollis",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าอกสีม่วงน้ำตาล",
+      "scientific_name": "Treron bicinctus",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าหน้าเหลือง",
+      "scientific_name": "Treron phayrei",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าธรรมดา",
+      "scientific_name": "Treron curvirostra",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าใหญ่",
+      "scientific_name": "Treron capellei",
+      "status": "หายาก",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าขาเหลือง",
+      "scientific_name": "Treron phoenicopterus",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าหางเข็มหัวปีกแดง",
+      "scientific_name": "Treron seimundi",
+      "status": "หายากมาก",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าหางเข็ม",
+      "scientific_name": "Treron apicauda",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าหางพลั่ว",
+      "scientific_name": "Treron sphenurus",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าท้องขาว",
+      "scientific_name": "Treron sieboldii",
+      "status": "หายากมาก",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกเปล้าหน้าแดง",
+      "scientific_name": "Ptilinopus jambu",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกลุมพู",
+      "scientific_name": "Ducula aenea",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกมูม",
+      "scientific_name": "Ducula badia",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกลุมพูขาว",
+      "scientific_name": "Ducula bicolor",
+      "status": "",
+      "group": "นกพิราบและนกเขา"
+    },
+    {
+      "thai_name": "นกโกโรโกโส",
+      "scientific_name": "Carpococcyx renauldi",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกกะปูดนิ้วสั้น",
+      "scientific_name": "Centropus rectunguis",
+      "status": "นกพลัดหลง",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกกะปูดใหญ่",
+      "scientific_name": "Centropus sinensis",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกกะปูดเล็ก",
+      "scientific_name": "Centropus bengalensis",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกบั้งรอกแดง",
+      "scientific_name": "Rhinortha chlorophaea",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกบั้งรอกปากแดง",
+      "scientific_name": "Zanclostomus javanicus",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกบั้งรอกเขียวอกแดง",
+      "scientific_name": "Phaenicophaeus curvirostris",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกบั้งรอกเล็กท้องแดง",
+      "scientific_name": "Phaenicophaeus sumatranus",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกบั้งรอกเล็กท้องเทา",
+      "scientific_name": "Phaenicophaeus diardi",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกบั้งรอกใหญ่",
+      "scientific_name": "Phaenicophaeus tristis",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูหงอน",
+      "scientific_name": "Clamator coromandus",
+      "status": "นกอพยพ นกอพยพผ่าน",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูขาวดำ",
+      "scientific_name": "Clamator jacobinus",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกกาเหว่า",
+      "scientific_name": "Eudynamys scolopaceus",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูมรกต",
+      "scientific_name": "Chrysococcyx maculatus",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูสีม่วง",
+      "scientific_name": "Chrysococcyx xanthorhynchus",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูสีทองแดง",
+      "scientific_name": "Chrysococcyx minutillus",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูลาย",
+      "scientific_name": "Cacomantis sonneratii",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกอีวาบตั๊กแตน",
+      "scientific_name": "Cacomantis merulinus",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัดคูหางแพน",
+      "scientific_name": "Cacomantis variolosus",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูแซงแซว",
+      "scientific_name": "Surniculus dicruroides",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูแซงแซว",
+      "scientific_name": "Surniculus lugubris",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูเหยี่ยวเล็ก",
+      "scientific_name": "Hierococcyx vagans",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูเหยี่ยวใหญ่",
+      "scientific_name": "Hierococcyx sparverioides",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูเหยี่ยวภูเขา",
+      "scientific_name": "Hierococcyx bocki",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูเหยี่ยวพันธุ์อินเดีย",
+      "scientific_name": "Hierococcyx varius",
+      "status": "หายากมาก",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูเหยี่ยวอกแดง",
+      "scientific_name": "Hierococcyx nisicolor",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูเหยี่ยวมลายู",
+      "scientific_name": "Hierococcyx fugax",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูเล็ก",
+      "scientific_name": "Cuculus poliocephalus",
+      "status": "หายากมาก",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูพันธุ์อินเดีย",
+      "scientific_name": "Cuculus micropterus",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูพันธุ์หิมาลัย",
+      "scientific_name": "Cuculus saturatus",
+      "status": "นกอพยพผ่าน",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูพันธุ์ซุนดา",
+      "scientific_name": "Cuculus lepidus",
+      "status": "",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกคัคคูพันธุ์ยุโรป",
+      "scientific_name": "Cuculus canorus",
+      "status": "สถานะไม่แน่นอน",
+      "group": "นกคัคคู"
+    },
+    {
+      "thai_name": "นกปากกบยักษ์",
+      "scientific_name": "Batrachostomus auritus",
+      "status": "หายากมาก",
+      "group": "นกปากกบ"
+    },
+    {
+      "thai_name": "นกปากกบปักษ์ใต้",
+      "scientific_name": "Batrachostomus stellatus",
+      "status": "หายาก",
+      "group": "นกปากกบ"
+    },
+    {
+      "thai_name": "นกปากกบลายดำ",
+      "scientific_name": "Batrachostomus hodgsoni",
+      "status": "",
+      "group": "นกปากกบ"
+    },
+    {
+      "thai_name": "นกปากกบพันธุ์ชวา",
+      "scientific_name": "Batrachostomus affinis",
+      "status": "",
+      "group": "นกปากกบ"
+    },
+    {
+      "thai_name": "นกตบยุงพันธุ์มลายู",
+      "scientific_name": "Lyncornis temminckii",
+      "status": "",
+      "group": "นกตบยุง"
+    },
+    {
+      "thai_name": "นกตบยุงยักษ์",
+      "scientific_name": "Lyncornis macrotis",
+      "status": "",
+      "group": "นกตบยุง"
+    },
+    {
+      "thai_name": "นกตบยุงภูเขา",
+      "scientific_name": "Caprimulgus jotaka",
+      "status": "นกอพยพ พันธุ์ในภูเขา",
+      "group": "นกตบยุง"
+    },
+    {
+      "thai_name": "นกตบยุงหางยาว",
+      "scientific_name": "Caprimulgus macrurus",
+      "status": "",
+      "group": "นกตบยุง"
+    },
+    {
+      "thai_name": "นกตบยุงเล็ก",
+      "scientific_name": "Caprimulgus asiaticus",
+      "status": "",
+      "group": "นกตบยุง"
+    },
+    {
+      "thai_name": "นกตบยุงป่าโคก",
+      "scientific_name": "Caprimulgus affinis",
+      "status": "",
+      "group": "นกตบยุง"
+    },
+    {
+      "thai_name": "นกแอ่นเล็กหางหนามตะโพกขาว",
+      "scientific_name": "Rhaphidura leucopygialis",
+      "status": "",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นใหญ่คอขาว",
+      "scientific_name": "Hirundapus caudacutus",
+      "status": "นกอพยพ หายาก",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นใหญ่หัวตาดำ",
+      "scientific_name": "Hirundapus cochinchinensis",
+      "status": "สถานะไม่แน่นอน",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นใหญ่หัวตาขาว",
+      "scientific_name": "Hirundapus giganteus",
+      "status": "",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นท้องขาว",
+      "scientific_name": "Collocalia affinis",
+      "status": "หายาก",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นพันธุ์หิมาลัย",
+      "scientific_name": "Aerodramus brevirostris",
+      "status": "นกอพยพ พันธุ์ในภูเขา",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นรังดำ",
+      "scientific_name": "Aerodramus maximus",
+      "status": "",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นกินรัง",
+      "scientific_name": "Aerodramus fuciphagus",
+      "status": "",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นเจอร์แมน",
+      "scientific_name": "Aerodramus germani",
+      "status": "",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นพันธุ์ยูเรเชีย",
+      "scientific_name": "Apus apus",
+      "status": "นกพลัดหลง",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นตะโพกขาวหางแฉก",
+      "scientific_name": "Apus pacificus",
+      "status": "นกอพยพ บางพันธุ์",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นตะโพกขาวแถบแคบ",
+      "scientific_name": "Apus cooki",
+      "status": "",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นท้องลาย",
+      "scientific_name": "Apus acuticauda",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นบ้าน",
+      "scientific_name": "Apus nipalensis",
+      "status": "",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นตาล",
+      "scientific_name": "Cypsiurus balasiensis",
+      "status": "",
+      "group": "นกแอ่น"
+    },
+    {
+      "thai_name": "นกแอ่นฟ้าหงอน",
+      "scientific_name": "Hemiprocne coronata",
+      "status": "",
+      "group": "นกแอ่นฟ้า"
+    },
+    {
+      "thai_name": "นกแอ่นฟ้าตะโพกเทา",
+      "scientific_name": "Hemiprocne longipennis",
+      "status": "",
+      "group": "นกแอ่นฟ้า"
+    },
+    {
+      "thai_name": "นกแอ่นฟ้าเคราขาว",
+      "scientific_name": "Hemiprocne comata",
+      "status": "",
+      "group": "นกแอ่นฟ้า"
+    },
+    {
+      "thai_name": "นกอัญชันอกสีไพล",
+      "scientific_name": "Rallus indicus",
+      "status": "นกอพยพ",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกอัญชันอกเทา",
+      "scientific_name": "Lewinia striata",
+      "status": "",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกอัญชันเล็กลายจุด",
+      "scientific_name": "Porzana porzana",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกอีล้ำ",
+      "scientific_name": "Gallinula chloropus",
+      "status": "",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกคู้ต",
+      "scientific_name": "Fulica atra",
+      "status": "นกอพยพ",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกอีโก้ง",
+      "scientific_name": "Porphyrio poliocephalus",
+      "status": "",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกอีลุ้ม",
+      "scientific_name": "Gallicrex cinerea",
+      "status": "นกอพยพ นกประจำถิ่น",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกกวัก",
+      "scientific_name": "Amaurornis phoenicurus",
+      "status": "",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกอัญชันคิ้วขาว",
+      "scientific_name": "Amaurornis cinerea",
+      "status": "",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกอัญชันป่าขาแดง",
+      "scientific_name": "Rallina fasciata",
+      "status": "",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกอัญชันป่าขาเทา",
+      "scientific_name": "Rallina eurizonoides",
+      "status": "หายาก นกอพยพ",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกหนูแดง",
+      "scientific_name": "Zapornia fusca",
+      "status": "",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกอัญชันจีน",
+      "scientific_name": "Zapornia paykullii",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกอัญชันเล็ก",
+      "scientific_name": "Zapornia pusilla",
+      "status": "นกอพยพ",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกอัญชันหางดำ",
+      "scientific_name": "Zapornia bicolor",
+      "status": "หายาก",
+      "group": "นกอัญชัน"
+    },
+    {
+      "thai_name": "นกฟินฟุต",
+      "scientific_name": "Heliopais personatus",
+      "status": "นกอพยพ นกอพยพผ่าน ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกฟินฟุต"
+    },
+    {
+      "thai_name": "นกกระเรียนเล็ก",
+      "scientific_name": "Anthropoides virgo",
+      "status": "นกพลัดหลง",
+      "group": "นกกระเรียน"
+    },
+    {
+      "thai_name": "นกกระเรียนไทย",
+      "scientific_name": "Antigone antigone",
+      "status": "สูญพันธุ์ไปจากธรรมชาติแล้วในประเทศไทย",
+      "group": "นกกระเรียน"
+    },
+    {
+      "thai_name": "นกกระเรียนพันธุ์ยุโรป",
+      "scientific_name": "Grus grus",
+      "status": "นกพลัดหลง",
+      "group": "นกกระเรียน"
+    },
+    {
+      "thai_name": "นกกระแตผีเล็ก",
+      "scientific_name": "Burhinus indicus",
+      "status": "หายาก",
+      "group": "นกกระแตผี"
+    },
+    {
+      "thai_name": "นกกระแตผีใหญ่",
+      "scientific_name": "Esacus recurvirostris",
+      "status": "อาจสูญพันธุ์แล้ว",
+      "group": "นกกระแตผี"
+    },
+    {
+      "thai_name": "นกกระแตผีชายหาด",
+      "scientific_name": "Esacus magnirostris",
+      "status": "หายาก พบเฉพาะบางพื้นที่",
+      "group": "นกกระแตผี"
+    },
+    {
+      "thai_name": "นกตีนเทียน",
+      "scientific_name": "Himantopus himantopus",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกตีนเทียน"
+    },
+    {
+      "thai_name": "นกปากงอน",
+      "scientific_name": "Recurvirostra avosetta",
+      "status": "นกพลัดหลง",
+      "group": "นกตีนเทียน"
+    },
+    {
+      "thai_name": "นกกินหอยนางรม",
+      "scientific_name": "Haematopus ostralegus",
+      "status": "นกพลัดหลง",
+      "group": "นกกินหอยนางรม"
+    },
+    {
+      "thai_name": "นกหัวโตสีเทา",
+      "scientific_name": "Pluvialis squatarola",
+      "status": "นกอพยพ",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกหัวโตหลังจุดสีทอง",
+      "scientific_name": "Pluvialis fulva",
+      "status": "นกอพยพ",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกกระแตหงอน",
+      "scientific_name": "Vanellus vanellus",
+      "status": "นกอพยพ หายาก",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกกระแตหาด",
+      "scientific_name": "Vanellus duvaucelii",
+      "status": "",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกกระแตหัวเทา",
+      "scientific_name": "Vanellus cinereus",
+      "status": "นกอพยพ",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกกระแตแต้แว้ด",
+      "scientific_name": "Vanellus indicus",
+      "status": "",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกหัวโตทรายเล็ก",
+      "scientific_name": "Charadrius mongolus",
+      "status": "นกอพยพ",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกหัวโตทรายใหญ่",
+      "scientific_name": "Charadrius leschenaultii",
+      "status": "นกอพยพ",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกหัวโตมลายู",
+      "scientific_name": "Charadrius peronii",
+      "status": "",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกหัวโตขาดำ",
+      "scientific_name": "Charadrius alexandrinus",
+      "status": "นกอพยพ",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกหัวโตขาสีส้ม",
+      "scientific_name": "Charadrius hiaticula",
+      "status": "นกพลัดหลง",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกหัวโตปากยาว",
+      "scientific_name": "Charadrius placidus",
+      "status": "นกอพยพ หายาก",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกหัวโตเล็กขาเหลือง",
+      "scientific_name": "Charadrius dubius",
+      "status": "นกอพยพ",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกหัวโตขายาว",
+      "scientific_name": "Charadrius veredus",
+      "status": "นกพลัดหลง",
+      "group": "นกหัวโตและนกกระแต"
+    },
+    {
+      "thai_name": "นกโป่งวิด",
+      "scientific_name": "Rostratula benghalensis",
+      "status": "",
+      "group": "นกโป่งวิด"
+    },
+    {
+      "thai_name": "นกอีแจว",
+      "scientific_name": "Hydrophasianus chirurgus",
+      "status": "นกอพยพ นกประจำถิ่น",
+      "group": "นกอีแจว"
+    },
+    {
+      "thai_name": "นกพริก",
+      "scientific_name": "Metopidius indicus",
+      "status": "",
+      "group": "นกอีแจว"
+    },
+    {
+      "thai_name": "นกอีก๋อยเล็ก",
+      "scientific_name": "Numenius phaeopus",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกอีก๋อยจิ๋ว",
+      "scientific_name": "Numenius minutus",
+      "status": "นกอพยพผ่าน หายากมาก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกอีก๋อยตะโพกสีน้ำตาล",
+      "scientific_name": "Numenius madagascariensis",
+      "status": "นกอพยพผ่าน หายาก ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกอีก๋อยใหญ่",
+      "scientific_name": "Numenius arquata",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกปากแอ่นหางลาย",
+      "scientific_name": "Limosa lapponica",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกปากแอ่นหางดำ",
+      "scientific_name": "Limosa limosa",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกพลิกหิน",
+      "scientific_name": "Arenaria interpres",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกน็อทใหญ่",
+      "scientific_name": "Calidris tenuirostris",
+      "status": "นกอพยพผ่าน ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกน็อทเล็ก",
+      "scientific_name": "Calidris canutus",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกรัฟ",
+      "scientific_name": "Calidris pugnax",
+      "status": "นกอพยพ นกอพยพผ่าน",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกชายเลนปากกว้าง",
+      "scientific_name": "Calidris falcinellus",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกชายเลนกระหม่อมแดง",
+      "scientific_name": "Calidris acuminata",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกชายเลนปากโค้ง",
+      "scientific_name": "Calidris ferruginea",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกสติ๊นท์อกเทา",
+      "scientific_name": "Calidris temminckii",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกสติ๊นท์นิ้วยาว",
+      "scientific_name": "Calidris subminuta",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกชายเลนปากช้อน",
+      "scientific_name": "Calidris pygmaea",
+      "status": "นกอพยพผ่าน หายาก ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกสติ๊นท์คอแดง",
+      "scientific_name": "Calidris ruficollis",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกคอสั้นตีนไว",
+      "scientific_name": "Calidris alba",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกชายเลนท้องดำ",
+      "scientific_name": "Calidris alpina",
+      "status": "นกอพยพ หายาก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกสติ๊นท์เล็ก",
+      "scientific_name": "Calidris minuta",
+      "status": "นกอพยพ หายาก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกชายเลนอกลาย",
+      "scientific_name": "Calidris melanotos",
+      "status": "",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกซ่อมทะเลอกแดง",
+      "scientific_name": "Limnodromus semipalmatus",
+      "status": "นกอพยพผ่าน หายาก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกซ่อมทะเลปากยาว",
+      "scientific_name": "Limnodromus scolopaceus",
+      "status": "หายากมาก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกปากซ่อมเล็ก",
+      "scientific_name": "Lymnocryptes minimus",
+      "status": "นกอพยพ หายาก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกปากซ่อมดง",
+      "scientific_name": "Scolopax rusticola",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกปากซ่อมพง",
+      "scientific_name": "Gallinago nemoricola",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกปากซ่อมหางพัด",
+      "scientific_name": "Gallinago gallinago",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกปากซ่อมหางเข็ม",
+      "scientific_name": "Gallinago stenura",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกปากซ่อมสวินโฮ",
+      "scientific_name": "Gallinago megala",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกชายเลนปากแอ่น",
+      "scientific_name": "Xenus cinereus",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกลอยทะเลคอแดง",
+      "scientific_name": "Phalaropus lobatus",
+      "status": "นกอพยพ นกอพยพผ่าน หายาก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกลอยทะเลสีแดง",
+      "scientific_name": "Phalaropus fulicarius",
+      "status": "นกอพยพ นกอพยพผ่าน หายาก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกเด้าดิน",
+      "scientific_name": "Actitis hypoleucos",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกชายเลนเขียว",
+      "scientific_name": "Tringa ochropus",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกตีนเหลือง",
+      "scientific_name": "Tringa brevipes",
+      "status": "นกอพยพผ่าน หายาก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกทะเลขาแดงลายจุด",
+      "scientific_name": "Tringa erythropus",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกทะเลขาเขียว",
+      "scientific_name": "Tringa nebularia",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกทะเลขาเขียวลายจุด",
+      "scientific_name": "Tringa guttifer",
+      "status": "นกอพยพ หายาก ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกชายเลนบึง",
+      "scientific_name": "Tringa stagnatilis",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกชายเลนน้ำจืด",
+      "scientific_name": "Tringa glareola",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกทะเลขาแดงธรรมดา",
+      "scientific_name": "Tringa totanus",
+      "status": "นกอพยพ",
+      "group": "นกชายเลนและนกปากซ่อม"
+    },
+    {
+      "thai_name": "นกคุ่มอืดเล็ก",
+      "scientific_name": "Turnix sylvaticus",
+      "status": "",
+      "group": "นกคุ่มอืด"
+    },
+    {
+      "thai_name": "นกคุ่มอืดใหญ่",
+      "scientific_name": "Turnix tanki",
+      "status": "",
+      "group": "นกคุ่มอืด"
+    },
+    {
+      "thai_name": "นกคุ่มอกลาย",
+      "scientific_name": "Turnix suscitator",
+      "status": "",
+      "group": "นกคุ่มอืด"
+    },
+    {
+      "thai_name": "นกหัวโตกินปู",
+      "scientific_name": "Dromas ardeola",
+      "status": "หายาก",
+      "group": "นกหัวโตกินปู"
+    },
+    {
+      "thai_name": "นกแอ่นทุ่งขอบปีกขาว",
+      "scientific_name": "Glareola pratincola",
+      "status": "นกพลัดหลง",
+      "group": "นกแอ่นทุ่ง"
+    },
+    {
+      "thai_name": "นกแอ่นทุ่งใหญ่",
+      "scientific_name": "Glareola maldivarum",
+      "status": "นกอพยพ",
+      "group": "นกแอ่นทุ่ง"
+    },
+    {
+      "thai_name": "นกแอ่นทุ่งเล็ก",
+      "scientific_name": "Glareola lactea",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกแอ่นทุ่ง"
+    },
+    {
+      "thai_name": "นกสกัวหางช้อน",
+      "scientific_name": "Stercorarius pomarinus",
+      "status": "นกอพยพ",
+      "group": "นกสกัว"
+    },
+    {
+      "thai_name": "นกสกัวขั้วโลกเหนือ",
+      "scientific_name": "Stercorarius parasiticus",
+      "status": "นกอพยพ",
+      "group": "นกสกัว"
+    },
+    {
+      "thai_name": "นกสกัวหางยาว",
+      "scientific_name": "Stercorarius longicaudus",
+      "status": "",
+      "group": "นกสกัว"
+    },
+    {
+      "thai_name": "นกคิตติเวกขาดำ",
+      "scientific_name": "Rissa tridactyla",
+      "status": "นกพลัดหลง",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลปลายปากเหลือง",
+      "scientific_name": "Xema sabini",
+      "status": "นกพลัดหลง",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลปากเรียว",
+      "scientific_name": "Chroicocephalus genei",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลขอบปีกขาว",
+      "scientific_name": "Chroicocephalus ridibundus",
+      "status": "นกอพยพ",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลธรรมดา",
+      "scientific_name": "Chroicocephalus brunnicephalus",
+      "status": "นกอพยพ หายาก",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลเล็ก",
+      "scientific_name": "Hydrocoloeus minutus",
+      "status": "นกพลัดหลง",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลสีเทาดำ",
+      "scientific_name": "Ichthyaetus hemprichii",
+      "status": "นกพลัดหลง",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลหัวดำใหญ่",
+      "scientific_name": "Ichthyaetus ichthyaetus",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลหางดำ",
+      "scientific_name": "Larus crassirostris",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลปากเหลือง",
+      "scientific_name": "Larus canus",
+      "status": "นกพลัดหลง",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแฮร์ริ่ง",
+      "scientific_name": "Larus argentatus",
+      "status": "",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลขาเหลือง",
+      "scientific_name": "Larus cachinnans",
+      "status": "นกพลัดหลง",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลหลังดำเล็ก",
+      "scientific_name": "Larus fuscus",
+      "status": "นกพลัดหลง",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลหลังเทา",
+      "scientific_name": "Larus schistisagus",
+      "status": "นกพลัดหลง",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกน็อดดี",
+      "scientific_name": "Anous stolidus",
+      "status": "",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบดำ",
+      "scientific_name": "Onychoprion fuscatus",
+      "status": "",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบคิ้วขาว",
+      "scientific_name": "Onychoprion anaethetus",
+      "status": "",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบอะลูเชียน",
+      "scientific_name": "Onychoprion aleuticus",
+      "status": "นกพลัดหลง",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบเล็ก",
+      "scientific_name": "Sternula albifrons",
+      "status": "",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบปากหนา",
+      "scientific_name": "Gelochelidon nilotica",
+      "status": "นกอพยพ",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบแคสเปียน",
+      "scientific_name": "Hydroprogne caspia",
+      "status": "นกอพยพ",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบดำปีกขาว",
+      "scientific_name": "Chlidonias leucopterus",
+      "status": "นกอพยพ",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบเคราขาว",
+      "scientific_name": "Chlidonias hybrida",
+      "status": "",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบสีกุหลาบ",
+      "scientific_name": "Sterna dougallii",
+      "status": "",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบท้ายทอยดำ",
+      "scientific_name": "Sterna sumatrana",
+      "status": "",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบธรรมดา",
+      "scientific_name": "Sterna hirundo",
+      "status": "นกอพยพ",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบท้องดำ",
+      "scientific_name": "Sterna acuticauda",
+      "status": "ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบแม่น้ำ",
+      "scientific_name": "Sterna aurantia",
+      "status": "",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบหงอนใหญ่",
+      "scientific_name": "Thalasseus bergii",
+      "status": "",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบหงอนเล็ก",
+      "scientific_name": "Thalasseus bengalensis",
+      "status": "นกอพยพ หายาก",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกนางนวลแกลบจีน",
+      "scientific_name": "Thalasseus bernsteini",
+      "status": "นกพลัดหลง อาจสูญพันธุ์ไปแล้วทั่วโลก",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกกรีดน้ำ",
+      "scientific_name": "Rynchops albicollis",
+      "status": "พบยากมาก",
+      "group": "นกนางนวลและนกนางนวลแกลบและนกกรีดน้ำ"
+    },
+    {
+      "thai_name": "นกร่อนทะเลหางขาว",
+      "scientific_name": "Phaethon lepturus",
+      "status": "นกพลัดหลง",
+      "group": "นกร่อนทะเล"
+    },
+    {
+      "thai_name": "นกร่อนทะเลปากแดง",
+      "scientific_name": "Phaethon aethereus",
+      "status": "นกพลัดหลง",
+      "group": "นกร่อนทะเล"
+    },
+    {
+      "thai_name": "นกร่อนทะเลหางแดง",
+      "scientific_name": "Phaethon rubricauda",
+      "status": "นกพลัดหลง",
+      "group": "นกร่อนทะเล"
+    },
+    {
+      "thai_name": "นกอัลบาทรอสหลังดำ",
+      "scientific_name": "Phoebastria immutabilis",
+      "status": "นกพลัดหลง",
+      "group": "นกอัลบาทรอส"
+    },
+    {
+      "thai_name": "นกโต้คลื่นสีคล้ำ",
+      "scientific_name": "Oceanodroma monorhis",
+      "status": "นกพลัดหลง",
+      "group": "นกโต้คลื่น"
+    },
+    {
+      "thai_name": "นกจมูกหลอดลาย",
+      "scientific_name": "Calonectris leucomelas",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกจมูกหลอด"
+    },
+    {
+      "thai_name": "นกจมูกหลอดหางพลั่ว",
+      "scientific_name": "Ardenna pacificus",
+      "status": "นกพลัดหลง",
+      "group": "นกจมูกหลอด"
+    },
+    {
+      "thai_name": "นกจมูกหลอดหางสั้น",
+      "scientific_name": "Ardenna tenuirostris",
+      "status": "นกพลัดหลง",
+      "group": "นกจมูกหลอด"
+    },
+    {
+      "thai_name": "นกปากห่าง",
+      "scientific_name": "Anastomus oscitans",
+      "status": "",
+      "group": "นกกระสาและนกตะกรุม"
+    },
+    {
+      "thai_name": "นกกระสาดำ",
+      "scientific_name": "Ciconia nigra",
+      "status": "นกอพยพ หายาก",
+      "group": "นกกระสาและนกตะกรุม"
+    },
+    {
+      "thai_name": "นกกระสาคอขาว",
+      "scientific_name": "Ciconia episcopus",
+      "status": "",
+      "group": "นกกระสาและนกตะกรุม"
+    },
+    {
+      "thai_name": "นกกระสาคอขาวปากแดง",
+      "scientific_name": "Ciconia stormi",
+      "status": "ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกกระสาและนกตะกรุม"
+    },
+    {
+      "thai_name": "นกกระสาขาว",
+      "scientific_name": "Ciconia ciconia",
+      "status": "นกพลัดหลง",
+      "group": "นกกระสาและนกตะกรุม"
+    },
+    {
+      "thai_name": "นกกระสาขาวตะวันออก",
+      "scientific_name": "Ciconia boyciana",
+      "status": "",
+      "group": "นกกระสาและนกตะกรุม"
+    },
+    {
+      "thai_name": "นกกระสาคอดำ",
+      "scientific_name": "Ephippiorhynchus asiaticus",
+      "status": "สูญพันธุ์ไปจากธรรมชาติแล้วในประเทศไทย",
+      "group": "นกกระสาและนกตะกรุม"
+    },
+    {
+      "thai_name": "นกตะกรุม",
+      "scientific_name": "Leptoptilos javanicus",
+      "status": "หายาก",
+      "group": "นกกระสาและนกตะกรุม"
+    },
+    {
+      "thai_name": "นกตะกราม",
+      "scientific_name": "Leptoptilos dubius",
+      "status": "สูญพันธุ์ไปจากธรรมชาติแล้วในประเทศไทย ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกกระสาและนกตะกรุม"
+    },
+    {
+      "thai_name": "นกกระสาปากเหลือง",
+      "scientific_name": "Mycteria cinerea",
+      "status": "หายากมากแต่อาจพบปะปนกับนกกาบบัวในประเทศไทย ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกกระสาและนกตะกรุม"
+    },
+    {
+      "thai_name": "นกกาบบัว",
+      "scientific_name": "Mycteria leucocephala",
+      "status": "มีจำนวนมาก พบไม่ยาก อาจพบรวมฝูงมากกว่าหลักร้อยในบางพื้นที่",
+      "group": "นกกระสาและนกตะกรุม"
+    },
+    {
+      "thai_name": "นกโจรสลัดเล็ก",
+      "scientific_name": "Fregata ariel",
+      "status": "นกอพยพ",
+      "group": "นกโจรสลัด"
+    },
+    {
+      "thai_name": "นกโจรสลัดเกาะคริสต์มาส",
+      "scientific_name": "Fregata andrewsi",
+      "status": "นกอพยพ อาจสูญพันธุ์ไปแล้วทั่วโลก",
+      "group": "นกโจรสลัด"
+    },
+    {
+      "thai_name": "นกโจรสลัดใหญ่",
+      "scientific_name": "Fregata minor",
+      "status": "หายาก",
+      "group": "นกโจรสลัด"
+    },
+    {
+      "thai_name": "นกบูบีหน้าดำ",
+      "scientific_name": "Sula dactylatra",
+      "status": "นกพลัดหลง",
+      "group": "นกบูบี"
+    },
+    {
+      "thai_name": "นกบูบีสีน้ำตาล",
+      "scientific_name": "Sula leucogaster",
+      "status": "นกอพยพ หายาก เคยเป็นนกประจำถิ่น",
+      "group": "นกบูบี"
+    },
+    {
+      "thai_name": "นกบูบีตีนแดง",
+      "scientific_name": "Sula sula",
+      "status": "นกพลัดหลง",
+      "group": "นกบูบี"
+    },
+    {
+      "thai_name": "นกอ้ายงั่ว",
+      "scientific_name": "Anhinga melanogaster",
+      "status": "หายาก",
+      "group": "นกอ้ายงั่ว"
+    },
+    {
+      "thai_name": "นกกาน้ำเล็ก",
+      "scientific_name": "Microcarbo niger",
+      "status": "",
+      "group": "นกกาน้ำ"
+    },
+    {
+      "thai_name": "นกกาน้ำใหญ่",
+      "scientific_name": "Phalacrocorax carbo",
+      "status": "",
+      "group": "นกกาน้ำ"
+    },
+    {
+      "thai_name": "นกกาน้ำปากยาว",
+      "scientific_name": "Phalacrocorax fuscicollis",
+      "status": "นกอพยพ หายาก เคยเป็นนกประจำถิ่น",
+      "group": "นกกาน้ำ"
+    },
+    {
+      "thai_name": "นกกระทุง",
+      "scientific_name": "Pelecanus philippensis",
+      "status": "ประจำถิ่น",
+      "group": "นกกระทุง"
+    },
+    {
+      "thai_name": "นกยางแดงใหญ่",
+      "scientific_name": "Botaurus stellaris",
+      "status": "นกอพยพ",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางไฟหัวดำ",
+      "scientific_name": "Ixobrychus sinensis",
+      "status": "",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางไฟหัวเทา",
+      "scientific_name": "Ixobrychus eurhythmus",
+      "status": "นกอพยพผ่าน",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางไฟธรรมดา",
+      "scientific_name": "Ixobrychus cinnamomeus",
+      "status": "",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางดำ",
+      "scientific_name": "Ixobrychus flavicollis",
+      "status": "",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกกระสานวล",
+      "scientific_name": "Ardea cinerea",
+      "status": "นกอพยพ เคยขยายพันธุ์ในประเทศไทย",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกกระสาใหญ่",
+      "scientific_name": "Ardea sumatrana",
+      "status": "หายากมาก",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกกระสาแดง",
+      "scientific_name": "Ardea purpurea",
+      "status": "นกอพยพ",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางโทนใหญ่",
+      "scientific_name": "Ardea alba",
+      "status": "",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางโทนน้อย",
+      "scientific_name": "Ardea intermedia",
+      "status": "นกอพยพ",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางจีน",
+      "scientific_name": "Egretta eulophotes",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางเปีย",
+      "scientific_name": "Egretta garzetta",
+      "status": "",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางทะเล",
+      "scientific_name": "Egretta sacra",
+      "status": "",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางควาย",
+      "scientific_name": "Bubulcus ibis",
+      "status": "",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางกรอกพันธุ์อินเดีย",
+      "scientific_name": "Ardeola grayii",
+      "status": "",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางกรอกพันธุ์จีน",
+      "scientific_name": "Ardeola bacchus",
+      "status": "นกอพยพ",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางกรอกพันธุ์ชวา",
+      "scientific_name": "Ardeola speciosa",
+      "status": "",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางเขียว",
+      "scientific_name": "Butorides striata",
+      "status": "",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกแขวก",
+      "scientific_name": "Nycticorax nycticorax",
+      "status": "",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกยางลายเสือ",
+      "scientific_name": "Gorsachius melanolophus",
+      "status": "",
+      "group": "นกยาง"
+    },
+    {
+      "thai_name": "นกช้อนหอยดำเหลือบ",
+      "scientific_name": "Plegadis falcinellus",
+      "status": "",
+      "group": "นกกุลาและนกปากช้อน"
+    },
+    {
+      "thai_name": "นกช้อนหอยขาวแอฟริกา",
+      "scientific_name": "Threskiornis aethiopicus",
+      "status": "นำเข้ามาโดยมนุษย์",
+      "group": "นกกุลาและนกปากช้อน"
+    },
+    {
+      "thai_name": "นกช้อนหอยขาว",
+      "scientific_name": "Threskiornis melanocephalus",
+      "status": "",
+      "group": "นกกุลาและนกปากช้อน"
+    },
+    {
+      "thai_name": "นกช้อนหอยดำ",
+      "scientific_name": "Pseudibis davisoni",
+      "status": "สูญพันธุ์ไปจากธรรมชาติแล้วในประเทศไทย ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกกุลาและนกปากช้อน"
+    },
+    {
+      "thai_name": "นกช้อนหอยใหญ่",
+      "scientific_name": "Pseudibis gigantea",
+      "status": "สูญพันธุ์ไปจากธรรมชาติแล้วในประเทศไทย ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกกุลาและนกปากช้อน"
+    },
+    {
+      "thai_name": "นกปากช้อนหน้าขาว",
+      "scientific_name": "Platalea leucorodia",
+      "status": "นกอพยพ หายาก",
+      "group": "นกกุลาและนกปากช้อน"
+    },
+    {
+      "thai_name": "นกปากช้อนหน้าหน้าดำ",
+      "scientific_name": "Platalea minor",
+      "status": "นกอพยพ หายากมาก ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกกุลาและนกปากช้อน"
+    },
+    {
+      "thai_name": "เหยี่ยวออสเปร",
+      "scientific_name": "Pandion haliaetus",
+      "status": "นกอพยพ",
+      "group": "เหยี่ยวออสเปร"
+    },
+    {
+      "thai_name": "เหยี่ยวขาว",
+      "scientific_name": "Elanus caeruleus",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวผึ้ง",
+      "scientific_name": "Pernis ptilorhynchus",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวกิ้งก่าสีน้ำตาล",
+      "scientific_name": "Aviceda jerdoni",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวกิ้งก่าสีดำ",
+      "scientific_name": "Aviceda leuphotes",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "พญาแร้ง",
+      "scientific_name": "Sarcogyps calvus",
+      "status": "อาจสูญพันธุ์ไปแล้วทั่วโลก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "แร้งดำหิมาลัย",
+      "scientific_name": "Aegypius monachus",
+      "status": "นกอพยพ หายาก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "แร้งเทาหลังขาว",
+      "scientific_name": "Gyps bengalensis",
+      "status": "สูญพันธุ์ไปจากธรรมชาติแล้วในประเทศไทย อาจสูญพันธุ์ไปแล้วทั่วโลก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "แร้งสีน้ำตาล",
+      "scientific_name": "Gyps tenuirostris",
+      "status": "สูญพันธุ์ไปจากธรรมชาติแล้วในประเทศไทย อาจสูญพันธุ์ไปแล้วทั่วโลก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "แร้งสีน้ำตาลหิมาลัย",
+      "scientific_name": "Gyps himalayensis",
+      "status": "นกพลัดหลง",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวรุ้ง",
+      "scientific_name": "Spilornis cheela",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวนิ้วสั้น",
+      "scientific_name": "Circaetus gallicus",
+      "status": "นกอพยพผ่าน นกอพยพ หายาก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวค้างคาว",
+      "scientific_name": "Macheiramphus alcinus",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวต่างสี",
+      "scientific_name": "Nisaetus cirrhatus",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวภูเขา",
+      "scientific_name": "Nisaetus nipalensis",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวดำท้องขาว",
+      "scientific_name": "Nisaetus alboniger",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวหงอนสีน้ำตาลท้องขาว",
+      "scientific_name": "Nisaetus nanus",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวท้องแดง",
+      "scientific_name": "Lophotriorchis kienerii",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "นกอินทรีดำ",
+      "scientific_name": "Ictinaetus malaiensis",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "นกอินทรีปีกลายพันธุ์อินเดีย",
+      "scientific_name": "Clanga hastata",
+      "status": "นกพลัดหลง",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "นกอินทรีปีกลาย",
+      "scientific_name": "Clanga clanga",
+      "status": "นกอพยพผ่าน นกอพยพ หายาก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "นกอินทรีเล็ก",
+      "scientific_name": "Hieraaetus pennatus",
+      "status": "นกอพยพผ่าน นกอพยพ หายาก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "นกอินทรีทุ่งหญ้าสเต็ป",
+      "scientific_name": "Aquila nipalensis",
+      "status": "นกพลัดหลง",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "นกอินทรีหัวไหล่ขาว",
+      "scientific_name": "Aquila heliaca",
+      "status": "นกอพยพ หายาก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "นกอินทรีแถบปีกดำ",
+      "scientific_name": "Aquila fasciata",
+      "status": "หายาก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวตาขาว",
+      "scientific_name": "Butastur teesa",
+      "status": "นกพลัดหลง",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวตาขาว",
+      "scientific_name": "Butastur liventer",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวหน้าเทา",
+      "scientific_name": "Butastur indicus",
+      "status": "นกอพยพผ่าน นกอพยพ",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวทุ่งพันธุ์ยูเรเซีย",
+      "scientific_name": "Circus aeruginosus",
+      "status": "นกอพยพ หายาก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวทุ่งพันธุ์เอเชียตะวันออก",
+      "scientific_name": "Circus spilonotus",
+      "status": "นกอพยพ",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวทุ่งแถบเหนือ",
+      "scientific_name": "Circus cyaneus",
+      "status": "นกอพยพ หายาก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวทุ่งสีจาง",
+      "scientific_name": "Circus macrourus",
+      "status": "นกพลัดหลง",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวด่างดำขาว",
+      "scientific_name": "Circus melanoleucos",
+      "status": "นกอพยพ",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวนกเขาหงอน",
+      "scientific_name": "Accipiter trivirgatus",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวนกเขาชิครา",
+      "scientific_name": "Accipiter badius",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวนกเขาพันธุ์จีน",
+      "scientific_name": "Accipiter soloensis",
+      "status": "นกอพยพผ่าน นกอพยพ",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวนกเขาพันธุ์ญี่ปุ่น",
+      "scientific_name": "Accipiter gularis",
+      "status": "นกอพยพผ่าน และ นกอพยพ",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวนกกระจอกเล็ก",
+      "scientific_name": "Accipiter virgatus",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวนกกระจอกใหญ่",
+      "scientific_name": "Accipiter nisus",
+      "status": "นกอพยพ หายาก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวนกเขาท้องขาว",
+      "scientific_name": "Accipiter gentilis",
+      "status": "นกอพยพ หายาก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวดำ",
+      "scientific_name": "Milvus migrans",
+      "status": "นกอพยพ",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวแดง",
+      "scientific_name": "Haliastur indus",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "นกอินทรีหางขาว",
+      "scientific_name": "Haliaeetus albicilla",
+      "status": "นกพลัดหลง",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "นกอินทรีหัวสีนวล",
+      "scientific_name": "Haliaeetus leucoryphus",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "นกออก",
+      "scientific_name": "Haliaeetus leucogaster",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวปลาเล็กหัวเทา",
+      "scientific_name": "Ichthyophaga humilis",
+      "status": "หายาก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวปลาใหญ่หัวเทา",
+      "scientific_name": "Ichthyophaga ichthyaetus",
+      "status": "หายากมาก",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวทะเลทราย",
+      "scientific_name": "Buteo buteo",
+      "status": "นกอพยพ",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวทะเลทรายหิมาลัย",
+      "scientific_name": "Buteo refectus",
+      "status": "",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวทะเลทรายตะวันออก",
+      "scientific_name": "Buteo japonicus",
+      "status": "นกอพยพ",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "เหยี่ยวทะเลทรายขายาว",
+      "scientific_name": "Buteo rufinus",
+      "status": "นกพลัดหลง",
+      "group": "เหยี่ยวและนกอินทรี"
+    },
+    {
+      "thai_name": "นกแสกทุ่งหญ้า",
+      "scientific_name": "Tyto longimembris",
+      "status": "",
+      "group": "นกแสก"
+    },
+    {
+      "thai_name": "นกแสก",
+      "scientific_name": "Tyto alba",
+      "status": "",
+      "group": "นกแสก"
+    },
+    {
+      "thai_name": "นกแสกแดง",
+      "scientific_name": "Phodilus badius",
+      "status": "",
+      "group": "นกแสก"
+    },
+    {
+      "thai_name": "นกเค้าหน้าผากขาว",
+      "scientific_name": "Otus sagittatus",
+      "status": "หายาก",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าแดง",
+      "scientific_name": "Otus rufescens",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าภูเขา",
+      "scientific_name": "Otus spilocephalus",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้ากู่",
+      "scientific_name": "Otus lettia",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกฮูกซุนดา",
+      "scientific_name": "Otus lempiji",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าหูยาวเล็ก",
+      "scientific_name": "Otus sunia",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าใหญ่พันธุ์เนปาล",
+      "scientific_name": "Bubo nipalensis",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าใหญ่พันธุ์สุมาตรา",
+      "scientific_name": "Bubo sumatranus",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าใหญ่สีคล้ำ",
+      "scientific_name": "Bubo coromandus",
+      "status": "หายากมาก",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกทึดทือพันธุ์เหนือ",
+      "scientific_name": "Ketupa zeylonensis",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกทึดทือพันธุ์มลายู",
+      "scientific_name": "Ketupa ketupu",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าแคระ",
+      "scientific_name": "Glaucidium brodiei",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าโมง",
+      "scientific_name": "Glaucidium cuculoides",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าจุด",
+      "scientific_name": "Athene brama",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าป่าหลังจุด",
+      "scientific_name": "Strix seloputo",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าป่าสีน้ำตาล",
+      "scientific_name": "Strix leptogrammica",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าแมวหูสั้น",
+      "scientific_name": "Asio flammeus",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าเหยี่ยว",
+      "scientific_name": "Ninox scutulata",
+      "status": "",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกเค้าเหยี่ยวพันธุ์เหนือ",
+      "scientific_name": "Ninox japonica",
+      "status": "นกพลัดหลง",
+      "group": "นกเค้า"
+    },
+    {
+      "thai_name": "นกขุนแผนท้ายทอยแดง",
+      "scientific_name": "Harpactes kasumba",
+      "status": "หายาก",
+      "group": "นกขุนแผน"
+    },
+    {
+      "thai_name": "นกขุนแผนหัวดำ",
+      "scientific_name": "Harpactes diardii",
+      "status": "",
+      "group": "นกขุนแผน"
+    },
+    {
+      "thai_name": "นกขุนแผนตะโพกสีน้ำตาล",
+      "scientific_name": "Harpactes orrhophaeus",
+      "status": "หายาก",
+      "group": "นกขุนแผน"
+    },
+    {
+      "thai_name": "นกขุนแผนตะโพกแดง",
+      "scientific_name": "Harpactes duvaucelii",
+      "status": "",
+      "group": "นกขุนแผน"
+    },
+    {
+      "thai_name": "นกขุนแผนหัวแดง",
+      "scientific_name": "Harpactes erythrocephalus",
+      "status": "",
+      "group": "นกขุนแผน"
+    },
+    {
+      "thai_name": "นกขุนแผนอกสีส้ม",
+      "scientific_name": "Harpactes oreskios",
+      "status": "",
+      "group": "นกขุนแผน"
+    },
+    {
+      "thai_name": "นกกะรางหัวขวาน",
+      "scientific_name": "Upupa epops",
+      "status": "",
+      "group": "นกกะรางหัวขวาน"
+    },
+    {
+      "thai_name": "นกเงือกหัวหงอก",
+      "scientific_name": "Berenicornis comatus",
+      "status": "",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกชนหิน",
+      "scientific_name": "Buceros vigil",
+      "status": "อาจสูญพันธุ์ไปแล้วทั่วโลก",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกเงือกหัวแรด",
+      "scientific_name": "Buceros rhinoceros",
+      "status": "หายาก",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกกก",
+      "scientific_name": "Buceros bicornis",
+      "status": "",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกเงือกปากดำ",
+      "scientific_name": "Anorrhinus galeritus",
+      "status": "",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกเงือกสีน้ำตาลคอขาว",
+      "scientific_name": "Anorrhinus austeni",
+      "status": "",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกเงือกสีน้ำตาล",
+      "scientific_name": "Anorrhinus tickelli",
+      "status": "",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกเงือกดำ",
+      "scientific_name": "Anthracoceros malayanus",
+      "status": "หายาก",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกแก๊ก",
+      "scientific_name": "Anthracoceros albirostris",
+      "status": "",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกเงือกคอแดง",
+      "scientific_name": "Aceros nipalensis",
+      "status": "หายาก",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกเงือกกรามช้าง",
+      "scientific_name": "Rhyticeros undulatus",
+      "status": "",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกเงือกกรามช้างปากเรียบ",
+      "scientific_name": "Rhyticeros subruficollis",
+      "status": "หายาก",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกเงือกปากย่น",
+      "scientific_name": "Rhabdotorrhinus corrugatus",
+      "status": "",
+      "group": "นกเงือก"
+    },
+    {
+      "thai_name": "นกกะเต็นเฮอร์คิวลิส",
+      "scientific_name": "Alcedo hercules",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นน้อยธรรมดา",
+      "scientific_name": "Alcedo atthis",
+      "status": "นกอพยพ",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นน้อยหลังสีน้ำเงิน",
+      "scientific_name": "Alcedo meninting",
+      "status": "",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นน้อยแถบอกดำ",
+      "scientific_name": "Alcedo euryzona",
+      "status": "",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นน้อยสามนิ้วหลังดำ",
+      "scientific_name": "Ceyx erithaca",
+      "status": "",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นน้อยสามนิ้วหลังแดง",
+      "scientific_name": "Ceyx rufidorsa",
+      "status": "",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นลาย",
+      "scientific_name": "Lacedo pulchella",
+      "status": "",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นใหญ่ปีกสีน้ำตาล",
+      "scientific_name": "Pelargopsis amauroptera",
+      "status": "",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นใหญ่ธรรมดา",
+      "scientific_name": "Pelargopsis capensis",
+      "status": "",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นแดง",
+      "scientific_name": "Halcyon coromanda",
+      "status": "",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นอกขาว",
+      "scientific_name": "Halcyon smyrnensis",
+      "status": "",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นหัวดำ",
+      "scientific_name": "Halcyon pileata",
+      "status": "นกอพยพ นกอพยพผ่าน",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกินเปี้ยวท้องสีส้ม",
+      "scientific_name": "Todiramphus sanctus",
+      "status": "นกพลัดหลง",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกินเปี้ยว",
+      "scientific_name": "Todiramphus chloris",
+      "status": "",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นสร้อยคอสีน้ำตาล",
+      "scientific_name": "Actenoides concretus",
+      "status": "หายาก กำลังลดจำนวนลง",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นขาวดำใหญ่",
+      "scientific_name": "Megaceryle lugubris",
+      "status": "",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกกะเต็นปักหลัก",
+      "scientific_name": "Ceryle rudis",
+      "status": "",
+      "group": "นกกะเต็น"
+    },
+    {
+      "thai_name": "นกจาบคาเคราแดง",
+      "scientific_name": "Nyctyornis amictus",
+      "status": "",
+      "group": "นกจาบคา"
+    },
+    {
+      "thai_name": "นกจาบคาเคราน้ำเงิน",
+      "scientific_name": "Nyctyornis athertoni",
+      "status": "",
+      "group": "นกจาบคา"
+    },
+    {
+      "thai_name": "นกจาบคาเล็ก",
+      "scientific_name": "Merops orientalis",
+      "status": "",
+      "group": "นกจาบคา"
+    },
+    {
+      "thai_name": "นกจาบคาคอสีฟ้า",
+      "scientific_name": "Merops viridis",
+      "status": "นกประจำถิ่น นกอพยพ นกอพยพผ่าน",
+      "group": "นกจาบคา"
+    },
+    {
+      "thai_name": "นกจาบคาหัวเขียว",
+      "scientific_name": "Merops philippinus",
+      "status": "นกประจำถิ่น นกอพยพ นกอพยพผ่าน",
+      "group": "นกจาบคา"
+    },
+    {
+      "thai_name": "นกจาบคาหัวสีส้ม",
+      "scientific_name": "Merops leschenaulti",
+      "status": "",
+      "group": "นกจาบคา"
+    },
+    {
+      "thai_name": "นกตะขาบทุ่ง",
+      "scientific_name": "Coracias affinis",
+      "status": "นกประจำถิ่น",
+      "group": "นกตะขาบ"
+    },
+    {
+      "thai_name": "นกตะขาบดง",
+      "scientific_name": "Eurystomus orientalis",
+      "status": "นกประจำถิ่น",
+      "group": "นกตะขาบ"
+    },
+    {
+      "thai_name": "นกจอกป่าหัวโต",
+      "scientific_name": "Caloramphus hayii",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกตีทอง",
+      "scientific_name": "Psilopogon haemacephalus",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกโพระดกหน้าผากดำ",
+      "scientific_name": "Psilopogon duvaucelii",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกโพระดกหนวดแดง",
+      "scientific_name": "Psilopogon pyrolophus",
+      "status": "นกพลัดหลง",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกตั้งล้อ",
+      "scientific_name": "Psilopogon virens",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกโพระดกหลากสี",
+      "scientific_name": "Psilopogon rafflesii",
+      "status": "หายาก",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกโพระดกคางแดง",
+      "scientific_name": "Psilopogon mystacophanos",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกโพระดกหัวเหลือง",
+      "scientific_name": "Psilopogon henricii",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกโพระดกหูเขียว",
+      "scientific_name": "Psilopogon faiostrictus",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกโพระดกธรรมดา",
+      "scientific_name": "Psilopogon lineatus",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกโพระดกคางเหลือง",
+      "scientific_name": "Psilopogon franklinii",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกโพระดกเคราเหลือง",
+      "scientific_name": "Psilopogon chrysopogon",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกโพระดกคอสีฟ้าเคราดำ",
+      "scientific_name": "Psilopogon incognitus",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกโพระดกคอสีฟ้า",
+      "scientific_name": "Psilopogon asiaticus",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกโพระดกเขาหลวง",
+      "scientific_name": "Psilopogon chersonesus",
+      "status": "",
+      "group": "นกโพระดก"
+    },
+    {
+      "thai_name": "นกพรานผึ้ง",
+      "scientific_name": "Indicator archipelagicus",
+      "status": "หายาก",
+      "group": "นกพรานผึ้ง"
+    },
+    {
+      "thai_name": "นกคอพัน",
+      "scientific_name": "Jynx torquilla",
+      "status": "นกอพยพ",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานจิ๋วท้องลาย",
+      "scientific_name": "Picumnus innominatus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานจิ๋วอกแดง",
+      "scientific_name": "Sasia abnormis",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานจิ๋วคิ้วขาว",
+      "scientific_name": "Sasia ochracea",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานแคระอกเทา",
+      "scientific_name": "Hemicircus concretus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานแคระจุดรูปหัวใจ",
+      "scientific_name": "Hemicircus canente",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานด่างแคระปักษ์ใต้",
+      "scientific_name": "Yungipicus moluccensis",
+      "status": "นกพลัดหลง",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานด่างแคระ",
+      "scientific_name": "Yungipicus canicapillus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานด่างหน้าผากเหลือง",
+      "scientific_name": "Leiopicus mahrattensis",
+      "status": "หายาก",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานด่างท้องน้ำตาลแดง",
+      "scientific_name": "Dendrocopos hyperythrus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานด่างอกลายจุด",
+      "scientific_name": "Dendrocopos analis",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานด่างหัวแดงอกลาย",
+      "scientific_name": "Dendrocopos atratus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานอกแดง",
+      "scientific_name": "Dryobates cathpharius",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานแดง",
+      "scientific_name": "Blythipicus rubiginosus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานแดงหลังลาย",
+      "scientific_name": "Blythipicus pyrrhotis",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานหลังสีส้ม",
+      "scientific_name": "Reinwardtipicus validus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานสี่นิ้วหลังทอง",
+      "scientific_name": "Chrysocolaptes guttacristatus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานสีตาล",
+      "scientific_name": "Micropternus brachyurus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานลายคอแถบขาว",
+      "scientific_name": "Meiglyptes tukki",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานลายตะโพกเหลือง",
+      "scientific_name": "Meiglyptes tristis",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานด่างท้องดำ",
+      "scientific_name": "Meiglyptes jugularis",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานหัวเหลือง",
+      "scientific_name": "Gecinulus grantia",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานป่าไผ่",
+      "scientific_name": "Gecinulus viridis",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานสามนิ้วหลังสีไพล",
+      "scientific_name": "Dinopium rafflesii",
+      "status": "หายาก",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานสามนิ้วหลังทอง",
+      "scientific_name": "Dinopium javanense",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานเล็กหงอนเหลือง",
+      "scientific_name": "Picus chlorolophus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานปีกแดง",
+      "scientific_name": "Picus puniceus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานเขียวท้องลาย",
+      "scientific_name": "Picus xanthopygaeus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานเขียวคอเขียว",
+      "scientific_name": "Picus viridanus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานเขียวป่าไผ่",
+      "scientific_name": "Picus vittatus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานเขียวหัวดำ",
+      "scientific_name": "Picus canus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานเขียวตะโพกแดง",
+      "scientific_name": "Picus erythropygius",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานแดงลาย",
+      "scientific_name": "Chrysophlegma miniaceum",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานใหญ่หงอนเหลือง",
+      "scientific_name": "Chrysophlegma flavinucha",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานคอลาย",
+      "scientific_name": "Chrysophlegma mentale",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานใหญ่สีเทา",
+      "scientific_name": "Mulleripicus pulverulentus",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "นกหัวขวานใหญ่สีดำ",
+      "scientific_name": "Dryocopus javensis",
+      "status": "",
+      "group": "นกคอพันและนกหัวขวาน"
+    },
+    {
+      "thai_name": "เหยี่ยวเล็กตะโพกขาว",
+      "scientific_name": "Polihierax insignis",
+      "status": "",
+      "group": "เหยี่ยวปีกแหลม"
+    },
+    {
+      "thai_name": "เหยี่ยวแมลงปอขาแดง",
+      "scientific_name": "Microhierax caerulescens",
+      "status": "",
+      "group": "เหยี่ยวปีกแหลม"
+    },
+    {
+      "thai_name": "เหยี่ยวแมลงปอขาดำ",
+      "scientific_name": "Microhierax fringillarius",
+      "status": "",
+      "group": "เหยี่ยวปีกแหลม"
+    },
+    {
+      "thai_name": "เหยี่ยวเคสเตรล",
+      "scientific_name": "Falco tinnunculus",
+      "status": "นกอพยพ",
+      "group": "เหยี่ยวปีกแหลม"
+    },
+    {
+      "thai_name": "เหยี่ยวตีนแดง",
+      "scientific_name": "Falco amurensis",
+      "status": "นกอพยพผ่าน หายากมาก",
+      "group": "เหยี่ยวปีกแหลม"
+    },
+    {
+      "thai_name": "เหยี่ยวเมอร์ลิน",
+      "scientific_name": "Falco columbarius",
+      "status": "นกพลัดหลง",
+      "group": "เหยี่ยวปีกแหลม"
+    },
+    {
+      "thai_name": "เหยี่ยวฮอบบี้พันธุ์ยุโรป",
+      "scientific_name": "Falco subbuteo",
+      "status": "นกอพยพ หายาก",
+      "group": "เหยี่ยวปีกแหลม"
+    },
+    {
+      "thai_name": "เหยี่ยวฮอบบี้พันธุ์เอเชีย",
+      "scientific_name": "Falco severus",
+      "status": "",
+      "group": "เหยี่ยวปีกแหลม"
+    },
+    {
+      "thai_name": "เหยี่ยวเพเรกริน",
+      "scientific_name": "Falco peregrinus",
+      "status": "นกอพยพ",
+      "group": "เหยี่ยวปีกแหลม"
+    },
+    {
+      "thai_name": "นกหกใหญ่",
+      "scientific_name": "Psittinus cyanurus",
+      "status": "หายาก ลดจำนวนลงอย่างรวดเร็ว",
+      "group": "นกแก้วและนกหก"
+    },
+    {
+      "thai_name": "นกแก้วโม่ง",
+      "scientific_name": "Psittacula eupatria",
+      "status": "หายาก ลดจำนวนลงอย่างรวดเร็ว",
+      "group": "นกแก้วและนกหก"
+    },
+    {
+      "thai_name": "นกแก้วแหวนสีกุหลาบ",
+      "scientific_name": "Psittacula krameri",
+      "status": "",
+      "group": "นกแก้วและนกหก"
+    },
+    {
+      "thai_name": "นกกะลิง",
+      "scientific_name": "Psittacula finschii",
+      "status": "",
+      "group": "นกแก้วและนกหก"
+    },
+    {
+      "thai_name": "นกแก้วหัวแพร",
+      "scientific_name": "Psittacula roseata",
+      "status": "",
+      "group": "นกแก้วและนกหก"
+    },
+    {
+      "thai_name": "นกแขกเต้า",
+      "scientific_name": "Psittacula alexandri",
+      "status": "",
+      "group": "นกแก้วและนกหก"
+    },
+    {
+      "thai_name": "นกหกเล็กปากแดง",
+      "scientific_name": "Loriculus vernalis",
+      "status": "",
+      "group": "นกแก้วและนกหก"
+    },
+    {
+      "thai_name": "นกหกเล็กปากดำ",
+      "scientific_name": "Loriculus galgulus",
+      "status": "",
+      "group": "นกแก้วและนกหก"
+    },
+    {
+      "thai_name": "นกเขียวปากงุ้ม",
+      "scientific_name": "Calyptomena viridis",
+      "status": "",
+      "group": "นกพญาปากกว้างเขียว"
+    },
+    {
+      "thai_name": "นกพญาปากกว้างท้องแดง",
+      "scientific_name": "Cymbirhynchus macrorhynchos",
+      "status": "",
+      "group": "นกพญาปากกว้าง"
+    },
+    {
+      "thai_name": "นกพญาปากกว้างหางยาว",
+      "scientific_name": "Psarisomus dalhousiae",
+      "status": "",
+      "group": "นกพญาปากกว้าง"
+    },
+    {
+      "thai_name": "นกพญาปากกว้างอกสีเงิน",
+      "scientific_name": "Serilophus lunatus",
+      "status": "",
+      "group": "นกพญาปากกว้าง"
+    },
+    {
+      "thai_name": "นกพญาปากกว้างลายเหลือง",
+      "scientific_name": "Eurylaimus javanicus",
+      "status": "",
+      "group": "นกพญาปากกว้าง"
+    },
+    {
+      "thai_name": "นกพญาปากกว้างเล็ก",
+      "scientific_name": "Eurylaimus ochromalus",
+      "status": "",
+      "group": "นกพญาปากกว้าง"
+    },
+    {
+      "thai_name": "นกพญาปากกว้างสีดำ",
+      "scientific_name": "Corydon sumatranus",
+      "status": "",
+      "group": "นกพญาปากกว้าง"
+    },
+    {
+      "thai_name": "นกแต้วแร้วแดงมลายู",
+      "scientific_name": "Erythropitta granatina",
+      "status": "หายาก ถูกคุกคามทั่วโลก",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วหูยาว",
+      "scientific_name": "Hydrornis phayrei",
+      "status": "",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วใหญ่หัวสีน้ำน้ำตาล",
+      "scientific_name": "Hydrornis oatesi",
+      "status": "",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วใหญ่ท้ายทอยสีฟ้า",
+      "scientific_name": "Hydrornis nipalensis",
+      "status": "",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วใหญ่หัวสีน้ำเงิน",
+      "scientific_name": "Hydrornis soror",
+      "status": "",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วยักษ์",
+      "scientific_name": "Hydrornis caeruleus",
+      "status": "หายาก ถูกคุกคามทั่วโลก",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วลาย",
+      "scientific_name": "Hydrornis irena",
+      "status": "",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วสีน้ำเงิน",
+      "scientific_name": "Hydrornis cyaneus",
+      "status": "",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วเขียวเขมร",
+      "scientific_name": "Hydrornis elliotii",
+      "status": "หายาก ถูกคุกคามทั่วโลก",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วท้องดำ",
+      "scientific_name": "Hydrornis gurneyi",
+      "status": "นกถิ่นเดียว",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วธรรมดา",
+      "scientific_name": "Pitta moluccensis",
+      "status": "นกอพยพ นกอพยพผ่าน",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วพันธุ์จีน",
+      "scientific_name": "Pitta nympha",
+      "status": "นกพลัดหลง",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วอกเขียว",
+      "scientific_name": "Pitta sordida",
+      "status": "",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกแต้วแร้วป่าชายเลน",
+      "scientific_name": "Pitta megarhyncha",
+      "status": "",
+      "group": "นกแต้วแร้ว"
+    },
+    {
+      "thai_name": "นกกระจ้อยป่าโกงกาง",
+      "scientific_name": "Gerygone sulphurea",
+      "status": "",
+      "group": "นกกระจ้อยป่าโกงกาง"
+    },
+    {
+      "thai_name": "นกพญาไฟเล็กคอดำ",
+      "scientific_name": "Pericrocotus igneus",
+      "status": "",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกพญาไฟเล็ก",
+      "scientific_name": "Pericrocotus cinnamomeus",
+      "status": "",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกพญาไฟคอเทา",
+      "scientific_name": "Pericrocotus solaris",
+      "status": "",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกพญาไฟแม่สะเรียง",
+      "scientific_name": "Pericrocotus brevirostris",
+      "status": "",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกพญาไฟพันธุ์เหนือ",
+      "scientific_name": "Pericrocotus ethologus",
+      "status": "",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกพญาไฟใหญ่",
+      "scientific_name": "Pericrocotus speciosus",
+      "status": "",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกพญาไฟสีเทา",
+      "scientific_name": "Pericrocotus divaricatus",
+      "status": "นกอพยพ",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกพญาไฟตะโพกสีน้ำตาล",
+      "scientific_name": "Pericrocotus cantonensis",
+      "status": "",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกพญาไฟสีกุหลาบ",
+      "scientific_name": "Pericrocotus roseus",
+      "status": "นกอพยพ",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกขี้เถ้าใหญ่",
+      "scientific_name": "Coracina macei",
+      "status": "",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกขี้เถ้าลายขวาง",
+      "scientific_name": "Coracina striata",
+      "status": "หายาก ลดจำนวนลงอย่างรวดเร็ว",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกขี้เถ้าพันธุ์ชวา",
+      "scientific_name": "Coracina javensis",
+      "status": "นกพลัดหลง",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกเขนน้อยคิ้วขาว",
+      "scientific_name": "Lalage nigra",
+      "status": "",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกเฉี่ยวบุ้งใหญ่",
+      "scientific_name": "Lalage melaschistos",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกเฉี่ยวบุ้งเล็ก",
+      "scientific_name": "Lalage fimbriata",
+      "status": "",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกเฉี่ยวบุ้งกลาง",
+      "scientific_name": "Lalaga polioptera",
+      "status": "",
+      "group": "นกขี้เถ้าและนกพญาไฟ"
+    },
+    {
+      "thai_name": "นกเสือแมลงปีกแดง",
+      "scientific_name": "Pteruthius aeralatus",
+      "status": "",
+      "group": "นกเสือแมลง"
+    },
+    {
+      "thai_name": "นกเสือแมลงคอสีน้ำตาล",
+      "scientific_name": "Pteruthius melanotis",
+      "status": "",
+      "group": "นกเสือแมลง"
+    },
+    {
+      "thai_name": "นกเสือแมลงหน้าสีตาล",
+      "scientific_name": "Pteruthius intermedius",
+      "status": "",
+      "group": "นกเสือแมลง"
+    },
+    {
+      "thai_name": "นกภูหงอนท้องขาว",
+      "scientific_name": "Erpornis zantholeuca",
+      "status": "",
+      "group": "นกเสือแมลง"
+    },
+    {
+      "thai_name": "นกโกงกางหัวโต",
+      "scientific_name": "Pachycephala cinerea",
+      "status": "",
+      "group": "นกหัวโตป่าโกงกาง"
+    },
+    {
+      "thai_name": "นกขมิ้นหัวดำเล็ก",
+      "scientific_name": "Oriolus xanthonotus",
+      "status": "",
+      "group": "นกขมิ้น"
+    },
+    {
+      "thai_name": "นกขมิ้นท้ายทอยดำ",
+      "scientific_name": "Oriolus chinensis",
+      "status": "นกอพยพ",
+      "group": "นกขมิ้น"
+    },
+    {
+      "thai_name": "นกขมิ้นปากเรียว",
+      "scientific_name": "Oriolus tenuirostris",
+      "status": "นกอพยพ",
+      "group": "นกขมิ้น"
+    },
+    {
+      "thai_name": "นกขมิ้นหัวดำใหญ่",
+      "scientific_name": "Oriolus xanthornus",
+      "status": "",
+      "group": "นกขมิ้น"
+    },
+    {
+      "thai_name": "นกขมิ้นอกแดง",
+      "scientific_name": "Oriolus cruentus",
+      "status": "นกพลัดหลง",
+      "group": "นกขมิ้น"
+    },
+    {
+      "thai_name": "นกขมิ้นแดง",
+      "scientific_name": "Oriolus traillii",
+      "status": "",
+      "group": "นกขมิ้น"
+    },
+    {
+      "thai_name": "นกขมิ้นขาว",
+      "scientific_name": "Oriolus mellianus",
+      "status": "นกอพยพ หายากใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกขมิ้น"
+    },
+    {
+      "thai_name": "นกแอ่นพง",
+      "scientific_name": "Artamus fuscus",
+      "status": "",
+      "group": "นกแอ่นพง"
+    },
+    {
+      "thai_name": "นกแอ่นพงท้องขาว",
+      "scientific_name": "Artamus leucorynchus",
+      "status": "นกพลัดหลง",
+      "group": "นกแอ่นพง"
+    },
+    {
+      "thai_name": "นกเฉี่ยวดงหางสีน้ำตาล",
+      "scientific_name": "Tephrodornis virgatus",
+      "status": "",
+      "group": "นกเฉี่ยวดง"
+    },
+    {
+      "thai_name": "นกเฉี่ยวดงธรรมดา",
+      "scientific_name": "Tephrodornis pondicerianus",
+      "status": "",
+      "group": "นกเฉี่ยวดง"
+    },
+    {
+      "thai_name": "นกเขนน้อยปีกแถบขาว",
+      "scientific_name": "Hemipus picatus",
+      "status": "",
+      "group": "นกเฉี่ยวดง"
+    },
+    {
+      "thai_name": "นกเขนน้อยปีกดำ",
+      "scientific_name": "Hemipus hirundinaceus",
+      "status": "",
+      "group": "นกเฉี่ยวดง"
+    },
+    {
+      "thai_name": "นกจับแมลงปีกน้ำตาลแดง",
+      "scientific_name": "Philentoma pyrhoptera",
+      "status": "",
+      "group": "นกเฉี่ยวดง"
+    },
+    {
+      "thai_name": "นกจับแมลงอกแดง",
+      "scientific_name": "Philentoma velata",
+      "status": "",
+      "group": "นกเฉี่ยวดง"
+    },
+    {
+      "thai_name": "นกขมิ้นน้อยธรรมดา",
+      "scientific_name": "Aegithina tiphia",
+      "status": "",
+      "group": "นกขมิ้นน้อย"
+    },
+    {
+      "thai_name": "นกขมิ้นน้อยสีเขียว",
+      "scientific_name": "Aegithina viridissima",
+      "status": "",
+      "group": "นกขมิ้นน้อย"
+    },
+    {
+      "thai_name": "นกขมิ้นน้อยปีกสีเรียบ",
+      "scientific_name": "Aegithina lafresnayei",
+      "status": "",
+      "group": "นกขมิ้นน้อย"
+    },
+    {
+      "thai_name": "นกอีแพรดอกลาย",
+      "scientific_name": "Rhipidura perlata",
+      "status": "หายาก",
+      "group": "นกอีแพรด"
+    },
+    {
+      "thai_name": "นกอีแพรดแถบอกดำ",
+      "scientific_name": "Rhipidura javanica",
+      "status": "",
+      "group": "นกอีแพรด"
+    },
+    {
+      "thai_name": "นกอีแพรดคอขาว",
+      "scientific_name": "Rhipidura albicollis",
+      "status": "",
+      "group": "นกอีแพรด"
+    },
+    {
+      "thai_name": "นกอีแพรดคิ้วขาว",
+      "scientific_name": "Rhipidura aureola",
+      "status": "",
+      "group": "นกอีแพรด"
+    },
+    {
+      "thai_name": "นกแซงแซวหางปลา",
+      "scientific_name": "Dicrurus macrocercus",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกแซงแซว"
+    },
+    {
+      "thai_name": "นกแซงแซวสีเทา",
+      "scientific_name": "Dicrurus leucophaeus",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกแซงแซว"
+    },
+    {
+      "thai_name": "นกแซงแซวปากกา",
+      "scientific_name": "Dicrurus annectans",
+      "status": "นกอพยพ นกอพยพผ่าน",
+      "group": "นกแซงแซว"
+    },
+    {
+      "thai_name": "นกแซงแซวเล็กเหลือบ",
+      "scientific_name": "Dicrurus aeneus",
+      "status": "",
+      "group": "นกแซงแซว"
+    },
+    {
+      "thai_name": "นกแซงแซวหางบ่วงเล็ก",
+      "scientific_name": "Dicrurus remifer",
+      "status": "",
+      "group": "นกแซงแซว"
+    },
+    {
+      "thai_name": "นกแซงแซวหงอนขน",
+      "scientific_name": "Dicrurus hottentottus",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกแซงแซว"
+    },
+    {
+      "thai_name": "นกแซงแซวหางบ่วงใหญ่",
+      "scientific_name": "Dicrurus paradiseus",
+      "status": "",
+      "group": "นกแซงแซว"
+    },
+    {
+      "thai_name": "นกจับแมลงจุกดำ",
+      "scientific_name": "Hypothymis azurea",
+      "status": "",
+      "group": "นกแซวสวรรค์"
+    },
+    {
+      "thai_name": "นกแซวสวรรค์หางดำ",
+      "scientific_name": "Terpsiphone atrocaudata",
+      "status": "นกอพยพ นกอพยพผ่าน หายาก",
+      "group": "นกแซวสวรรค์"
+    },
+    {
+      "thai_name": "นกแซวสวรรค์หัวดำ",
+      "scientific_name": "Terpsiphone incei",
+      "status": "",
+      "group": "นกแซวสวรรค์"
+    },
+    {
+      "thai_name": "นกแซวสวรรค์",
+      "scientific_name": "Terpsiphone affinis",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกแซวสวรรค์"
+    },
+    {
+      "thai_name": "นกกาน้อยหงอนยาว",
+      "scientific_name": "Platylophus galericulatus",
+      "status": "",
+      "group": "นกกาน้อยหงอนยาว"
+    },
+    {
+      "thai_name": "นกอีเสือลาย",
+      "scientific_name": "Lanius tigrinus",
+      "status": "นกอพยพผ่าน",
+      "group": "นกอีเสือ"
+    },
+    {
+      "thai_name": "นกอีเสือสีน้ำตาล",
+      "scientific_name": "Lanius cristatus",
+      "status": "นกอพยพ",
+      "group": "นกอีเสือ"
+    },
+    {
+      "thai_name": "นกอีเสือหลังแดง",
+      "scientific_name": "Lanius collurioides",
+      "status": "นกอพยพ",
+      "group": "นกอีเสือ"
+    },
+    {
+      "thai_name": "นกอีเสือหลังแดงตะโพกเทา",
+      "scientific_name": "Lanius vittatus",
+      "status": "นกพลัดหลง",
+      "group": "นกอีเสือ"
+    },
+    {
+      "thai_name": "นกอีเสือหัวดำ",
+      "scientific_name": "Lanius schach",
+      "status": "นกอพยพผ่าน",
+      "group": "นกอีเสือ"
+    },
+    {
+      "thai_name": "นกอีเสือหลังเทา",
+      "scientific_name": "Lanius tephronotus",
+      "status": "นกอพยพ",
+      "group": "นกอีเสือ"
+    },
+    {
+      "thai_name": "นกกาน้อยแถบปีกขาว",
+      "scientific_name": "Platysmurus leucopterus",
+      "status": "",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "นกปีกลายสก็อต",
+      "scientific_name": "Garrulus glandarius",
+      "status": "",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "นกขุนแผน",
+      "scientific_name": "Urocissa erythrorhyncha",
+      "status": "",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "นกสาลิกาเขียว",
+      "scientific_name": "Cissa chinensis",
+      "status": "",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "นกสาลิกาเขียวหางสั้น",
+      "scientific_name": "Cissa hypoleuca",
+      "status": "",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "นกกะลิงเขียด",
+      "scientific_name": "Dendrocitta vagabunda",
+      "status": "",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "นกกะลิงเขียดสีเทา",
+      "scientific_name": "Dendrocitta formosae",
+      "status": "",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "นกกาแวน",
+      "scientific_name": "Crypsirina temia",
+      "status": "",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "นกกะลิงเขียดหางหนาม",
+      "scientific_name": "Temnurus temnurus",
+      "status": "นกพลัดหลง",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "นกสาลิกาปากดำ",
+      "scientific_name": "Pica serica",
+      "status": "นกพลัดหลง",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "นกสาลิกาปากดำ",
+      "scientific_name": "Pica pica",
+      "status": "นกพลัดหลง",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "อีแก",
+      "scientific_name": "Corvus splendens",
+      "status": "นำเข้ามาโดย มนุษย์",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "อีกาโคนปากขาว",
+      "scientific_name": "Corvus frugilegus",
+      "status": "นกพลัดหลง",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "อีกา",
+      "scientific_name": "Corvus macrorhynchos",
+      "status": "",
+      "group": "นกกา"
+    },
+    {
+      "thai_name": "นกคอสามสี",
+      "scientific_name": "Eupetes macrocerus",
+      "status": "",
+      "group": "นกคอสามสี"
+    },
+    {
+      "thai_name": "นกอีแพรดท้องเหลือง",
+      "scientific_name": "Chelidorhynx hypoxanthus",
+      "status": "",
+      "group": "นกจับแมลง"
+    },
+    {
+      "thai_name": "นกจับแมลงหัวเทา",
+      "scientific_name": "Culicicapa ceylonensis",
+      "status": "",
+      "group": "นกจับแมลง"
+    },
+    {
+      "thai_name": "นกติตหน้าแดง",
+      "scientific_name": "Cephalopyrus flammiceps",
+      "status": "",
+      "group": "นกติต"
+    },
+    {
+      "thai_name": "นกติตคิ้วเหลือง",
+      "scientific_name": "Sylviparus modestus",
+      "status": "",
+      "group": "นกติต"
+    },
+    {
+      "thai_name": "นกติตสุลต่าน",
+      "scientific_name": "Melanochlora sultanea",
+      "status": "",
+      "group": "นกติต"
+    },
+    {
+      "thai_name": "นกติ๊ดหลังเทา",
+      "scientific_name": "Parus cinereus",
+      "status": "",
+      "group": "นกติต"
+    },
+    {
+      "thai_name": "นกติ๊ดหลังสีไพล",
+      "scientific_name": "Parus minor",
+      "status": "",
+      "group": "นกติต"
+    },
+    {
+      "thai_name": "นกติตแก้มเหลือง",
+      "scientific_name": "Machlolophus spilonotus",
+      "status": "",
+      "group": "นกติต"
+    },
+    {
+      "thai_name": "นกจาบฝนเสียงใส",
+      "scientific_name": "Mirafra javanica",
+      "status": "",
+      "group": "นกจาบฝน"
+    },
+    {
+      "thai_name": "นกจาบฝนปีกแดง",
+      "scientific_name": "Mirafra erythrocephala",
+      "status": "",
+      "group": "นกจาบฝน"
+    },
+    {
+      "thai_name": "นกจาบฝนนิ้วสั้น",
+      "scientific_name": "Calandrella brachydactyla",
+      "status": "",
+      "group": "นกจาบฝน"
+    },
+    {
+      "thai_name": "นกจาบฝนนิ้วสั้น",
+      "scientific_name": "Calandrella dukhunensis",
+      "status": "นกพลัดหลง",
+      "group": "นกจาบฝน"
+    },
+    {
+      "thai_name": "นกจาบฝนเสียงสวรรค์",
+      "scientific_name": "Alauda gulgula",
+      "status": "",
+      "group": "นกจาบฝน"
+    },
+    {
+      "thai_name": "นกกระจิบธรรมดา",
+      "scientific_name": "Orthotomus sutorius",
+      "status": "",
+      "group": "นกยอดข้าวและนกกระจิบหญ้า"
+    },
+    {
+      "thai_name": "นกกระจิบคอดำ",
+      "scientific_name": "Orthotomus atrogularis",
+      "status": "",
+      "group": "นกยอดข้าวและนกกระจิบหญ้า"
+    },
+    {
+      "thai_name": "นกกระจิบหัวแดง",
+      "scientific_name": "Orthotomus ruficeps",
+      "status": "",
+      "group": "นกยอดข้าวและนกกระจิบหญ้า"
+    },
+    {
+      "thai_name": "นกกระจิบกระหม่อมแดง",
+      "scientific_name": "Orthotomus sericeus",
+      "status": "",
+      "group": "นกยอดข้าวและนกกระจิบหญ้า"
+    },
+    {
+      "thai_name": "นกกระจิบหญ้าสีน้ำตาล",
+      "scientific_name": "Prinia polychroa",
+      "status": "",
+      "group": "นกยอดข้าวและนกกระจิบหญ้า"
+    },
+    {
+      "thai_name": "นกกระจิบหญ้าคิ้วขาว",
+      "scientific_name": "Prinia superciliaris",
+      "status": "",
+      "group": "นกยอดข้าวและนกกระจิบหญ้า"
+    },
+    {
+      "thai_name": "นกกระจิบหญ้าสีข้างแดง",
+      "scientific_name": "Prinia rufescens",
+      "status": "",
+      "group": "นกยอดข้าวและนกกระจิบหญ้า"
+    },
+    {
+      "thai_name": "นกกระจิบหญ้าอกเทา",
+      "scientific_name": "Prinia hodgsonii",
+      "status": "",
+      "group": "นกยอดข้าวและนกกระจิบหญ้า"
+    },
+    {
+      "thai_name": "นกกระจิบหญ้าท้องเหลือง",
+      "scientific_name": "Prinia flaviventris",
+      "status": "",
+      "group": "นกยอดข้าวและนกกระจิบหญ้า"
+    },
+    {
+      "thai_name": "นกกระจิบหญ้าสีเรียบ",
+      "scientific_name": "Prinia inornata",
+      "status": "",
+      "group": "นกยอดข้าวและนกกระจิบหญ้า"
+    },
+    {
+      "thai_name": "นกยอดข้าวหางแพนลาย",
+      "scientific_name": "Cisticola juncidis",
+      "status": "",
+      "group": "นกยอดข้าวและนกกระจิบหญ้า"
+    },
+    {
+      "thai_name": "นกยอดข้าวหางแพนหัวแดง",
+      "scientific_name": "Cisticola exilis",
+      "status": "",
+      "group": "นกยอดข้าวและนกกระจิบหญ้า"
+    },
+    {
+      "thai_name": "นกพงปากหนา",
+      "scientific_name": "Arundinax aedon",
+      "status": "นกอพยพ",
+      "group": "นกพง"
+    },
+    {
+      "thai_name": "นกพงขอบหางขาว",
+      "scientific_name": "Iduna caligata",
+      "status": "นกพลัดหลง",
+      "group": "นกพง"
+    },
+    {
+      "thai_name": "นกพงคิ้วดำ",
+      "scientific_name": "Acrocephalus bistrigiceps",
+      "status": "นกอพยพ",
+      "group": "นกพง"
+    },
+    {
+      "thai_name": "นกพงนาหิมาลัย",
+      "scientific_name": "Acrocephalus agricola",
+      "status": "นกอพยพ หายาก",
+      "group": "นกพง"
+    },
+    {
+      "thai_name": "นกพงนาพันธุ์จีน",
+      "scientific_name": "Acrocephalus concinens",
+      "status": "นกอพยพ",
+      "group": "นกพง"
+    },
+    {
+      "thai_name": "นกพงนาพันธุ์แมนจูเรีย",
+      "scientific_name": "Acrocephalus tangorum",
+      "status": "นกอพยพ",
+      "group": "นกพง"
+    },
+    {
+      "thai_name": "นกพงนาพันธุ์อินเดีย",
+      "scientific_name": "Acrocephalus dumetorum",
+      "status": "นกอพยพผ่าน",
+      "group": "นกพง"
+    },
+    {
+      "thai_name": "นกพงปากยาว",
+      "scientific_name": "Acrocephalus orinus",
+      "status": "หายาก พบซ้ำปี 2006",
+      "group": "นกพง"
+    },
+    {
+      "thai_name": "นกพงใหญ่พันธุ์ญี่ปุ่น",
+      "scientific_name": "Acrocephalus orientalis",
+      "status": "นกอพยพ",
+      "group": "นกพง"
+    },
+    {
+      "thai_name": "นกพงใหญ่พันธุ์อินเดีย",
+      "scientific_name": "Acrocephalus stentoreus",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกพง"
+    },
+    {
+      "thai_name": "นกหางนาค",
+      "scientific_name": "Megalurus palustris",
+      "status": "",
+      "group": "นกกระจ้อยอาศัยในหญ้า"
+    },
+    {
+      "thai_name": "นกพงตั๊กแตนท้ายทอยสีเทา",
+      "scientific_name": "Locustella certhiola",
+      "status": "นกอพยพ",
+      "group": "นกกระจ้อยอาศัยในหญ้า"
+    },
+    {
+      "thai_name": "นกพงตั๊กแตนอกลาย",
+      "scientific_name": "Locustella lanceolata",
+      "status": "นกอพยพ",
+      "group": "นกกระจ้อยอาศัยในหญ้า"
+    },
+    {
+      "thai_name": "นกกระจ้อยสีน้ำตาล",
+      "scientific_name": "Locustella luteoventris",
+      "status": "นกอพยพ หายาก",
+      "group": "นกกระจ้อยอาศัยในหญ้า"
+    },
+    {
+      "thai_name": "นกกระจ้อยพันธุ์จีน",
+      "scientific_name": "Locustella tacsanowskia",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกกระจ้อยอาศัยในหญ้า"
+    },
+    {
+      "thai_name": "นกกระจ้อยอกเทา",
+      "scientific_name": "Locustella davidi",
+      "status": "นกอพยพ",
+      "group": "นกกระจ้อยอาศัยในหญ้า"
+    },
+    {
+      "thai_name": "นกกระจ้อยอกเทา",
+      "scientific_name": "Locustella thoracica",
+      "status": "นกพลัดหลง",
+      "group": "นกกระจ้อยอาศัยในหญ้า"
+    },
+    {
+      "thai_name": "นกกระจ้อยเขาสูง",
+      "scientific_name": "Locustella mandelli",
+      "status": "",
+      "group": "นกกระจ้อยอาศัยในหญ้า"
+    },
+    {
+      "thai_name": "จู๋เต้นจิ๋ว",
+      "scientific_name": "Pnoepyga pusilla",
+      "status": "",
+      "group": "จู๋เต้นจิ๋ว"
+    },
+    {
+      "thai_name": "นกเจ้าฟ้าหญิงสิรินธร",
+      "scientific_name": "Pseudochelidon sirintarae",
+      "status": "สูญพันธุ์ไปจากธรรมชาติแล้วในประเทศไทย ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นทรายสีน้ำตาล",
+      "scientific_name": "Riparia chinensis",
+      "status": "",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นทรายสร้อยคอดำ",
+      "scientific_name": "Riparia riparia",
+      "status": "นกอพยพ",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นทรายสีจาง",
+      "scientific_name": "Riparia diluta",
+      "status": "หายาก",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นผาสีคล้ำ",
+      "scientific_name": "Ptyonoprogne concolor",
+      "status": "",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นบ้าน",
+      "scientific_name": "Hirundo rustica",
+      "status": "นกอพยพ",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นหางลวด",
+      "scientific_name": "Hirundo smithii",
+      "status": "",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นแปซิฟิค",
+      "scientific_name": "Hirundo tahitica",
+      "status": "",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นตะโพกแดง",
+      "scientific_name": "Cecropis daurica",
+      "status": "นกอพยพ",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นลาย",
+      "scientific_name": "Cecropis striolata",
+      "status": "",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นท้องแดง",
+      "scientific_name": "Cecropis badia",
+      "status": "",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นมาตินพันธุ์ไซบีเรีย",
+      "scientific_name": "Delichon urbicum",
+      "status": "นกอพยพ หายาก",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นมาตินพันธุ์เอเชียใต้",
+      "scientific_name": "Delichon dasypus",
+      "status": "นกอพยพ",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกนางแอ่นมาตินพันธุ์เนปาล",
+      "scientific_name": "Delichon nipalensis",
+      "status": "พบยากมาก",
+      "group": "นกนางแอ่น"
+    },
+    {
+      "thai_name": "นกปรอดดำปีกขาว",
+      "scientific_name": "Brachypodius melanoleucos",
+      "status": "หายาก",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดหงอนหลังลาย",
+      "scientific_name": "Brachypodius eutilotus",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดทอง",
+      "scientific_name": "Brachypodius atriceps",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดเล็กท้องเทา",
+      "scientific_name": "Rubigula erythropthalmos",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดท้องสีเทา",
+      "scientific_name": "Rubigula cyaniventris",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดอกลายเกล็ด",
+      "scientific_name": "Rubigula squamata",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดเหลืองหัวจุก",
+      "scientific_name": "Rubigula flaviventris",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดหงอนปากหนา",
+      "scientific_name": "Spizixos canifrons",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดแม่ทะ",
+      "scientific_name": "Pycnonotus zeylanicus",
+      "status": "หายาก ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดลาย",
+      "scientific_name": "Pycnonotus striatus",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดก้นแดง",
+      "scientific_name": "Pycnonotus cafer",
+      "status": "นกพลัดหลง",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดหัวโขน",
+      "scientific_name": "Pycnonotus jocosus",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดหัวโขนก้นเหลือง",
+      "scientific_name": "Pycnonotus xanthorrhous",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดจีน",
+      "scientific_name": "Pycnonotus sinensis",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดหัวสีเขม่า",
+      "scientific_name": "Pycnonotus aurigaster",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดคอลาย",
+      "scientific_name": "Pycnonotus finlaysoni",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดหัวตาขาว",
+      "scientific_name": "Pycnonotus flavescens",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดหน้านวล",
+      "scientific_name": "Pycnonotus goiavier",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดสีไพลใหญ่",
+      "scientific_name": "Pycnonotus plumosus",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดสวน",
+      "scientific_name": "Pycnonotus blanfordi",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดสวน",
+      "scientific_name": "Pycnonotus conradi",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดสีน้ำตาลตาขาว",
+      "scientific_name": "Pycnonotus simplex",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดสีน้ำตาลตาแดง",
+      "scientific_name": "Pycnonotus brunneus",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดหลังฟู",
+      "scientific_name": "Tricholestes criniger",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดสีคล้ำใต้คอเหลือง",
+      "scientific_name": "Alophoixus finschii",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดโอ่งหน้าผากเทา",
+      "scientific_name": "Alophoixus flaveolus",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดโอ่งเมืองเหนือ",
+      "scientific_name": "Alophoixus pallidus",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดโอ่งท้องสีน้ำตาล",
+      "scientific_name": "Alophoixus ochraceus",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดโอ่งแก้มเทา",
+      "scientific_name": "Alophoixus bres",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดโอ่งไร้หงอน",
+      "scientific_name": "Alophoixus phaeocephalus",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดหงอนตาขาว",
+      "scientific_name": "Iole crypta",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดเล็กตาขาว",
+      "scientific_name": "Iole propinqua",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดเล็กสีไพลตาแดง",
+      "scientific_name": "Iole virescens",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดดำ",
+      "scientific_name": "Hypsipetes leucocephalus",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดเทาหัวขาว",
+      "scientific_name": "Hypsipetes thompsoni",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดสีขี้เถ้า",
+      "scientific_name": "Hemixos flavala",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดสีขี้เถ้า",
+      "scientific_name": "Hemixos cinereus",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดสีน้ำตาลแดง",
+      "scientific_name": "Hemixos castanonotus",
+      "status": "นกพลัดหลง",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดภูเขา",
+      "scientific_name": "Ixos mcclellandii",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกปรอดหลังเขียวอกลาย",
+      "scientific_name": "Ixos malaccensis",
+      "status": "",
+      "group": "นกปรอด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดคอสีเทา",
+      "scientific_name": "Phylloscopus maculipennis",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดแถบปีกสีส้ม",
+      "scientific_name": "Phylloscopus pulcher",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดธรรมดา",
+      "scientific_name": "Phylloscopus inornatus",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดพันธุ์หิมาลัย",
+      "scientific_name": "Phylloscopus humei",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดพันธุ์จีน",
+      "scientific_name": "Phylloscopus yunnanensis",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดตะโพกเหลืองคิ้วเหลือง",
+      "scientific_name": "Phylloscopus proregulus",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดตะโพกเหลืองเสฉวน",
+      "scientific_name": "Phylloscopus forresti",
+      "status": "",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดปากหนา",
+      "scientific_name": "Phylloscopus schwarzi",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดอกลายเหลือง",
+      "scientific_name": "Phylloscopus armandii",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดสีคล้ำ",
+      "scientific_name": "Phylloscopus fuscatus",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดท้องสีน้ำตาล",
+      "scientific_name": "Phylloscopus subaffinis",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดชิฟแชฟ",
+      "scientific_name": "Phylloscopus collybita",
+      "status": "นกพลัดหลง",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดหัวมงกุฎ",
+      "scientific_name": "Phylloscopus coronatus",
+      "status": "นกอพยพ นกอพยพผ่าน",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจ้อยแก้มเทา",
+      "scientific_name": "Phylloscopus poliogenys",
+      "status": "",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกแว่นตาเหลืองหัวเทา",
+      "scientific_name": "Phylloscopus tephrocephalus",
+      "status": "นกอพยพ หายาก",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกแว่นตาเหลืองปีกแถบกว้าง",
+      "scientific_name": "Phylloscopus valentini",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจ้อยวงตาสีทองพันธุ์จีน*",
+      "scientific_name": "Phylloscopus omeiensis",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกแว่นตาเหลืองคิ้วสั้น",
+      "scientific_name": "Phylloscopus soror",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดเขียวคล้ำ",
+      "scientific_name": "Phylloscopus trochiloides",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดเขียวปีกสองแถบ",
+      "scientific_name": "Phylloscopus plumbeitarsus",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดขาสีเนื้อ",
+      "scientific_name": "Phylloscopus tenellipes",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดซาคาลิน",
+      "scientific_name": "Phylloscopus borealoides",
+      "status": "",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดพันธุ์ญี่ปุ่น",
+      "scientific_name": "Phylloscopus xanthodryas",
+      "status": "นกพลัดหลง",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดขั้วโลกเหนือ",
+      "scientific_name": "Phylloscopus borealis",
+      "status": "นกอพยพ นกอพยพผ่าน",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดคัมชัตกา",
+      "scientific_name": "Phylloscopus examinandus",
+      "status": "",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจ้อยกระหม่อมแดง",
+      "scientific_name": "Phylloscopus castaniceps",
+      "status": "",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดคิ้วดำท้องขาว",
+      "scientific_name": "Phylloscopus cantator",
+      "status": "นกอพยพ หายาก",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดคิ้วดำท้องเหลือง",
+      "scientific_name": "Phylloscopus ricketti",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดหางขาวใหญ่",
+      "scientific_name": "Phylloscopus reguloides",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดหางขาวใหญ่",
+      "scientific_name": "Phylloscopus claudiae",
+      "status": "นกอพยพ",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดหางขาวตะวันออก",
+      "scientific_name": "Phylloscopus goodsoni",
+      "status": "นกพลัดหลง",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดหางขาวเล็ก",
+      "scientific_name": "Phylloscopus intensior",
+      "status": "",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดหางขาวท้องเหลือง",
+      "scientific_name": "Phylloscopus ogilviegranti",
+      "status": "",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจิ๊ดภูเขา",
+      "scientific_name": "Phylloscopus trivirgatus",
+      "status": "นกพลัดหลง",
+      "group": "นกกระจิ๊ด"
+    },
+    {
+      "thai_name": "นกกระจ้อยสีไพล",
+      "scientific_name": "Urosphena pallidipes",
+      "status": "",
+      "group": "นกกระจ้อย (อาศัยในพุ่มไม้)"
+    },
+    {
+      "thai_name": "นกกระจ้อยหัวลาย",
+      "scientific_name": "Urosphena squameiceps",
+      "status": "นกอพยพ",
+      "group": "นกกระจ้อย (อาศัยในพุ่มไม้)"
+    },
+    {
+      "thai_name": "นกจุนจู๋ท้องเทา",
+      "scientific_name": "Tesia cyaniventer",
+      "status": "หายากมาก",
+      "group": "นกกระจ้อย (อาศัยในพุ่มไม้)"
+    },
+    {
+      "thai_name": "นกจุนจู๋หัวเหลือง",
+      "scientific_name": "Tesia olivea",
+      "status": "",
+      "group": "นกกระจ้อย (อาศัยในพุ่มไม้)"
+    },
+    {
+      "thai_name": "นกกระจ้อยใหญ่",
+      "scientific_name": "Cettia major",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกกระจ้อย (อาศัยในพุ่มไม้)"
+    },
+    {
+      "thai_name": "นกจุนจู๋หัวสีตาล",
+      "scientific_name": "Cettia castaneocoronata",
+      "status": "",
+      "group": "นกกระจ้อย (อาศัยในพุ่มไม้)"
+    },
+    {
+      "thai_name": "นกกระจ้อยคอขาว",
+      "scientific_name": "Abroscopus superciliaris",
+      "status": "",
+      "group": "นกกระจ้อย (อาศัยในพุ่มไม้)"
+    },
+    {
+      "thai_name": "นกกระจ้อยคอดำ",
+      "scientific_name": "Abroscopus albogularis",
+      "status": "หายาก",
+      "group": "นกกระจ้อย (อาศัยในพุ่มไม้)"
+    },
+    {
+      "thai_name": "นกกระจิบภูเขา",
+      "scientific_name": "Phyllergates cucullatus",
+      "status": "",
+      "group": "นกกระจ้อย (อาศัยในพุ่มไม้)"
+    },
+    {
+      "thai_name": "นกกระจ้อยนักร้อง",
+      "scientific_name": "Horornis canturians",
+      "status": "",
+      "group": "นกกระจ้อย (อาศัยในพุ่มไม้)"
+    },
+    {
+      "thai_name": "นกกระจ้อยเหลืองไพล",
+      "scientific_name": "Horornis vulcanius",
+      "status": "",
+      "group": "นกกระจ้อย (อาศัยในพุ่มไม้)"
+    },
+    {
+      "thai_name": "นกกระจ้อยเหลืองไพล",
+      "scientific_name": "Horornis flavolivaceus",
+      "status": "นกอพยพ",
+      "group": "นกกระจ้อย (อาศัยในพุ่มไม้)"
+    },
+    {
+      "thai_name": "นกติ๊ดหัวแดง",
+      "scientific_name": "Aegithalos concinnus",
+      "status": "",
+      "group": "นกติ๊ดหางยาว"
+    },
+    {
+      "thai_name": "นกคอขาวน้อย",
+      "scientific_name": "Sylvia curruco",
+      "status": "นกอพยพ หายาก",
+      "group": "นกคอขาวน้อยและนกปากนกแก้ว"
+    },
+    {
+      "thai_name": "นกกินแมลงตาเหลือง",
+      "scientific_name": "Chrysomma sinense",
+      "status": "",
+      "group": "นกคอขาวน้อยและนกปากนกแก้ว"
+    },
+    {
+      "thai_name": "นกปากนกแก้วหัวเทา",
+      "scientific_name": "Psittiparus gularis",
+      "status": "",
+      "group": "นกคอขาวน้อยและนกปากนกแก้ว"
+    },
+    {
+      "thai_name": "นกปากนกแก้วหัวสีส้ม",
+      "scientific_name": "Psittiparus bakeri",
+      "status": "นกพลัดหลง",
+      "group": "นกคอขาวน้อยและนกปากนกแก้ว"
+    },
+    {
+      "thai_name": "นกปากนกแก้วอกลาย",
+      "scientific_name": "Paradoxornis guttaticollis",
+      "status": "",
+      "group": "นกคอขาวน้อยและนกปากนกแก้ว"
+    },
+    {
+      "thai_name": "นกปากนกแก้วคิ้วดำ",
+      "scientific_name": "Chleuasicus atrosuperciliaris",
+      "status": "หายาก",
+      "group": "นกคอขาวน้อยและนกปากนกแก้ว"
+    },
+    {
+      "thai_name": "นกปากนกแก้วหูเทา",
+      "scientific_name": "Suthola nipalensis",
+      "status": "",
+      "group": "นกคอขาวน้อยและนกปากนกแก้ว"
+    },
+    {
+      "thai_name": "นกปากนกแก้วหางสั้น",
+      "scientific_name": "Neosuthora davidiana'",
+      "status": "หายาก",
+      "group": "นกคอขาวน้อยและนกปากนกแก้ว"
+    },
+    {
+      "thai_name": "นกภูหงอนหัวน้ำตาลแดง",
+      "scientific_name": "Yuhina castaniceps",
+      "status": "",
+      "group": "นกแว่นตาขาว"
+    },
+    {
+      "thai_name": "นกภูหงอนท้องขาว",
+      "scientific_name": "Yuhina torqueola",
+      "status": "",
+      "group": "นกแว่นตาขาว"
+    },
+    {
+      "thai_name": "นกภูหงอนวงตาขาว",
+      "scientific_name": "Yuhina flavicollis",
+      "status": "",
+      "group": "นกแว่นตาขาว"
+    },
+    {
+      "thai_name": "นกภูหงอนพม่า",
+      "scientific_name": "Yuhina humilis",
+      "status": "",
+      "group": "นกแว่นตาขาว"
+    },
+    {
+      "thai_name": "นกแว่นตาขาวสีข้างแดง",
+      "scientific_name": "Zosterops erythropleurus",
+      "status": "นกอพยพ",
+      "group": "นกแว่นตาขาว"
+    },
+    {
+      "thai_name": "นกแว่นตาขาวสีทอง",
+      "scientific_name": "Zosterops palpebrosus",
+      "status": "",
+      "group": "นกแว่นตาขาว"
+    },
+    {
+      "thai_name": "นกแว่นตาขาวสีเหลืองปักษ์ใต้",
+      "scientific_name": "Zosterops auriventer",
+      "status": "",
+      "group": "นกแว่นตาขาว"
+    },
+    {
+      "thai_name": "นกแว่นตาขาวหลังเขียว",
+      "scientific_name": "Zosterops simplex",
+      "status": "",
+      "group": "นกแว่นตาขาว"
+    },
+    {
+      "thai_name": "นกกินแมลงกระหม่อมแดง",
+      "scientific_name": "Timalia pileata",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงอกเหลือง",
+      "scientific_name": "Mixornis gularis",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงหลังฟู",
+      "scientific_name": "Macronous ptilosus",
+      "status": "หายาก มีแนวโน้มลดลง",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงหัวสีทอง",
+      "scientific_name": "Cyanoderma chrysaeum",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงปีกแดง",
+      "scientific_name": "Cyanoderma erythropterum",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงหน้าผากน้ำตาล (หิมาลัย)",
+      "scientific_name": "Cyanoderma ambiguum",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงหน้าผากน้ำตาล",
+      "scientific_name": "Cyanoderma rufifrons",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกจู๋เต้น หางยาว",
+      "scientific_name": "Spelaeornis chocolatinus",
+      "status": "นกพลัดหลง",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกจู๋เต้นหางยาว",
+      "scientific_name": "Spelaeornis reptatus",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกระวังไพรปากแดงยาว",
+      "scientific_name": "Pomatorhinus ochraceiceps",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกระวังไพรปากแดงสั้น",
+      "scientific_name": "Pomatorhinus ferruginosus",
+      "status": "หายาก",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกระวังไพรปากเหลือง",
+      "scientific_name": "Pomatorhinus schisticeps",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกระวังไพรหลังแดง",
+      "scientific_name": "Pomatorhinus montanus",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกระวังไพรปากยาว",
+      "scientific_name": "Megapomatorhinus hypoleucos",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกระวังไพรแก้มสีน้ำตาล",
+      "scientific_name": "Megapomatorhinus erythrogenys",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงคอดำ",
+      "scientific_name": "Stachyris nigricollis",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงตะโพกแดง",
+      "scientific_name": "Stachyris maculata",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงคอเทา",
+      "scientific_name": "Stachyris nigriceps",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงตาขาว",
+      "scientific_name": "Stachyris poliocephala",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงหูขาว",
+      "scientific_name": "Stachyris leucotis",
+      "status": "หายาก",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงคอลาย",
+      "scientific_name": "Stachyris striolata",
+      "status": "",
+      "group": "นกกินแมลงและนกกะราง"
+    },
+    {
+      "thai_name": "นกกินแมลงหัวสีน้ำตาล",
+      "scientific_name": "Malacopteron magnirostre",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกกินแมลงหัวสีคล้ำ",
+      "scientific_name": "Malacopteron affine",
+      "status": "หายาก",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกกินแมลงหัวแดงเล็ก",
+      "scientific_name": "Malacopteron cinereum",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกกินแมลงหัวแดงใหญ่",
+      "scientific_name": "Malacopteron magnum",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกเสือแมลงหัวขาว",
+      "scientific_name": "Gampsorhynchus torquatus",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกมุ่นรกหัวน้ำตาลแดง",
+      "scientific_name": "Schoeniparus castaneceps",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกมุ่นรกคอแดง",
+      "scientific_name": "Schoeniparus rufogularis",
+      "status": "หายาก",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกมุ่นรกหน้าผากสีน้ำตาล",
+      "scientific_name": "Schoeniparus dubius",
+      "status": "นกพลัดหลง",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกจาบดินอกลาย",
+      "scientific_name": "Pellorneum ruficeps",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกจาบดินหัวดำ",
+      "scientific_name": "Pellorneum capistratum",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกจาบดินสีน้ำตาลคอลาย",
+      "scientific_name": "Pellorneum albiventre",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกกินแมลงป่าอกสีน้ำตาล",
+      "scientific_name": "Pellorneum tickelli",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกกินแมลงป่าหางสั้น",
+      "scientific_name": "Pellorneum malaccense",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกกินแมลงป่าชายเลน",
+      "scientific_name": "Pellorneum rostratum",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกกินแมลงสีน้ำตาลแดง",
+      "scientific_name": "Pellorneum bicolor",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกจู๋เต้นลาย",
+      "scientific_name": "Kenopia striata",
+      "status": "หายาก",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกจู๋เต้นคิ้วยาว",
+      "scientific_name": "Napothera epilepidota",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกกินแมลงป่าฝน",
+      "scientific_name": "Turdinus abbotti",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกกินแมลงปากหนา",
+      "scientific_name": "Turdinus sepiarius",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกจู๋เต้นใหญ่",
+      "scientific_name": "Turdinus macrodactylus",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกจู๋เต้นเขาหินปูน",
+      "scientific_name": "Turdinus crispifrons",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกจู๋เต้นหางสั้น",
+      "scientific_name": "Turdinus brevicaudatus",
+      "status": "",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกพงหญ้า",
+      "scientific_name": "Graminicola striatus",
+      "status": "สูญพันธุ์ไปจากธรรมชาติแล้วในประเทศไทย",
+      "group": "นกมุ่นรกและนกจาบดิน"
+    },
+    {
+      "thai_name": "นกมุ่นรกสีน้ำตาล",
+      "scientific_name": "Alcippe brunneicauda",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกมุ่นรกตาขาว",
+      "scientific_name": "Alcippe poioicephala",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกมุ่นรกตาแดง",
+      "scientific_name": "Alcippe fratercula",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกมุ่นรกภูเขา",
+      "scientific_name": "Alcippe peracensis",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกมุ่นรกคิ้วดำ",
+      "scientific_name": "Alcippe grotei",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกขัติยา",
+      "scientific_name": "Cutia nipalensis",
+      "status": "หายาก",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางหัวหงอก",
+      "scientific_name": "Garrulax leucolophus",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางสร้อยคอเล็ก",
+      "scientific_name": "Garrulax monileger",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางสีดำ",
+      "scientific_name": "Garrulax lugubris",
+      "status": "หายาก",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางอกสีน้ำตาลไหม้",
+      "scientific_name": "Garrulax strepitans",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางอกลาย",
+      "scientific_name": "Garrulax merulinus",
+      "status": "หายากมาก",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางสร้อยคอใหญ่",
+      "scientific_name": "Ianthocincla pectoralis",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางคอดำ",
+      "scientific_name": "Ianthocincla chinensis",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางวงตาขาว",
+      "scientific_name": "Ianthocincla mitrata",
+      "status": "หายาก",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางคิ้วขาว",
+      "scientific_name": "Ianthocincla sannio",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางหัวแดง",
+      "scientific_name": "Trochalopteron melanostigma",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางหัวแดงมลายู*",
+      "scientific_name": "Trochalopteron peninsulae",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางหางแดง",
+      "scientific_name": "Trochalopteron milnei",
+      "status": "หายาก",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกหางรำดำ",
+      "scientific_name": "Heterophasia melanoleuca",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกหางรำหางยาว −",
+      "scientific_name": "Heterophasia picaoides",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรองทองแก้มขาว",
+      "scientific_name": "Leiothrix argentauris",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกหางรำหลังแดง",
+      "scientific_name": "Minla annectens",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกกะรางแก้มแดง",
+      "scientific_name": "Liocichla ripponi",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกปีกลายตาขาว",
+      "scientific_name": "Actinodura ramsayi",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกศิวะปีกสีฟ้า",
+      "scientific_name": "Actinodura cyanouroptera",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกศิวะหางสีตาล",
+      "scientific_name": "Actinodura strigula",
+      "status": "",
+      "group": "นกจุนจู๋ท้อง"
+    },
+    {
+      "thai_name": "นกไต่ผา",
+      "scientific_name": "Tichodroma muraria",
+      "status": "นกพลัดหลง",
+      "group": "นกไต่ผา"
+    },
+    {
+      "thai_name": "นกไต่ไม้ท้องสีเม็ดมะขาม",
+      "scientific_name": "Sitta cinnamoventris",
+      "status": "",
+      "group": "นกไต่ไม้"
+    },
+    {
+      "thai_name": "นกไต่ไม้ท้องสีส้ม",
+      "scientific_name": "Sitta neglecta",
+      "status": "",
+      "group": "นกไต่ไม้"
+    },
+    {
+      "thai_name": "นกไต่ไม้โคนหางสีน้ำตาล",
+      "scientific_name": "Sitta nagaensis",
+      "status": "",
+      "group": "นกไต่ไม้"
+    },
+    {
+      "thai_name": "นกไต่ไม้หน้าผากกำมะหยี่",
+      "scientific_name": "Sitta frontalis",
+      "status": "",
+      "group": "นกไต่ไม้"
+    },
+    {
+      "thai_name": "นกไต่ไม้สีน้ำเงิน",
+      "scientific_name": "Sitta azurea",
+      "status": "นกพลัดหลง",
+      "group": "นกไต่ไม้"
+    },
+    {
+      "thai_name": "นกไต่ไม้ใหญ่",
+      "scientific_name": "Sitta magna",
+      "status": "ใกล้สูญพันธุ์ทั่วโลก",
+      "group": "นกไต่ไม้"
+    },
+    {
+      "thai_name": "นกไต่ไม้สีสวย",
+      "scientific_name": "Sitta formosa",
+      "status": "",
+      "group": "นกไต่ไม้"
+    },
+    {
+      "thai_name": "นกเปลือกไม้",
+      "scientific_name": "Certhia manipurensis",
+      "status": "",
+      "group": "นกเปลือกไม้"
+    },
+    {
+      "thai_name": "นกจู๋เต้นลายจุด",
+      "scientific_name": "Elachura formosa",
+      "status": "",
+      "group": "นกจู๋เต้นลายจุด"
+    },
+    {
+      "thai_name": "นกมุดน้ำ",
+      "scientific_name": "Cinclus pallasii",
+      "status": "หายาก",
+      "group": "นกมุดน้ำ"
+    },
+    {
+      "thai_name": "นกเอี้ยงดำปักษ์ใต้",
+      "scientific_name": "Aplonis panayensis",
+      "status": "",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกเอี้ยงหัวสีทอง",
+      "scientific_name": "Ampeliceps coronatus",
+      "status": "",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกขุนทอง",
+      "scientific_name": "Gracula religiosa",
+      "status": "",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกกิ้งโครงพันธุ์ยุโรป",
+      "scientific_name": "Sturnus vulgaris",
+      "status": "นกอพยพ หายาก",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกกิ้งโครงสีกุหลาบ",
+      "scientific_name": "Pastor roseus",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกกิ้งโครงแกลบหลังม่วงดำ",
+      "scientific_name": "Agropsar sturninus",
+      "status": "นกประจำถิ่น นกอพยพผ่าน",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกกิ้งโครงแกลบแก้มสีน้ำตาลแดง",
+      "scientific_name": "Agropsar philippensis",
+      "status": "นกพลัดหลง",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกกิ้งโครงคอดำ",
+      "scientific_name": "Gracupica nigricollis",
+      "status": "",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกเอี้ยงด่าง",
+      "scientific_name": "Gracupica contra",
+      "status": "",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกกิ้งโครงแกลบปีกขาว",
+      "scientific_name": "Sturnia sinensis",
+      "status": "นกอพยพ",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกเอี้ยงพราหมณ์",
+      "scientific_name": "Sturnia pagodarum",
+      "status": "นกพลัดหลง",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกกิ้งโครงแกลบหัวเทา",
+      "scientific_name": "Sturnia malabarica",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกกื้งโครงปากแดง",
+      "scientific_name": "Spodiopsar sericeus",
+      "status": "นกพลัดหลง",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกกิ้งโครงแก้มขาว",
+      "scientific_name": "Spodiopsar cineraceus",
+      "status": "นกพลัดหลง",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกเอี้ยงสาริกา",
+      "scientific_name": "Acridotheres tristis",
+      "status": "กำลังขยายถิ่นจากการนำเข้ามา",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกกิ้งโครงหัวสีนวล",
+      "scientific_name": "Acridotheres burmannicus",
+      "status": "",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกเอี้ยงควาย",
+      "scientific_name": "Acridotheres fuscus",
+      "status": "",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกเอี้ยงชวา",
+      "scientific_name": "Acridotheres javanicus",
+      "status": "ชนิดพันธุ์ต่างถิ่น",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกเอี้ยงหงอน",
+      "scientific_name": "Acridotheres grandis",
+      "status": "",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกเอี้ยงก้นลาย",
+      "scientific_name": "Acridotheres cristatellus",
+      "status": "",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกกิ้งโครงปีกลายจุด",
+      "scientific_name": "Saroglossa spilopterus",
+      "status": "นกอพยพ หายาก",
+      "group": "นกเอี้ยงและนกกิ้งโครง"
+    },
+    {
+      "thai_name": "นกเดินดงหลังสีไพล",
+      "scientific_name": "Zoothera dixoni",
+      "status": "นกอพยพ",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงหิมาลัย",
+      "scientific_name": "Zoothera salimalii",
+      "status": "นกอพยพ",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงเล็กปากยาว",
+      "scientific_name": "Zoothera marginata",
+      "status": "",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงลายเสือใหญ่",
+      "scientific_name": "Zoothera aurea",
+      "status": "",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงลายเสือ",
+      "scientific_name": "Zoothera dauma",
+      "status": "นกอพยพ นกประจำถิ่น",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกปีกแพรสีม่วง",
+      "scientific_name": "Cochoa purpurea",
+      "status": "หายาก",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกปีกแพรสีเขียว",
+      "scientific_name": "Cochoa viridis",
+      "status": "",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงสีเทาดำ",
+      "scientific_name": "Geokichla sibirica",
+      "status": "นกอพยพ",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงหัวน้ำตาลแดง",
+      "scientific_name": "Geokichla interpres",
+      "status": "หายาก",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงหัวสีส้ม",
+      "scientific_name": "Geokichla citrina",
+      "status": "นกอพยพ",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงสีดำ",
+      "scientific_name": "Turdus mandarinus",
+      "status": "",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงปีกเทา",
+      "scientific_name": "Turdus boulboul",
+      "status": "นกอพยพ หายาก",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงพันธุ์ญี่ปุ่น",
+      "scientific_name": "Turdus cardis",
+      "status": "นกพลัดหลง",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงอกดำ",
+      "scientific_name": "Turdus dissimilis",
+      "status": "นกอพยพ หายาก",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงอกเทา",
+      "scientific_name": "Turdus feae",
+      "status": "นกอพยพ หายาก",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงสีคล้ำ",
+      "scientific_name": "Turdus obscurus",
+      "status": "นกอพยพ",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงสีน้ำตาลแดง",
+      "scientific_name": "Turdus rubrocanus",
+      "status": "นกอพยพ หายาก",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงคอดำ",
+      "scientific_name": "Turdus atrogularis",
+      "status": "นกอพยพ หายาก",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงคอสีเข้ม",
+      "scientific_name": "Turdus ruficollis",
+      "status": "นกอพยพ หายากมาก",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงอกลายแดง",
+      "scientific_name": "Turdus eunomus",
+      "status": "",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกเดินดงอกลาย",
+      "scientific_name": "Turdus naumanni",
+      "status": "นกพลัดหลง",
+      "group": "นกเดินดง"
+    },
+    {
+      "thai_name": "นกจับแมลงสีคล้ำ",
+      "scientific_name": "Muscicapa sibirica",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงสีน้ำตาลแดง",
+      "scientific_name": "Muscicapa ferruginea",
+      "status": "นกอพยพ นกอพยพผ่าน",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงสีน้ำตาล",
+      "scientific_name": "Muscicapa dauurica",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงอกสีน้ำตาล",
+      "scientific_name": "Muscicapa muttui",
+      "status": "หายากมาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงสีน้ำตาลท้องลาย",
+      "scientific_name": "Muscicapa williamsoni",
+      "status": "นกประจำถิ่น นกอพยพผ่าน",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกกางเขนบ้าน",
+      "scientific_name": "Copsychus saularis",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกกางเขนดงหางแดง",
+      "scientific_name": "Copsychus pyrropygus",
+      "status": "หายาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกกางเขนดง",
+      "scientific_name": "Copsychus malabaricus",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงสร้อยคอขาว",
+      "scientific_name": "Anthipes monileger",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงคอขาวหน้าแดง",
+      "scientific_name": "Anthipes solitaris",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงสีคล้ำหางแถบขาว",
+      "scientific_name": "Cyornis concretus",
+      "status": "หายาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงอกสีฟ้า",
+      "scientific_name": "Cyornis hainanus",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงสีฟ้าอ่อน",
+      "scientific_name": "Cyornis unicolor",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงคอสีน้ำเงินเข้ม",
+      "scientific_name": "Cyornis rubeculoides",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงพันธุ์จีน",
+      "scientific_name": "Cyornis glaucicomans",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงปากยาว",
+      "scientific_name": "Cyornis magnirostris",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงคอน้ำตาลแดง",
+      "scientific_name": "Cyornis banyumas",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงป่าพรุ",
+      "scientific_name": "Cyornis turcosus",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงอกส้มท้องขาว",
+      "scientific_name": "Cyornis sumatrensis",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงป่าโกงกาง",
+      "scientific_name": "Cyornis rufigastra",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงอกสีน้ำตาลอ่อน",
+      "scientific_name": "Cyornis brunneatus",
+      "status": "นกอพยพผ่าน หายาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงอกเทา",
+      "scientific_name": "Cyornis umbratilis",
+      "status": "หายาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงอกสีเนื้อ",
+      "scientific_name": "Cyornis olivaceus",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกนิลตวาใหญ่",
+      "scientific_name": "Niltava grandis",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกนิลตวาเล็ก",
+      "scientific_name": "Niltava macgrigoriae",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกนิลตวาท้องสีส้มพันธุ์จีน",
+      "scientific_name": "Niltava davidi",
+      "status": "นกอพยพ หายาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกนิลตวาท้องสีส้มคอดำ",
+      "scientific_name": "Niltava sundara",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกนิลตวาท้องสีส้ม",
+      "scientific_name": "Niltava vivida",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงสีฟ้าท้องขาว",
+      "scientific_name": "Cyanoptila cyanomelana",
+      "status": "นกอพยพผ่าน",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงสีฟ้าท้องขาว",
+      "scientific_name": "Cyanoptila cumatilis",
+      "status": "นกอพยพผ่าน",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงสีฟ้า",
+      "scientific_name": "Eumyias thalassinus",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกปีกสั้นเล็ก",
+      "scientific_name": "Brachypteryx leucophrys",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกปีกสั้นสีน้ำเงิน",
+      "scientific_name": "Brachypteryx cruralis",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนน้อยหางแดง",
+      "scientific_name": "Larvivora sibilans",
+      "status": "นกอพยพ หายาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนน้อยพันธุ์ญี่ปุ่น",
+      "scientific_name": "Larvivora akahige",
+      "status": "หายากมาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนน้อยไซบีเรีย",
+      "scientific_name": "Larvivora cyane",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนแปลง",
+      "scientific_name": "Luscinia phaenicuroides",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกคอมรกต",
+      "scientific_name": "Luscinia svecica",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเอี้ยงถ้ำ",
+      "scientific_name": "Myophonus caeruleus",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกกางเขนน้ำหัวขาว",
+      "scientific_name": "Enicurus leschenaulti",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกกางเขนน้ำหลังแดง",
+      "scientific_name": "Enicurus ruficapillus",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกกางเขนน้ำหลังดำ",
+      "scientific_name": "Enicurus immaculatus",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกกางเขนน้ำหลังเทา",
+      "scientific_name": "Enicurus schistaceus",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนน้อยอกเพลิง",
+      "scientific_name": "Calliope pectardens",
+      "status": "นกพลัดหลง",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนน้อยอกดำ",
+      "scientific_name": "Calliope obscura",
+      "status": "นกพลัดหลง",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกคอทับทิม",
+      "scientific_name": "Calliope calliope",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกคอทับทิมอกดำ",
+      "scientific_name": "Calliope tschebaiewi",
+      "status": "นกพลัดหลง",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนสีฟ้าหางขาว",
+      "scientific_name": "Myiomela leucura",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนน้ำเงิน",
+      "scientific_name": "Cinclidium frontale",
+      "status": "สถานะไม่แน่นอน",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนน้อยข้างสีส้ม",
+      "scientific_name": "Tarsiger cyanurus",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนน้อยพันธุ์หิมาลัย",
+      "scientific_name": "Tarsiger rufilatus",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนน้อยสีทอง",
+      "scientific_name": "Tarsiger chrysaeus",
+      "status": "นกอพยพ หายาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงตะโพกเหลือง",
+      "scientific_name": "Ficedula zanthopygia",
+      "status": "นกอพยพผ่าน",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงหลังสีเขียว",
+      "scientific_name": "Ficedula elisae",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงคิ้วเหลือง",
+      "scientific_name": "Ficedula narcissina",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงดำอกสีส้ม",
+      "scientific_name": "Ficedula mugimaki",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงหลังสีเทา",
+      "scientific_name": "Ficedula erithacus",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงหน้าดำคอขาว",
+      "scientific_name": "Ficedula tricolor",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงหน้าผากขาว",
+      "scientific_name": "Ficedula hyperythra",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงสีฟ้าจิ๋ว",
+      "scientific_name": "Ficedula hodgsoni",
+      "status": "นกอพยพ หายาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงแถบคอสีส้ม",
+      "scientific_name": "Ficedula strophiata",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงหัวสีฟ้า",
+      "scientific_name": "Ficedula sapphira",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงเล็กขาวดำ",
+      "scientific_name": "Ficedula westermanni",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงสีคราม",
+      "scientific_name": "Ficedula superciliaris",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงคอแดง",
+      "scientific_name": "Ficedula albicilla",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงคอแดง",
+      "scientific_name": "Ficedula parva",
+      "status": "นกพลัดหลง หายาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกจับแมลงอกสีส้ม",
+      "scientific_name": "Ficedula dumetoria",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนสีฟ้าท้ายสีน้ำตาล",
+      "scientific_name": "Phoenicurus frontalis",
+      "status": "นกอพยพ หายาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนเทาหางแดง",
+      "scientific_name": "Phoenicurus fuliginosus",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนหัวขาวท้ายแดง",
+      "scientific_name": "Phoenicurus leucocephalus",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนสีดำ",
+      "scientific_name": "Phoenicurus ochruros",
+      "status": "นกพลัดหลง",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนท้องแดง",
+      "scientific_name": "Phoenicurus auroreus",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกกระเบื้องท้องแดง",
+      "scientific_name": "Monticola rufiventris",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกกระเบื้องคอขาว",
+      "scientific_name": "Monticola gularis",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกกระเบื้องผา",
+      "scientific_name": "Monticola solitarius",
+      "status": "นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกยอดหญ้าหัวดำ",
+      "scientific_name": "Saxicola maurus",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกยอดหญ้าสีดำ",
+      "scientific_name": "Saxicola caprata",
+      "status": "",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกยอดหญ้าหลังดำ",
+      "scientific_name": "Saxicola jerdoni",
+      "status": "หายาก",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกยอดหญ้าสีเทา",
+      "scientific_name": "Saxicola ferreus",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนทะเลทราย",
+      "scientific_name": "Oenanthe isabellina",
+      "status": "นกพลัดหลง",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกเขนทะเลทรายคอดำ",
+      "scientific_name": "Oenanthe deserti",
+      "status": "นกพลัดหลง",
+      "group": "นกจับแมลงและนกเขน"
+    },
+    {
+      "thai_name": "นกกาฝากอกเหลือง",
+      "scientific_name": "Prionochilus maculatus",
+      "status": "",
+      "group": "นกกาฝาก"
+    },
+    {
+      "thai_name": "นกกาฝากอกสีเลือดหมู",
+      "scientific_name": "Prionochilus percussus",
+      "status": "",
+      "group": "นกกาฝาก"
+    },
+    {
+      "thai_name": "นกกาฝากอกแดง",
+      "scientific_name": "Prionochilus thoracicus",
+      "status": "",
+      "group": "นกกาฝาก"
+    },
+    {
+      "thai_name": "นกกาฝากปากหนา",
+      "scientific_name": "Dicaeum agile",
+      "status": "",
+      "group": "นกกาฝาก"
+    },
+    {
+      "thai_name": "นกกาฝากก้นเหลือง",
+      "scientific_name": "Dicaeum chrysorrheum",
+      "status": "",
+      "group": "นกกาฝาก"
+    },
+    {
+      "thai_name": "นกกาฝากท้องเหลือง",
+      "scientific_name": "Dicaeum melanoxanthum",
+      "status": "อาจเป็นนกประจำถิ่น",
+      "group": "นกกาฝาก"
+    },
+    {
+      "thai_name": "นกกาฝากท้องสีส้ม",
+      "scientific_name": "Dicaeum trigonostigma",
+      "status": "",
+      "group": "นกกาฝาก"
+    },
+    {
+      "thai_name": "นกกาฝากสีเรียบ",
+      "scientific_name": "Dicaeum minullum",
+      "status": "",
+      "group": "นกกาฝาก"
+    },
+    {
+      "thai_name": "นกกาฝากอกเพลิง",
+      "scientific_name": "Dicaeum ignipectus",
+      "status": "",
+      "group": "นกกาฝาก"
+    },
+    {
+      "thai_name": "นกสีชมพูสวน",
+      "scientific_name": "Dicaeum cruentatum",
+      "status": "นกประจำถิ่น หายาก",
+      "group": "นกกาฝาก"
+    },
+    {
+      "thai_name": "นกกินปลีแก้มสีทับทิม",
+      "scientific_name": "Chalcoparia singalensis",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีสีเรียบ",
+      "scientific_name": "Anthreptes simplex",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีคอสีน้ำตาล",
+      "scientific_name": "Anthreptes malacensis",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีคอสีน้ำตาลแดง",
+      "scientific_name": "Anthreptes rhodolaemus",
+      "status": "หายาก",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีคอสีม่วง",
+      "scientific_name": "Leptocoma brasiliana",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีคอสีทองแดง",
+      "scientific_name": "Leptocoma calcostetha",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีดำม่วง",
+      "scientific_name": "Cinnyris asiaticus",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีอกเหลือง",
+      "scientific_name": "Cinnyris jugularis",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีแดงหัวไพลิน",
+      "scientific_name": "Aethopyga ignicauda",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีหางยาวคอดำ",
+      "scientific_name": "Aethopyga saturata",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีหางยาวคอสีฟ้า",
+      "scientific_name": "Aethopyga gouldiae",
+      "status": "นกอพยพ",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีหางยาวเขียว",
+      "scientific_name": "Aethopyga nipalensis",
+      "status": "นกประจำถิ่นในภูเขา",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีแดง",
+      "scientific_name": "Aethopyga temminckii",
+      "status": "หายาก",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีคอแดง",
+      "scientific_name": "Aethopyga siparaja",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกกินปลีท้ายทอยน้ำเงิน",
+      "scientific_name": "Kurochkinegramma hypogrammicum",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกปลีกล้วยปากหนา",
+      "scientific_name": "Arachnothera crassirostris",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกปลีกล้วยปากยาว",
+      "scientific_name": "Arachnothera robusta",
+      "status": "หายาก",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกปลีกล้วยเล็ก",
+      "scientific_name": "Arachnothera longirostra",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกปลีกล้วยหูเหลืองเล็ก",
+      "scientific_name": "Arachnothera chrysogenys",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกปลีกล้วยหูเหลืองใหญ่",
+      "scientific_name": "Arachnothera flavigaster",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกปลีกล้วยลาย",
+      "scientific_name": "Arachnothera magna",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกปลีกล้วยท้องเทา",
+      "scientific_name": "Arachnothera modesta",
+      "status": "",
+      "group": "นกกินปลีและนกปลีกล้วย"
+    },
+    {
+      "thai_name": "นกเขียวคราม",
+      "scientific_name": "Irena puella",
+      "status": "",
+      "group": "นกเขียวคราม"
+    },
+    {
+      "thai_name": "นกเขียวก้านตองใหญ่",
+      "scientific_name": "Chloropsis sonnerati",
+      "status": "",
+      "group": "นกเขียวก้านตอง"
+    },
+    {
+      "thai_name": "นกเขียวก้านตองเล็ก",
+      "scientific_name": "Chloropsis cyanopogon",
+      "status": "",
+      "group": "นกเขียวก้านตอง"
+    },
+    {
+      "thai_name": "นกเขียวก้านตองปีกสีฟ้า",
+      "scientific_name": "Chloropsis cochinchinensis",
+      "status": "",
+      "group": "นกเขียวก้านตอง"
+    },
+    {
+      "thai_name": "นกเขียวก้านตองหน้าผากสีทอง",
+      "scientific_name": "Chloropsis aurifrons",
+      "status": "",
+      "group": "นกเขียวก้านตอง"
+    },
+    {
+      "thai_name": "นกเขียวก้านตองท้องสีส้ม",
+      "scientific_name": "Chloropsis hardwickii",
+      "status": "",
+      "group": "นกเขียวก้านตอง"
+    },
+    {
+      "thai_name": "นกจาบอกลาย",
+      "scientific_name": "Ploceus manyar",
+      "status": "",
+      "group": "นกจาบ"
+    },
+    {
+      "thai_name": "นกจาบธรรมดา",
+      "scientific_name": "Ploceus philippinus",
+      "status": "",
+      "group": "นกจาบ"
+    },
+    {
+      "thai_name": "นกจาบทอง",
+      "scientific_name": "Ploceus hypoxanthus",
+      "status": "",
+      "group": "นกจาบ"
+    },
+    {
+      "thai_name": "นกกระติ๊ดแดง",
+      "scientific_name": "Amandava amandava",
+      "status": "",
+      "group": "นกกระติ๊ด"
+    },
+    {
+      "thai_name": "นกกระติ๊ดเขียว",
+      "scientific_name": "Erythrura prasina",
+      "status": "",
+      "group": "นกกระติ๊ด"
+    },
+    {
+      "thai_name": "นกกระติ๊ดตะโพกขาว",
+      "scientific_name": "Lonchura striata",
+      "status": "",
+      "group": "นกกระติ๊ด"
+    },
+    {
+      "thai_name": "นกกระติ๊ดขี้หมู",
+      "scientific_name": "Lonchura punctulata",
+      "status": "",
+      "group": "นกกระติ๊ด"
+    },
+    {
+      "thai_name": "นกกระติ๊ดท้องขาว",
+      "scientific_name": "Lonchura leucogastra",
+      "status": "",
+      "group": "นกกระติ๊ด"
+    },
+    {
+      "thai_name": "นกกระติ๊ดสีอิฐ",
+      "scientific_name": "Lonchura atricapilla",
+      "status": "",
+      "group": "นกกระติ๊ด"
+    },
+    {
+      "thai_name": "นกกระติ๊ดหัวขาว",
+      "scientific_name": "Lonchura maja",
+      "status": "",
+      "group": "นกกระติ๊ด"
+    },
+    {
+      "thai_name": "นกกระจอกชวา",
+      "scientific_name": "Lonchura oryzivora",
+      "status": "ชนิดพันธุ์ต่างถิ่น",
+      "group": "นกกระติ๊ด"
+    },
+    {
+      "thai_name": "นกกระจอกใหญ่",
+      "scientific_name": "Passer domesticus",
+      "status": "กำลังขยายถิ่น",
+      "group": "นกกระจอก"
+    },
+    {
+      "thai_name": "นกกระจอกป่าท้องเหลือง",
+      "scientific_name": "Passer cinnamomeus",
+      "status": "นกอพยพ หายาก",
+      "group": "นกกระจอก"
+    },
+    {
+      "thai_name": "นกกระจอกตาล",
+      "scientific_name": "Passer flaveolus",
+      "status": "",
+      "group": "นกกระจอก"
+    },
+    {
+      "thai_name": "นกกระจอกบ้าน",
+      "scientific_name": "Passer montanus",
+      "status": "",
+      "group": "นกกระจอก"
+    },
+    {
+      "thai_name": "นกเด้าลมดง",
+      "scientific_name": "Dendronanthus indicus",
+      "status": "นกอพยพ",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกเด้าลมหลังเทา",
+      "scientific_name": "Motacilla cinerea",
+      "status": "นกอพยพ",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกเด้าลมเหลือง",
+      "scientific_name": "Motacilla flava",
+      "status": "นกอพยพ",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกเด้าลมเหลือง",
+      "scientific_name": "Motacilla tschutschensis",
+      "status": "",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกเด้าลมหัวเหลือง",
+      "scientific_name": "Motacilla citreola",
+      "status": "นกอพยพ",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกเด้าลมแม่น้ำโขง",
+      "scientific_name": "Motacilla samveasnae",
+      "status": "",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกอุ้มบาตร",
+      "scientific_name": "Motacilla alba",
+      "status": "นกอพยพ",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกเด้าดินทุ่งใหญ่",
+      "scientific_name": "Anthus richardi",
+      "status": "นกอพยพ",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกเด้าดินทุ่งเล็ก",
+      "scientific_name": "Anthus rufulus",
+      "status": "",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกเด้าดินทุ่งพันธุ์รัสเซีย",
+      "scientific_name": "Anthus godlewskii",
+      "status": "นกพลัดหลง",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกเด้าดินอกสีชมพู",
+      "scientific_name": "Anthus roseatus",
+      "status": "นกประจำถิ่น นกอพยพ",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกเด้าดินสวน",
+      "scientific_name": "Anthus hodgsoni",
+      "status": "นกอพยพ",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกเด้าดินอกแดง",
+      "scientific_name": "Anthus cervinus",
+      "status": "นกอพยพ",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกเด้าดินพันธุ์ไซบีเรีย",
+      "scientific_name": "Anthus rubescens",
+      "status": "นกพลัดหลง",
+      "group": "นกเด้าลมและนกเด้าดิน"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนหัวเทาอกชมพู",
+      "scientific_name": "Fringilla coelebs",
+      "status": "นกพลัดหลง",
+      "group": "นกจาบปีกอ่อน"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนอกสีส้ม",
+      "scientific_name": "Fringilla montifringilla",
+      "status": "นกพลัดหลง",
+      "group": "นกจาบปีกอ่อน"
+    },
+    {
+      "thai_name": "นกกระติ๊ดใหญ่สร้อยคอเหลือง",
+      "scientific_name": "Mycerobas affinis",
+      "status": "นกพลัดหลง",
+      "group": "นกจาบปีกอ่อน"
+    },
+    {
+      "thai_name": "นกกระติ๊ดใหญ่ปีกลาย",
+      "scientific_name": "Mycerobas melanozanthos",
+      "status": "",
+      "group": "นกจาบปีกอ่อน"
+    },
+    {
+      "thai_name": "นกกระติ๊ดใหญ่ปากเหลือง",
+      "scientific_name": "Eophona migratoria",
+      "status": "นกพลัดหลง",
+      "group": "นกจาบปีกอ่อน"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนสีกุหลาบ",
+      "scientific_name": "Carpodacus erythrinus",
+      "status": "นกอพยพ",
+      "group": "นกจาบปีกอ่อน"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนสีแดง",
+      "scientific_name": "Carpodacus sipahi",
+      "status": "",
+      "group": "นกจาบปีกอ่อน"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนสีชมพูคล้ำ",
+      "scientific_name": "Procarduelis nipalensis",
+      "status": "นกอพยพ",
+      "group": "นกจาบปีกอ่อน"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนเขียว",
+      "scientific_name": "Chloris ambigua",
+      "status": "นกอพยพ หายาก",
+      "group": "นกจาบปีกอ่อน"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนหงอน",
+      "scientific_name": "Emberiza lathami",
+      "status": "นกอพยพ",
+      "group": "นกจาบปีกอ่อนเล็ก"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนหัวดำ",
+      "scientific_name": "Emberiza melanocephala",
+      "status": "นกพลัดหลง",
+      "group": "นกจาบปีกอ่อนเล็ก"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนหัวแดง",
+      "scientific_name": "Emberiza bruniceps",
+      "status": "นกพลัดหลง",
+      "group": "นกจาบปีกอ่อนเล็ก"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนหัวเทา",
+      "scientific_name": "Emberiza fucata",
+      "status": "นกอพยพ",
+      "group": "นกจาบปีกอ่อนเล็ก"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนป่าสน",
+      "scientific_name": "Emberiza leucocephalos",
+      "status": "นกพลัดหลง",
+      "group": "นกจาบปีกอ่อนเล็ก"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนหัวเทาปากส้ม",
+      "scientific_name": "Emberiza buchanani",
+      "status": "หายาก",
+      "group": "นกจาบปีกอ่อนเล็ก"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนอกเหลือง",
+      "scientific_name": "Emberiza aureola",
+      "status": "นกอพยพ อาจสูญพันธุ์ไปแล้วทั่วโลก",
+      "group": "นกจาบปีกอ่อนเล็ก"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนเล็ก",
+      "scientific_name": "Emberiza pusilla",
+      "status": "นกอพยพ",
+      "group": "นกจาบปีกอ่อนเล็ก"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนหน้าดำ",
+      "scientific_name": "Emberiza spodocephala",
+      "status": "นกอพยพ หายาก",
+      "group": "นกจาบปีกอ่อนเล็ก"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนสีตาล",
+      "scientific_name": "Emberiza rutila",
+      "status": "นกอพยพ",
+      "group": "นกจาบปีกอ่อนเล็ก"
+    },
+    {
+      "thai_name": "นกจาบปีกอ่อนหัวดำขาว",
+      "scientific_name": "Emberiza tristrami",
+      "status": "นกพลัดหลง",
+      "group": "นกจาบปีกอ่อนเล็ก"
+    }
+  ],
+  "meta": {
+    "title": "รายชื่อนกที่พบในประเทศไทย - ดาวน์โหลดฟรี",
+    "description": "รายชื่อนกที่พบในประเทศไทย จำแนกตามกลุ่มนก พร้อมชื่อวิทยาศาสตร์และสถานะ เช่น นกประจำถิ่น นกอพยพ และนกพลัดหลง มีทั้งหมด 1069 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "รายชื่อนกที่พบในประเทศไทย | ListBase",
+    "seo_description": "ดาวน์โหลด รายชื่อนกที่พบในประเทศไทย — 1069 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 1069 รายการ / 4 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: open data"
+    ]
+  }
+}

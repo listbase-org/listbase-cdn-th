@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-25T02:32:19.411Z",
-  "total_datasets": 906,
-  "total_records": 321003,
+  "generated": "2026-12-26T02:40:22.490Z",
+  "total_datasets": 909,
+  "total_records": 322094,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -106,7 +106,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 10
+      "dataset_count": 11
     }
   ],
   "datasets": [
@@ -1898,6 +1898,31 @@
         "xlsx": {
           "name": "th-khet-raksa-phan-sat-pa_TH.xlsx",
           "size": 10503
+        }
+      }
+    },
+    {
+      "id": "th-nok-thi-phop-nai-prathet-thai",
+      "name": "รายชื่อนกที่พบในประเทศไทย",
+      "category": "environment",
+      "record_count": 1069,
+      "columns": [
+        "thai_name",
+        "scientific_name",
+        "status",
+        "group"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 243366,
+      "files": {
+        "csv": {
+          "name": "th-nok-thi-phop-nai-prathet-thai_TH.csv",
+          "size": 143895
+        },
+        "xlsx": {
+          "name": "th-nok-thi-phop-nai-prathet-thai_TH.xlsx",
+          "size": 45706
         }
       }
     },
@@ -25781,6 +25806,31 @@
       }
     },
     {
+      "id": "th-chue-sok-chulasakkarat",
+      "name": "ชื่อศกตามเลขท้ายจุลศักราช",
+      "category": "time",
+      "record_count": 10,
+      "columns": [
+        "ending_digit",
+        "thai_name",
+        "khmer_name",
+        "lanna_lanchang_mae_mue"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4241,
+      "files": {
+        "csv": {
+          "name": "th-chue-sok-chulasakkarat_TH.csv",
+          "size": 971
+        },
+        "xlsx": {
+          "name": "th-chue-sok-chulasakkarat_TH.xlsx",
+          "size": 7347
+        }
+      }
+    },
+    {
       "id": "th-dao-nakkhattaroek-27-roek",
       "name": "ดาวนักขัตฤกษ์ 27 ฤกษ์ในโหราศาสตร์ไทย",
       "category": "time",
@@ -26875,6 +26925,30 @@
         "xlsx": {
           "name": "th-nuai-anuphat-si_TH.xlsx",
           "size": 7929
+        }
+      }
+    },
+    {
+      "id": "th-nuai-ngoen-thai-boran",
+      "name": "หน่วยเงินไทยโบราณและมูลค่าเทียบกับบาท",
+      "category": "units",
+      "record_count": 12,
+      "columns": [
+        "unit",
+        "value",
+        "note"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4232,
+      "files": {
+        "csv": {
+          "name": "th-nuai-ngoen-thai-boran_TH.csv",
+          "size": 1191
+        },
+        "xlsx": {
+          "name": "th-nuai-ngoen-thai-boran_TH.xlsx",
+          "size": 7226
         }
       }
     },

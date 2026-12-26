@@ -1,0 +1,106 @@
+{
+  "id": "th-chue-sok-chulasakkarat",
+  "name": "ชื่อศกตามเลขท้ายจุลศักราช",
+  "title": "ชื่อศกตามเลขท้ายจุลศักราช",
+  "description": "ชื่อศกของปีจุลศักราชตามเลขท้าย ตั้งแต่เอกศกถึงสัมฤทธิศก พร้อมชื่อภาษาเขมรและแม่มื้อของล้านนาและล้านช้าง",
+  "category": "time",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "ending_digit",
+      "label": "Ending Digit",
+      "type": "number"
+    },
+    {
+      "key": "thai_name",
+      "label": "Thai Name",
+      "type": "string"
+    },
+    {
+      "key": "khmer_name",
+      "label": "Khmer Name",
+      "type": "string"
+    },
+    {
+      "key": "lanna_lanchang_mae_mue",
+      "label": "Lanna Lanchang Mae Mue",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ending_digit": "1",
+      "thai_name": "เอกศก",
+      "khmer_name": "ឯកស័ក",
+      "lanna_lanchang_mae_mue": "ᨸᩦᨠᩢ᩠ᨯ (ปีกัด)"
+    },
+    {
+      "ending_digit": "2",
+      "thai_name": "โทศก",
+      "khmer_name": "ទោស័ក",
+      "lanna_lanchang_mae_mue": "ᨸᩦᨠᩫ᩠ᨯ (ปีกด)"
+    },
+    {
+      "ending_digit": "3",
+      "thai_name": "ตรีศก",
+      "khmer_name": "ត្រីស័ក",
+      "lanna_lanchang_mae_mue": "ᨸᩦᩁ᩠ᩅ᩶ᨦ (ปีร้วง)"
+    },
+    {
+      "ending_digit": "4",
+      "thai_name": "จัตวาศก",
+      "khmer_name": "ចត្វាស័ក",
+      "lanna_lanchang_mae_mue": "ᨸᩦᨲᩮᩢ᩵ᩣ (ปีเต่า)"
+    },
+    {
+      "ending_digit": "5",
+      "thai_name": "เบญจศก",
+      "khmer_name": "បញ្ចស័ក",
+      "lanna_lanchang_mae_mue": "ᨸᩦᨠ᩵ᩣ (ปีก่า)"
+    },
+    {
+      "ending_digit": "6",
+      "thai_name": "ฉศก (/ฉอ-สก/)",
+      "khmer_name": "ឆស័ក",
+      "lanna_lanchang_mae_mue": "ᨸᩦᨠᩣ᩠ᨷ (ปีกาบ)"
+    },
+    {
+      "ending_digit": "7",
+      "thai_name": "สัปตศก",
+      "khmer_name": "សប្តស័ក",
+      "lanna_lanchang_mae_mue": "ᨸᩦᨯᩢ᩠ᨷ (ปีดับ)"
+    },
+    {
+      "ending_digit": "8",
+      "thai_name": "อัฐศก",
+      "khmer_name": "អដ្ឋស័ក",
+      "lanna_lanchang_mae_mue": "ᨸᩦᩁ᩠ᩅᩣ᩠ᨿ (ปีรวาย)"
+    },
+    {
+      "ending_digit": "9",
+      "thai_name": "นพศก",
+      "khmer_name": "នព្វស័ក",
+      "lanna_lanchang_mae_mue": "ᨸᩦᨾᩮᩬᩥᨦ (ปีเมือง)"
+    },
+    {
+      "ending_digit": "0",
+      "thai_name": "สัมฤทธิศก",
+      "khmer_name": "សំរឹទ្ធិស័ក",
+      "lanna_lanchang_mae_mue": "ᨸᩦᨸᩮᩥ᩠ᨠ (ปีเปิก)"
+    }
+  ],
+  "meta": {
+    "title": "ชื่อศกตามเลขท้ายจุลศักราช - ดาวน์โหลดฟรี",
+    "description": "ชื่อศกของปีจุลศักราชตามเลขท้าย ตั้งแต่เอกศกถึงสัมฤทธิศก พร้อมชื่อภาษาเขมรและแม่มื้อของล้านนาและล้านช้าง มีทั้งหมด 10 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "ชื่อศกตามเลขท้ายจุลศักราช | ListBase",
+    "seo_description": "ดาวน์โหลด ชื่อศกตามเลขท้ายจุลศักราช — 10 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 10 รายการ / 4 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: open data"
+    ]
+  }
+}
