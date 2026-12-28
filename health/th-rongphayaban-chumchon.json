@@ -1,0 +1,5434 @@
+{
+  "id": "th-rongphayaban-chumchon",
+  "name": "รายชื่อโรงพยาบาลชุมชนในประเทศไทย",
+  "title": "รายชื่อโรงพยาบาลชุมชนในประเทศไทย",
+  "description": "โรงพยาบาลชุมชนในประเทศไทย จำแนกตามเขตสุขภาพ จังหวัด และระดับโรงพยาบาล พร้อมอำเภอที่ตั้ง",
+  "category": "health",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 769,
+  "columns": [
+    {
+      "key": "hospital",
+      "label": "Hospital",
+      "type": "string"
+    },
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    },
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "health_region",
+      "label": "Health Region",
+      "type": "string"
+    },
+    {
+      "key": "level",
+      "label": "Level",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "hospital": "โรงพยาบาลพาน",
+      "district": "อำเภอพาน",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่จัน",
+      "district": "อำเภอแม่จัน",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชเชียงของ",
+      "district": "อำเภอเชียงของ",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลเทิง",
+      "district": "อำเภอเทิง",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเวียงป่าเป้า",
+      "district": "อำเภอเวียงป่าเป้า",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเชียงแสน",
+      "district": "อำเภอเชียงแสน",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่สรวย",
+      "district": "อำเภอแม่สรวย",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเวียงแก่น",
+      "district": "อำเภอเวียงแก่น",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่ฟ้าหลวง",
+      "district": "อำเภอแม่ฟ้าหลวง",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระญาณสังวร",
+      "district": "อำเภอเวียงชัย",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลขุนตาล",
+      "district": "อำเภอขุนตาล",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลป่าแดด",
+      "district": "อำเภอป่าแดด",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพญาเม็งราย",
+      "district": "อำเภอพญาเม็งราย",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่ลาว",
+      "district": "อำเภอแม่ลาว",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเวียงแก่น",
+      "district": "อำเภอเวียงแก่น",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเวียงเชียงรุ้ง",
+      "district": "อำเภอเวียงเชียงรุ้ง",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลดอยหลวง",
+      "district": "อำเภอดอยหลวง",
+      "province": "เชียงราย",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลเชียงดาว",
+      "district": "อำเภอเชียงดาว",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลหางดง",
+      "district": "อำเภอหางดง",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่อาย",
+      "district": "อำเภอแม่อาย",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลอมก๋อย",
+      "district": "อำเภออมก๋อย",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสารภี",
+      "district": "อำเภอสารภี",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลไชยปราการ",
+      "district": "อำเภอไชยปราการ",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลดอยเต่า",
+      "district": "อำเภอดอยเต่า",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลดอยสะเก็ด",
+      "district": "อำเภอดอยสะเก็ด",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลดอยหล่อ",
+      "district": "อำเภอดอยหล่อ",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเทพรัตนเวชชานุกูล เฉลิมพระเกียรติ 60 พรรษา",
+      "district": "อำเภอแม่แจ่ม",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพร้าว",
+      "district": "อำเภอพร้าว",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่แตง",
+      "district": "อำเภอแม่แตง",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่วาง",
+      "district": "อำเภอแม่วาง",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่ออน",
+      "district": "อำเภอแม่ออน",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเวียงแหง",
+      "district": "อำเภอเวียงแหง",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสะเมิง",
+      "district": "อำเภอสะเมิง",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสันกำแพง",
+      "district": "อำเภอสันกำแพง",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลฮอด",
+      "district": "อำเภอฮอด",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวัดจันทร์ เฉลิมพระเกียรติ 80 พรรษา",
+      "district": "อำเภอกัลยาณิวัฒนา",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่ตื๋น",
+      "district": "อำเภออมก๋อย",
+      "province": "เชียงใหม่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชปัว",
+      "district": "อำเภอปัว",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลเวียงสา",
+      "district": "อำเภอเวียงสา",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าวังผา",
+      "district": "อำเภอท่าวังผา",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเฉลิมพระเกียรติ",
+      "district": "อำเภอเฉลิมพระเกียรติ",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเชียงกลาง",
+      "district": "อำเภอเชียงกลาง",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลทุ่งช้าง",
+      "district": "อำเภอทุ่งช้าง",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาน้อย",
+      "district": "อำเภอนาน้อย",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาหมื่น",
+      "district": "อำเภอนาหมื่น",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ่อเกลือ",
+      "district": "อำเภอบ่อเกลือ",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านหลวง",
+      "district": "อำเภอบ้านหลวง",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่จริม",
+      "district": "อำเภอแม่จริม",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสองแคว",
+      "district": "อำเภอสองแคว",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสันติสุข",
+      "district": "อำเภอสันติสุข",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลภูเพียง",
+      "district": "อำเภอภูเพียง",
+      "province": "น่าน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลจุน",
+      "district": "อำเภอจุน",
+      "province": "พะเยา",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเชียงม่วน",
+      "district": "อำเภอเชียงม่วน",
+      "province": "พะเยา",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลดอกคำใต้",
+      "district": "อำเภอดอกคำใต้",
+      "province": "พะเยา",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปง",
+      "district": "อำเภอปง",
+      "province": "พะเยา",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่ใจ",
+      "district": "อำเภอแม่ใจ",
+      "province": "พะเยา",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลภูกามยาว",
+      "district": "อำเภอภูกามยาว",
+      "province": "พะเยา",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลภูซาง",
+      "district": "อำเภอภูซาง",
+      "province": "พะเยา",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชเด่นชัย",
+      "district": "อำเภอเด่นชัย",
+      "province": "แพร่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลร้องกวาง",
+      "district": "อำเภอร้องกวาง",
+      "province": "แพร่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลลอง",
+      "district": "อำเภอลอง",
+      "province": "แพร่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังชิ้น",
+      "district": "อำเภอวังชิ้น",
+      "province": "แพร่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสอง",
+      "district": "อำเภอสอง",
+      "province": "แพร่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสูงเม่น",
+      "district": "อำเภอสูงเม่น",
+      "province": "แพร่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองม่วงไข่",
+      "district": "อำเภอหนองม่วงไข่",
+      "province": "แพร่",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่สะเรียง",
+      "district": "อำเภอแม่สะเรียง",
+      "province": "แม่ฮ่องสอน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลปาย",
+      "district": "อำเภอปาย",
+      "province": "แม่ฮ่องสอน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลขุนยวม",
+      "district": "อำเภอขุนยวม",
+      "province": "แม่ฮ่องสอน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปางมะผ้า",
+      "district": "อำเภอปางมะผ้า",
+      "province": "แม่ฮ่องสอน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่ลาน้อย",
+      "district": "อำเภอแม่ลาน้อย",
+      "province": "แม่ฮ่องสอน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสบเมย",
+      "district": "อำเภอสบเมย",
+      "province": "แม่ฮ่องสอน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเกาะคา",
+      "district": "อำเภอเกาะคา",
+      "province": "ลำปาง",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลเถิน",
+      "district": "อำเภอเถิน",
+      "province": "ลำปาง",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลงาว",
+      "district": "อำเภองาว",
+      "province": "ลำปาง",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแจ้ห่ม",
+      "district": "อำเภอแจ้ห่ม",
+      "province": "ลำปาง",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเมืองปาน",
+      "district": "อำเภอเมืองปาน",
+      "province": "ลำปาง",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่ทะ",
+      "district": "อำเภอแม่ทะ",
+      "province": "ลำปาง",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่พริก",
+      "district": "อำเภอแม่พริก",
+      "province": "ลำปาง",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่เมาะ",
+      "district": "อำเภอแม่เมาะ",
+      "province": "ลำปาง",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังเหนือ",
+      "district": "อำเภอวังเหนือ",
+      "province": "ลำปาง",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสบปราบ",
+      "district": "อำเภอสบปราบ",
+      "province": "ลำปาง",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเสริมงาม",
+      "district": "อำเภอเสริมงาม",
+      "province": "ลำปาง",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลห้างฉัตร",
+      "district": "อำเภอห้างฉัตร",
+      "province": "ลำปาง",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลป่าซาง",
+      "district": "อำเภอป่าซาง",
+      "province": "ลำพูน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลลี้",
+      "district": "อำเภอลี้",
+      "province": "ลำพูน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลทุ่งหัวช้าง",
+      "district": "อำเภอทุ่งหัวช้าง",
+      "province": "ลำพูน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านธิ",
+      "district": "อำเภอบ้านธิ",
+      "province": "ลำพูน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านโฮ่ง",
+      "district": "อำเภอบ้านโฮ่ง",
+      "province": "ลำพูน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่ทา",
+      "district": "อำเภอแม่ทา",
+      "province": "ลำพูน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเวียงหนองล่อง",
+      "district": "อำเภอเวียงหนองล่อง",
+      "province": "ลำพูน",
+      "health_region": "เขตสุขภาพที่ 1",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าสองยาง",
+      "district": "อำเภอท่าสองยาง",
+      "province": "ตาก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่ระมาด",
+      "district": "อำเภอแม่ระมาด",
+      "province": "ตาก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลอุ้มผาง",
+      "district": "อำเภออุ้มผาง",
+      "province": "ตาก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลพบพระ",
+      "district": "อำเภอพบพระ",
+      "province": "ตาก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านตาก",
+      "district": "อำเภอบ้านตาก",
+      "province": "ตาก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสามเงา",
+      "district": "อำเภอสามเงา",
+      "province": "ตาก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังเจ้า",
+      "district": "อำเภอวังเจ้า",
+      "province": "ตาก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชนครไทย",
+      "district": "อำเภอนครไทย",
+      "province": "พิษณุโลก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังทอง",
+      "district": "อำเภอวังทอง",
+      "province": "พิษณุโลก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลชาติตระการ",
+      "district": "อำเภอชาติตระการ",
+      "province": "พิษณุโลก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบางระกำ",
+      "district": "อำเภอบางระกำ",
+      "province": "พิษณุโลก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเนินมะปราง",
+      "district": "อำเภอเนินมะปราง",
+      "province": "พิษณุโลก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางกระทุ่ม",
+      "district": "อำเภอบางกระทุ่ม",
+      "province": "พิษณุโลก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพรหมพิราม",
+      "district": "อำเภอพรหมพิราม",
+      "province": "พิษณุโลก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวัดโบสถ์",
+      "district": "อำเภอวัดโบสถ์",
+      "province": "พิษณุโลก",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองไผ่",
+      "district": "อำเภอหนองไผ่",
+      "province": "เพชรบูรณ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชหล่มเก่า",
+      "district": "อำเภอหล่มเก่า",
+      "province": "เพชรบูรณ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบึงสามพัน",
+      "district": "อำเภอบึงสามพัน",
+      "province": "เพชรบูรณ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเขาค้อ",
+      "district": "อำเภอเขาค้อ",
+      "province": "เพชรบูรณ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลชนแดน",
+      "district": "อำเภอชนแดน",
+      "province": "เพชรบูรณ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังโป่ง",
+      "district": "อำเภอวังโป่ง",
+      "province": "เพชรบูรณ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีเทพ",
+      "district": "อำเภอศรีเทพ",
+      "province": "เพชรบูรณ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลน้ำหนาว",
+      "district": "อำเภอน้ำหนาว",
+      "province": "เพชรบูรณ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลสวรรคโลก",
+      "district": "อำเภอสวรรคโลก",
+      "province": "สุโขทัย",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีสัชนาลัย",
+      "district": "อำเภอศรีสัชนาลัย",
+      "province": "สุโขทัย",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลกงไกรลาศ",
+      "district": "อำเภอกงไกรลาศ",
+      "province": "สุโขทัย",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลคีรีมาศ",
+      "district": "อำเภอคีรีมาศ",
+      "province": "สุโขทัย",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลทุ่งเสลี่ยม",
+      "district": "อำเภอทุ่งเสลี่ยม",
+      "province": "สุโขทัย",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านด่านลานหอย",
+      "district": "อำเภอบ้านด่านลานหอย",
+      "province": "สุโขทัย",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีนคร",
+      "district": "อำเภอศรีนคร",
+      "province": "สุโขทัย",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลน้ำปาด",
+      "district": "อำเภอน้ำปาด",
+      "province": "อุตรดิตถ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลพิชัย",
+      "district": "อำเภอพิชัย",
+      "province": "อุตรดิตถ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลลับแล",
+      "district": "อำเภอลับแล",
+      "province": "อุตรดิตถ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลตรอน",
+      "district": "อำเภอตรอน",
+      "province": "อุตรดิตถ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลทองแสนขัน",
+      "district": "อำเภอทองแสนขัน",
+      "province": "อุตรดิตถ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าปลา",
+      "district": "อำเภอท่าปลา",
+      "province": "อุตรดิตถ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านโคก",
+      "district": "อำเภอบ้านโคก",
+      "province": "อุตรดิตถ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลฟากท่า",
+      "district": "อำเภอฟากท่า",
+      "province": "อุตรดิตถ์",
+      "health_region": "เขตสุขภาพที่ 2",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลขาณุวรลักษบุรี",
+      "district": "อำเภอขาณุวรลักษบุรี",
+      "province": "กำแพงเพชร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลคลองขลุง",
+      "district": "อำเภอคลองขลุง",
+      "province": "กำแพงเพชร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลคลองลาน",
+      "district": "อำเภอคลองลาน",
+      "province": "กำแพงเพชร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลทรายทองวัฒนา",
+      "district": "อำเภอทรายทองวัฒนา",
+      "province": "กำแพงเพชร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลไทรงาม",
+      "district": "อำเภอไทรงาม",
+      "province": "กำแพงเพชร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบึงสามัคคี",
+      "district": "อำเภอบึงสามัคคี",
+      "province": "กำแพงเพชร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปางศิลาทอง",
+      "district": "อำเภอปางศิลาทอง",
+      "province": "กำแพงเพชร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพรานกระต่าย",
+      "district": "อำเภอพรานกระต่าย",
+      "province": "กำแพงเพชร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลลานกระบือ",
+      "district": "อำเภอลานกระบือ",
+      "province": "กำแพงเพชร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโกสัมพีนคร",
+      "district": "อำเภอโกสัมพีนคร",
+      "province": "กำแพงเพชร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลทุ่งโพธิ์ทะเล",
+      "district": "อำเภอเมืองกำแพงเพชร",
+      "province": "กำแพงเพชร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลสรรคบุรี",
+      "district": "อำเภอสรรคบุรี",
+      "province": "ชัยนาท",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลมโนรมย์",
+      "district": "อำเภอมโนรมย์",
+      "province": "ชัยนาท",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวัดสิงห์",
+      "district": "อำเภอวัดสิงห์",
+      "province": "ชัยนาท",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสรรพยา",
+      "district": "อำเภอสรรพยา",
+      "province": "ชัยนาท",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหันคา",
+      "district": "อำเภอหันคา",
+      "province": "ชัยนาท",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเนินขาม",
+      "district": "อำเภอเนินขาม",
+      "province": "ชัยนาท",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองมะโมง",
+      "district": "อำเภอหนองมะโมง",
+      "province": "ชัยนาท",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลตาคลี",
+      "district": "อำเภอตาคลี",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลลาดยาว",
+      "district": "อำเภอลาดยาว",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลชุมแสง",
+      "district": "อำเภอชุมแสง",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าตะโก",
+      "district": "อำเภอท่าตะโก",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบรรพตพิสัย",
+      "district": "อำเภอบรรพตพิสัย",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเก้าเลี้ยว",
+      "district": "อำเภอเก้าเลี้ยว",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโกรกพระ",
+      "district": "อำเภอโกรกพระ",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลตากฟ้า",
+      "district": "อำเภอตากฟ้า",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพยุหะคีรี",
+      "district": "อำเภอพยุหะคีรี",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลไพศาลี",
+      "district": "อำเภอไพศาลี",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่วงก์",
+      "district": "อำเภอแม่วงก์",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองบัว",
+      "district": "อำเภอหนองบัว",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลชุมตาบง",
+      "district": "อำเภอชุมตาบง",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่เปิน",
+      "district": "อำเภอแม่เปิน",
+      "province": "นครสวรรค์",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลบางมูลนาก",
+      "district": "อำเภอบางมูลนาก",
+      "province": "พิจิตร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชตะพานหิน",
+      "district": "อำเภอตะพานหิน",
+      "province": "พิจิตร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลโพทะเล",
+      "district": "อำเภอโพทะเล",
+      "province": "พิจิตร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลทับคล้อ",
+      "district": "อำเภอทับคล้อ",
+      "province": "พิจิตร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโพธิ์ประทับช้าง",
+      "district": "อำเภอโพธิ์ประทับช้าง",
+      "province": "พิจิตร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวชิรบารมี",
+      "district": "อำเภอวชิรบารมี",
+      "province": "พิจิตร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังทรายพูน",
+      "district": "อำเภอวังทรายพูน",
+      "province": "พิจิตร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสามง่าม",
+      "district": "อำเภอสามง่าม",
+      "province": "พิจิตร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลดงเจริญ",
+      "district": "อำเภอดงเจริญ",
+      "province": "พิจิตร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลบึงนาราง",
+      "district": "อำเภอบึงนาราง",
+      "province": "พิจิตร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลสากเหล็ก",
+      "district": "อำเภอสากเหล็ก",
+      "province": "พิจิตร",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองฉาง",
+      "district": "อำเภอหนองฉาง",
+      "province": "อุทัยธานี",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลทัพทัน",
+      "district": "อำเภอทัพทัน",
+      "province": "อุทัยธานี",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านไร่",
+      "district": "อำเภอบ้านไร่",
+      "province": "อุทัยธานี",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลลานสัก",
+      "district": "อำเภอลานสัก",
+      "province": "อุทัยธานี",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสว่างอารมณ์",
+      "district": "อำเภอสว่างอารมณ์",
+      "province": "อุทัยธานี",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลห้วยคต",
+      "district": "อำเภอห้วยคต",
+      "province": "อุทัยธานี",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองขาหย่าง",
+      "district": "อำเภอหนองขาหย่าง",
+      "province": "อุทัยธานี",
+      "health_region": "เขตสุขภาพที่ 3",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านนา",
+      "district": "อำเภอบ้านนา",
+      "province": "นครนายก",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลองครักษ์",
+      "district": "อำเภอองครักษ์",
+      "province": "นครนายก",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปากพลี",
+      "district": "อำเภอปากพลี",
+      "province": "นครนายก",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลบางบัวทอง",
+      "district": "อำเภอบางบัวทอง",
+      "province": "นนทบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางใหญ่",
+      "district": "อำเภอบางใหญ่",
+      "province": "นนทบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลปากเกร็ด",
+      "district": "อำเภอปากเกร็ด",
+      "province": "นนทบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางกรวย",
+      "district": "อำเภอบางกรวย",
+      "province": "นนทบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลไทรน้อย",
+      "district": "อำเภอไทรน้อย",
+      "province": "นนทบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลพิมลราช",
+      "district": "อำเภอบางบัวทอง",
+      "province": "นนทบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศูนย์บริการการแพทย์นนทบุรี",
+      "district": "อำเภอบางกรวย",
+      "province": "นนทบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลธัญบุรี",
+      "district": "อำเภอธัญบุรี",
+      "province": "ปทุมธานี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลคลองหลวง",
+      "district": "อำเภอคลองหลวง",
+      "province": "ปทุมธานี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลประชาธิปัตย์",
+      "district": "อำเภอธัญบุรี",
+      "province": "ปทุมธานี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลลำลูกกา",
+      "district": "อำเภอลำลูกกา",
+      "province": "ปทุมธานี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองเสือ",
+      "district": "อำเภอหนองเสือ",
+      "province": "ปทุมธานี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลลาดหลุมแก้ว",
+      "district": "อำเภอลาดหลุมแก้ว",
+      "province": "ปทุมธานี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสามโคก",
+      "district": "อำเภอสามโคก",
+      "province": "ปทุมธานี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางปะอิน",
+      "district": "อำเภอบางปะอิน",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังน้อย",
+      "district": "อำเภอวังน้อย",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าเรือ",
+      "district": "อำเภอท่าเรือ",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบางปะหัน",
+      "district": "อำเภอบางปะหัน",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระสังฆราชเจ้า กรมหลวงชินวราลงกรณ (วาสนมหาเถระ)",
+      "district": "อำเภอนครหลวง",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบางไทร",
+      "district": "อำเภอบางไทร",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางบาล",
+      "district": "อำเภอบางบาล",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลผักไห่",
+      "district": "อำเภอผักไห่",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลภาชี",
+      "district": "อำเภอภาชี",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลลาดบัวหลวง",
+      "district": "อำเภอลาดบัวหลวง",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลอุทัย",
+      "district": "อำเภออุทัย",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลมหาราช",
+      "district": "อำเภอมหาราช",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางซ้าย",
+      "district": "อำเภอบางซ้าย",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านแพรก",
+      "district": "อำเภอบ้านแพรก",
+      "province": "พระนครศรีอยุธยา",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลโคกสำโรง",
+      "district": "อำเภอโคกสำโรง",
+      "province": "ลพบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลชัยบาดาล",
+      "district": "อำเภอชัยบาดาล",
+      "province": "ลพบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลพัฒนานิคม",
+      "district": "อำเภอพัฒนานิคม",
+      "province": "ลพบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลโคกเจริญ",
+      "district": "อำเภอโคกเจริญ",
+      "province": "ลพบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าวุ้ง",
+      "district": "อำเภอท่าวุ้ง",
+      "province": "ลพบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าหลวง",
+      "district": "อำเภอท่าหลวง",
+      "province": "ลพบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลลำสนธิ",
+      "district": "อำเภอลำสนธิ",
+      "province": "ลพบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองม่วง",
+      "district": "อำเภอหนองม่วง",
+      "province": "ลพบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสระโบสถ์",
+      "district": "อำเภอสระโบสถ์",
+      "province": "ลพบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลแก่งคอย",
+      "district": "อำเภอแก่งคอย",
+      "province": "สระบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลมวกเหล็ก",
+      "district": "อำเภอมวกเหล็ก",
+      "province": "สระบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านหมอ",
+      "district": "อำเภอบ้านหมอ",
+      "province": "สระบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังม่วงสัทธรรม",
+      "district": "อำเภอวังม่วง",
+      "province": "สระบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวิหารแดง",
+      "district": "อำเภอวิหารแดง",
+      "province": "สระบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเสาไห้ เฉลิมพระเกียรติ 80 พรรษา",
+      "district": "อำเภอเสาไห้",
+      "province": "สระบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองแค",
+      "district": "อำเภอหนองแค",
+      "province": "สระบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองแซง",
+      "district": "อำเภอหนองแซง",
+      "province": "สระบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลดอนพุด",
+      "district": "อำเภอดอนพุด",
+      "province": "สระบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองโดน",
+      "district": "อำเภอหนองโดน",
+      "province": "สระบุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลค่ายบางระจัน",
+      "district": "อำเภอค่ายบางระจัน",
+      "province": "สิงห์บุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าช้าง",
+      "district": "อำเภอท่าช้าง",
+      "province": "สิงห์บุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางระจัน",
+      "district": "อำเภอบางระจัน",
+      "province": "สิงห์บุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพรหมบุรี",
+      "district": "อำเภอพรหมบุรี",
+      "province": "สิงห์บุรี",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวิเศษชัยชาญ",
+      "district": "อำเภอวิเศษชัยชาญ",
+      "province": "อ่างทอง",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลโพธิ์ทอง",
+      "district": "อำเภอโพธิ์ทอง",
+      "province": "อ่างทอง",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลไชโย",
+      "district": "อำเภอไชโย",
+      "province": "อ่างทอง",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลป่าโมก",
+      "district": "อำเภอป่าโมก",
+      "province": "อ่างทอง",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแสวงหา",
+      "district": "อำเภอแสวงหา",
+      "province": "อ่างทอง",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสามโก้",
+      "district": "อำเภอสามโก้",
+      "province": "อ่างทอง",
+      "health_region": "เขตสุขภาพที่ 4",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลทองผาภูมิ",
+      "district": "อำเภอทองผาภูมิ",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระสังฆราช องค์ที่ 19",
+      "district": "อำเภอท่าม่วง",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ่อพลอย",
+      "district": "อำเภอบ่อพลอย",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสังขละบุรี",
+      "district": "อำเภอสังขละบุรี",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเจ้าคุณไพบูลย์พนมทวน",
+      "district": "อำเภอพนมทวน",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลด่านมะขามเตี้ย",
+      "district": "อำเภอด่านมะขามเตี้ย",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่ากระดาน",
+      "district": "อำเภอศรีสวัสดิ์",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลไทรโยค",
+      "district": "อำเภอไทรโยค",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสถานพระบารมี",
+      "district": "อำเภอหนองปรือ",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเลาขวัญ",
+      "district": "อำเภอเลาขวัญ",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระปิยะมหาราชรมณียเขต",
+      "district": "อำเภอไทรโยค",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลห้วยกระเจา เฉลิมพระเกียรติ 80 พรรษา",
+      "district": "อำเภอห้วยกระเจา",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศุกร์ศิริศรีสวัสดิ์",
+      "district": "อำเภอศรีสวัสดิ์",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองปรือ",
+      "district": "อำเภอหนองปรือ",
+      "province": "กาญจนบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลกำแพงแสน",
+      "district": "อำเภอกำแพงแสน",
+      "province": "นครปฐม",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสามพราน",
+      "district": "อำเภอสามพราน",
+      "province": "นครปฐม",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางเลน",
+      "district": "อำเภอบางเลน",
+      "province": "นครปฐม",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลดอนตูม",
+      "district": "อำเภอดอนตูม",
+      "province": "นครปฐม",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนครชัยศรี",
+      "district": "อำเภอนครชัยศรี",
+      "province": "นครปฐม",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพุทธมณฑล",
+      "district": "อำเภอพุทธมณฑล",
+      "province": "นครปฐม",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหลวงพ่อเปิ่น",
+      "district": "อำเภอนครชัยศรี",
+      "province": "นครปฐม",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลห้วยพลู",
+      "district": "อำเภอนครชัยศรี",
+      "province": "นครปฐม",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสามร้อยยอด",
+      "district": "อำเภอสามร้อยยอด",
+      "province": "ประจวบคีรีขันธ์",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลปราณบุรี",
+      "district": "อำเภอปราณบุรี",
+      "province": "ประจวบคีรีขันธ์",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลกุยบุรี",
+      "district": "อำเภอกุยบุรี",
+      "province": "ประจวบคีรีขันธ์",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลทับสะแก",
+      "district": "อำเภอทับสะแก",
+      "province": "ประจวบคีรีขันธ์",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางสะพานน้อย",
+      "district": "อำเภอบางสะพานน้อย",
+      "province": "ประจวบคีรีขันธ์",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลชะอำ",
+      "district": "อำเภอชะอำ",
+      "province": "เพชรบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่ายาง",
+      "district": "อำเภอท่ายาง",
+      "province": "เพชรบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลเขาย้อย",
+      "district": "อำเภอเขาย้อย",
+      "province": "เพชรบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลแก่งกระจาน",
+      "district": "อำเภอแก่งกระจาน",
+      "province": "เพชรบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านลาด",
+      "district": "อำเภอบ้านลาด",
+      "province": "เพชรบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านแหลม",
+      "district": "อำเภอบ้านแหลม",
+      "province": "เพชรบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองหญ้าปล้อง",
+      "district": "อำเภอหนองหญ้าปล้อง",
+      "province": "เพชรบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชจอมบึง",
+      "district": "อำเภอจอมบึง",
+      "province": "ราชบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางแพ",
+      "district": "อำเภอบางแพ",
+      "province": "ราชบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเจ็ดเสมียน",
+      "district": "อำเภอโพธาราม",
+      "province": "ราชบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปากท่อ",
+      "district": "อำเภอปากท่อ",
+      "province": "ราชบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวัดเพลง",
+      "district": "อำเภอวัดเพลง",
+      "province": "ราชบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสวนผึ้ง",
+      "district": "อำเภอสวนผึ้ง",
+      "province": "ราชบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านคา",
+      "district": "อำเภอบ้านคา",
+      "province": "ราชบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลนภาลัย",
+      "district": "อำเภอบางคนที",
+      "province": "สมุทรสงคราม",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลอัมพวา",
+      "district": "อำเภออัมพวา",
+      "province": "สมุทรสงคราม",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลอู่ทอง",
+      "district": "อำเภออู่ทอง",
+      "province": "สุพรรณบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลด่านช้าง",
+      "district": "อำเภอด่านช้าง",
+      "province": "สุพรรณบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลเดิมบางนางบวช",
+      "district": "อำเภอเดิมบางนางบวช",
+      "province": "สุพรรณบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีประจันต์",
+      "district": "อำเภอศรีประจันต์",
+      "province": "สุพรรณบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสามชุก",
+      "district": "อำเภอสามชุก",
+      "province": "สุพรรณบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลดอนเจดีย์",
+      "district": "อำเภอดอนเจดีย์",
+      "province": "สุพรรณบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางปลาม้า",
+      "district": "อำเภอบางปลาม้า",
+      "province": "สุพรรณบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองหญ้าไซ",
+      "district": "อำเภอหนองหญ้าไซ",
+      "province": "สุพรรณบุรี",
+      "health_region": "เขตสุขภาพที่ 5",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลขลุง",
+      "district": "อำเภอขลุง",
+      "province": "จันทบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลนายายอาม",
+      "district": "อำเภอนายายอาม",
+      "province": "จันทบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลมะขาม",
+      "district": "อำเภอมะขาม",
+      "province": "จันทบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสอยดาว",
+      "district": "อำเภอสอยดาว",
+      "province": "จันทบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลโป่งน้ำร้อน",
+      "district": "อำเภอโป่งน้ำร้อน",
+      "province": "จันทบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลแก่งหางแมว",
+      "district": "อำเภอแก่งหางแมว",
+      "province": "จันทบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเขาคิชฌกูฏ",
+      "district": "อำเภอเขาคิชฌกูฏ",
+      "province": "จันทบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเขาสุกิม",
+      "district": "อำเภอท่าใหม่",
+      "province": "จันทบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าใหม่",
+      "district": "อำเภอท่าใหม่",
+      "province": "จันทบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสองพี่น้อง",
+      "district": "อำเภอท่าใหม่",
+      "province": "จันทบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแหลมสิงห์",
+      "district": "อำเภอแหลมสิงห์",
+      "province": "จันทบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพนมสารคาม",
+      "district": "อำเภอพนมสารคาม",
+      "province": "ฉะเชิงเทรา",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสนามชัยเขต",
+      "district": "อำเภอสนามชัยเขต",
+      "province": "ฉะเชิงเทรา",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางน้ำเปรี้ยว",
+      "district": "อำเภอบางน้ำเปรี้ยว",
+      "province": "ฉะเชิงเทรา",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบางปะกง",
+      "district": "อำเภอบางปะกง",
+      "province": "ฉะเชิงเทรา",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบางคล้า",
+      "district": "อำเภอบางคล้า",
+      "province": "ฉะเชิงเทรา",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าตะเกียบ",
+      "district": "อำเภอท่าตะเกียบ",
+      "province": "ฉะเชิงเทรา",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านโพธิ์",
+      "district": "อำเภอบ้านโพธิ์",
+      "province": "ฉะเชิงเทรา",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแปลงยาว",
+      "district": "อำเภอแปลงยาว",
+      "province": "ฉะเชิงเทรา",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลราชสาส์น",
+      "district": "อำเภอราชสาส์น",
+      "province": "ฉะเชิงเทรา",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลคลองเขื่อน",
+      "district": "อำเภอคลองเขื่อน",
+      "province": "ฉะเชิงเทรา",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านบึง",
+      "district": "อำเภอบ้านบึง",
+      "province": "ชลบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลแหลมฉบัง",
+      "district": "อำเภอศรีราชา",
+      "province": "ชลบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลพานทอง",
+      "district": "อำเภอพานทอง",
+      "province": "ชลบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสัตหีบ กม.10",
+      "district": "อำเภอสัตหีบ",
+      "province": "ชลบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบ่อทอง",
+      "district": "อำเภอบ่อทอง",
+      "province": "ชลบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเกาะสีชัง",
+      "district": "อำเภอเกาะสีชัง",
+      "province": "ชลบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวัดญาณสังวราราม",
+      "district": "อำเภอบางละมุง",
+      "province": "ชลบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองใหญ่",
+      "district": "อำเภอหนองใหญ่",
+      "province": "ชลบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเกาะช้าง",
+      "district": "อำเภอเกาะช้าง",
+      "province": "ตราด",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเขาสมิง",
+      "district": "อำเภอเขาสมิง",
+      "province": "ตราด",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลคลองใหญ่",
+      "district": "อำเภอคลองใหญ่",
+      "province": "ตราด",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ่อไร่",
+      "district": "อำเภอบ่อไร่",
+      "province": "ตราด",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแหลมงอบ",
+      "district": "อำเภอแหลมงอบ",
+      "province": "ตราด",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเกาะกูด",
+      "district": "อำเภอเกาะกูด",
+      "province": "ตราด",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลปลวกแดง",
+      "district": "อำเภอปลวกแดง",
+      "province": "ระยอง",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านฉาง",
+      "district": "อำเภอบ้านฉาง",
+      "province": "ระยอง",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลนิคมพัฒนา",
+      "district": "อำเภอนิคมพัฒนา",
+      "province": "ระยอง",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านค่าย",
+      "district": "อำเภอบ้านค่าย",
+      "province": "ระยอง",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเขาชะเมา เฉลิมพระเกียรติ 80 พรรษา",
+      "district": "อำเภอเขาชะเมา",
+      "province": "ระยอง",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังจันทร์",
+      "district": "อำเภอวังจันทร์",
+      "province": "ระยอง",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางบ่อ",
+      "district": "อำเภอบางบ่อ",
+      "province": "สมุทรปราการ",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางจาก",
+      "district": "อำเภอพระประแดง",
+      "province": "สมุทรปราการ",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลพระสมุทรเจดีย์สวาทยานนท์",
+      "district": "อำเภอพระสมุทรเจดีย์",
+      "province": "สมุทรปราการ",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบางเสาธง",
+      "district": "อำเภอบางเสาธง",
+      "province": "สมุทรปราการ",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาดี",
+      "district": "อำเภอนาดี",
+      "province": "ปราจีนบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีมหาโพธิ",
+      "district": "อำเภอศรีมหาโพธิ",
+      "province": "ปราจีนบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านสร้าง",
+      "district": "อำเภอบ้านสร้าง",
+      "province": "ปราจีนบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลประจันตคาม",
+      "district": "อำเภอประจันตคาม",
+      "province": "ปราจีนบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีมโหสถ",
+      "district": "อำเภอศรีมโหสถ",
+      "province": "ปราจีนบุรี",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังน้ำเย็น",
+      "district": "อำเภอวังน้ำเย็น",
+      "province": "สระแก้ว",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเขาฉกรรจ์",
+      "district": "อำเภอเขาฉกรรจ์",
+      "province": "สระแก้ว",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลคลองหาด",
+      "district": "อำเภอคลองหาด",
+      "province": "สระแก้ว",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลตาพระยา",
+      "district": "อำเภอตาพระยา",
+      "province": "สระแก้ว",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวัฒนานคร",
+      "district": "อำเภอวัฒนานคร",
+      "province": "สระแก้ว",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโคกสูง",
+      "district": "อำเภอโคกสูง",
+      "province": "สระแก้ว",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังสมบูรณ์",
+      "district": "อำเภอวังสมบูรณ์",
+      "province": "สระแก้ว",
+      "health_region": "เขตสุขภาพที่ 6",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลยางตลาด",
+      "district": "อำเภอยางตลาด",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชกุฉินารายณ์",
+      "district": "อำเภอกุฉินารายณ์",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลกมลาไสย",
+      "district": "อำเภอกมลาไสย",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จ",
+      "district": "อำเภอสมเด็จ",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองกุงศรี",
+      "district": "อำเภอหนองกุงศรี",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเขาวง",
+      "district": "อำเภอเขาวง",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลคำม่วง",
+      "district": "อำเภอคำม่วง",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าคันโท",
+      "district": "อำเภอท่าคันโท",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาคู",
+      "district": "อำเภอนาคู",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนามน",
+      "district": "อำเภอนามน",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลร่องคำ",
+      "district": "อำเภอร่องคำ",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสหัสขันธ์",
+      "district": "อำเภอสหัสขันธ์",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสามชัย",
+      "district": "อำเภอสามชัย",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลห้วยผึ้ง",
+      "district": "อำเภอห้วยผึ้ง",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลห้วยเม็ก",
+      "district": "อำเภอห้วยเม็ก",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลฆ้องชัย",
+      "district": "อำเภอฆ้องชัย",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลดอนจาน",
+      "district": "อำเภอดอนจาน",
+      "province": "กาฬสินธุ์",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลน้ำพอง",
+      "district": "อำเภอน้ำพอง",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านไผ่",
+      "district": "อำเภอบ้านไผ่",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลพล",
+      "district": "อำเภอพล",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชกระนวน",
+      "district": "อำเภอกระนวน",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลภูเวียง",
+      "district": "อำเภอภูเวียง",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลมัญจาคีรี",
+      "district": "อำเภอมัญจาคีรี",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองเรือ",
+      "district": "อำเภอหนองเรือ",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองสองห้อง",
+      "district": "อำเภอหนองสองห้อง",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเขาสวนกวาง",
+      "district": "อำเภอเขาสวนกวาง",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสีชมพู",
+      "district": "อำเภอสีชมพู",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลอุบลรัตน์",
+      "district": "อำเภออุบลรัตน์",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลชนบท",
+      "district": "อำเภอชนบท",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลซำสูง",
+      "district": "อำเภอซำสูง",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านฝาง",
+      "district": "อำเภอบ้านฝาง",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเปือยน้อย",
+      "district": "อำเภอเปือยน้อย",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพระยืน",
+      "district": "อำเภอพระยืน",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลภูผาม่าน",
+      "district": "อำเภอภูผาม่าน",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแวงน้อย",
+      "district": "อำเภอแวงน้อย",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแวงใหญ่",
+      "district": "อำเภอแวงใหญ่",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโคกโพธิ์ไชย",
+      "district": "อำเภอโคกโพธิ์ไชย",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลโนนศิลา",
+      "district": "อำเภอโนนศิลา",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลเวียงเก่า",
+      "district": "อำเภอเวียงเก่า",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองนาคำ",
+      "district": "อำเภอหนองนาคำ",
+      "province": "ขอนแก่น",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลเกษตรวิสัย",
+      "district": "อำเภอเกษตรวิสัย",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสุวรรณภูมิ",
+      "district": "อำเภอสุวรรณภูมิ",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลเสลภูมิ",
+      "district": "อำเภอเสลภูมิ",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลโพนทอง",
+      "district": "อำเภอโพนทอง",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลพนมไพร",
+      "district": "อำเภอพนมไพร",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลจตุรพักตรพิมาน",
+      "district": "อำเภอจตุรพักตรพิมาน",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลจังหาร",
+      "district": "อำเภอจังหาร",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลธวัชบุรี",
+      "district": "อำเภอธวัชบุรี",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปทุมรัตต์",
+      "district": "อำเภอปทุมรัตต์",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโพธิ์ชัย",
+      "district": "อำเภอโพธิ์ชัย",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโพนทราย",
+      "district": "อำเภอโพนทราย",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเมยวดี",
+      "district": "อำเภอเมยวดี",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเมืองสรวง",
+      "district": "อำเภอเมืองสรวง",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีสมเด็จ",
+      "district": "อำเภอศรีสมเด็จ",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองงพอก",
+      "district": "อำเภอหนองพอก",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลอาจสามารถ",
+      "district": "อำเภออาจสามารถ",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเชียงขวัญ",
+      "district": "อำเภอเชียงขวัญ",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลทุ่งเขาหลวง",
+      "district": "อำเภอทุ่งเขาหลวง",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองฮี",
+      "district": "อำเภอหนองฮี",
+      "province": "ร้อยเอ็ด",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลโกสุมพิสัย",
+      "district": "อำเภอโกสุมพิสัย",
+      "province": "มหาสารคาม",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบรบือ",
+      "district": "อำเภอบรบือ",
+      "province": "มหาสารคาม",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลพยัคฆภูมิพิสัย",
+      "district": "อำเภอพยัคฆภูมิพิสัย",
+      "province": "มหาสารคาม",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลวาปีปทุม",
+      "district": "อำเภอวาปีปทุม",
+      "province": "มหาสารคาม",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลเชียงยืน",
+      "district": "อำเภอเชียงยืน",
+      "province": "มหาสารคาม",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลกันทรวิชัย",
+      "district": "อำเภอกันทรวิชัย",
+      "province": "มหาสารคาม",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแกดำ",
+      "district": "อำเภอแกดำ",
+      "province": "มหาสารคาม",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาเชือก",
+      "district": "อำเภอนาเชือก",
+      "province": "มหาสารคาม",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาดูน",
+      "district": "อำเภอนาดูน",
+      "province": "มหาสารคาม",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลยางสีสุราช",
+      "district": "อำเภอยางสีสุราช",
+      "province": "มหาสารคาม",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลกุดรัง",
+      "district": "อำเภอกุดรัง",
+      "province": "มหาสารคาม",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลชื่นชม",
+      "district": "อำเภอชื่นชม",
+      "province": "มหาสารคาม",
+      "health_region": "เขตสุขภาพที่ 7",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชธาตุพนม",
+      "district": "อำเภอธาตุพนม",
+      "province": "นครพนม",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีสงคราม",
+      "district": "อำเภอศรีสงคราม",
+      "province": "นครพนม",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าอุเทน",
+      "district": "อำเภอท่าอุเทน",
+      "province": "นครพนม",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาแก",
+      "district": "อำเภอนาแก",
+      "province": "นครพนม",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาทม",
+      "district": "อำเภอนาทม",
+      "province": "นครพนม",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาหว้า",
+      "district": "อำเภอนาหว้า",
+      "province": "นครพนม",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านแพง",
+      "district": "อำเภอบ้านแพง",
+      "province": "นครพนม",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปลาปาก",
+      "district": "อำเภอปลาปาก",
+      "province": "นครพนม",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโพนสวรรค์",
+      "district": "อำเภอโพนสวรรค์",
+      "province": "นครพนม",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเรณูนคร",
+      "district": "อำเภอเรณูนคร",
+      "province": "นครพนม",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังยาง",
+      "district": "อำเภอวังยาง",
+      "province": "นครพนม",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านผือ",
+      "district": "อำเภอบ้านผือ",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลเพ็ญ",
+      "district": "อำเภอเพ็ญ",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชบ้านดุง",
+      "district": "อำเภอบ้านดุง",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองหาน",
+      "district": "อำเภอหนองหาน",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลกุดจับ",
+      "district": "อำเภอกุดจับ",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลวังสามหมอ",
+      "district": "อำเภอวังสามหมอ",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองวัวซอ",
+      "district": "อำเภอหนองวัวซอ",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลไชยวาน",
+      "district": "อำเภอไชยวาน",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลทุ่งฝน",
+      "district": "อำเภอทุ่งฝน",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนายูง",
+      "district": "อำเภอนายูง",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลน้ำโสม",
+      "district": "อำเภอน้ำโสม",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโนนสะอาด",
+      "district": "อำเภอโนนสะอาด",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพิบูลย์รักษ์",
+      "district": "อำเภอพิบูลย์รักษ์",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีธาตุ",
+      "district": "อำเภอศรีธาตุ",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสร้างคอม",
+      "district": "อำเภอสร้างคอม",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองแสง",
+      "district": "อำเภอหนองแสง",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลกู่แก้ว",
+      "district": "อำเภอกู่แก้ว",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลห้วยเกิ้ง",
+      "district": "อำเภอกุมภวาปี",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลประจักษ์ศิลปาคม",
+      "district": "อำเภอประจักษ์ศิลปาคม",
+      "province": "อุดรธานี",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลเซกา",
+      "district": "อำเภอเซกา",
+      "province": "บึงกาฬ",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลโซ่พิสัย",
+      "district": "อำเภอโซ่พิสัย",
+      "province": "บึงกาฬ",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบึงโขงหลง",
+      "district": "อำเภอบึงโขงหลง",
+      "province": "บึงกาฬ",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปากคาด",
+      "district": "อำเภอปากคาด",
+      "province": "บึงกาฬ",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพรเจริญ",
+      "district": "อำเภอพรเจริญ",
+      "province": "บึงกาฬ",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีวิไล",
+      "district": "อำเภอศรีวิไล",
+      "province": "บึงกาฬ",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบุ่งคล้า",
+      "district": "อำเภอบุ่งคล้า",
+      "province": "บึงกาฬ",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลวังสะพุง",
+      "district": "อำเภอวังสะพุง",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชด่านซ้าย",
+      "district": "อำเภอด่านซ้าย",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลเชียงคาน",
+      "district": "อำเภอเชียงคาน",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าลี่",
+      "district": "อำเภอท่าลี่",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาด้วง",
+      "district": "อำเภอนาด้วง",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปากชม",
+      "district": "อำเภอปากชม",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลผาขาว",
+      "district": "อำเภอผาขาว",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลภูกระดึง",
+      "district": "อำเภอภูกระดึง",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลภูเรือ",
+      "district": "อำเภอภูเรือ",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลภูหลวง",
+      "district": "อำเภอภูหลวง",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเอราวัณ",
+      "district": "อำเภอเอราวัณ",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองหิน",
+      "district": "อำเภอหนองหิน",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาแห้ว",
+      "district": "อำเภอนาแห้ว",
+      "province": "เลย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลโพนพิสัย",
+      "district": "อำเภอโพนพิสัย",
+      "province": "หนองคาย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลเฝ้าไร่",
+      "district": "อำเภอเฝ้าไร่",
+      "province": "หนองคาย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโพธิ์ตาก",
+      "district": "อำเภอโพธิ์ตาก",
+      "province": "หนองคาย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลรัตนวาปี",
+      "district": "อำเภอรัตนวาปี",
+      "province": "หนองคาย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีเชียงใหม่",
+      "district": "อำเภอศรีเชียงใหม่",
+      "province": "หนองคาย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสังคม",
+      "district": "อำเภอสังคม",
+      "province": "หนองคาย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสระใคร",
+      "district": "อำเภอสระใคร",
+      "province": "หนองคาย",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีบุญเรือง",
+      "district": "อำเภอศรีบุญเรือง",
+      "province": "หนองบัวลำภู",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลนากลาง",
+      "district": "อำเภอนากลาง",
+      "province": "หนองบัวลำภู",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสุวรรณคูหา",
+      "district": "อำเภอสุวรรณคูหา",
+      "province": "หนองบัวลำภู",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลนาวัง เฉลิมพระเกียรติ 80 พรรษา",
+      "district": "อำเภอนาวัง",
+      "province": "หนองบัวลำภู",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโนนสัง",
+      "district": "อำเภอโนนสัง",
+      "province": "หนองบัวลำภู",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพังโคน",
+      "district": "อำเภอพังโคน",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลอากาศอำนวย",
+      "district": "อำเภออากาศอำนวย",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านม่วง",
+      "district": "อำเภอบ้านม่วง",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลพระอาจารย์ฝั้น อาจาโร",
+      "district": "อำเภอพรรณานิคม",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลกุดบาก",
+      "district": "อำเภอกุดบาก",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลกุสุมาลย์",
+      "district": "อำเภอกุสุมาลย์",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลคำตากล้า",
+      "district": "อำเภอคำตากล้า",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโคกศรีสุพรรณ",
+      "district": "อำเภอโคกศรีสุพรรณ",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเจริญศิลป์",
+      "district": "อำเภอเจริญศิลป์",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเต่างอย",
+      "district": "อำเภอเต่างอย",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพระอาจารย์แบน ธนากโร",
+      "district": "อำเภอภูพาน",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโพนนาแก้ว",
+      "district": "อำเภอโพนนาแก้ว",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวาริชภูมิ",
+      "district": "อำเภอวาริชภูมิ ]",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลส่องดาว",
+      "district": "อำเภอส่องดาว",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนิคมน้ำอูน",
+      "district": "อำเภอนิคมน้ำอูน",
+      "province": "สกลนคร",
+      "health_region": "เขตสุขภาพที่ 8",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลจัตุรัส",
+      "district": "อำเภอจัตุรัส",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลแก้งคร้อ",
+      "district": "อำเภอแก้งคร้อ",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองบัวแดง",
+      "district": "อำเภอหนองบัวแดง",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบำเหน็จณรงค์",
+      "district": "อำเภอบำเหน็จณรงค์",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเกษตรสมบูรณ์",
+      "district": "อำเภอเกษตรสมบูรณ์",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลคอนสาร",
+      "district": "อำเภอคอนสาร",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเทพสถิต",
+      "district": "อำเภอเทพสถิต",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลคอนสวรรค์",
+      "district": "อำเภอคอนสวรรค์",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านเขว้า",
+      "district": "อำเภอบ้านเขว้า",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านแท่น",
+      "district": "อำเภอบ้านแท่น",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลภักดีชุมพล",
+      "district": "อำเภอภักดีชุมพล",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองบัวระเหว",
+      "district": "อำเภอหนองบัวระเหว",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเนินสง่า",
+      "district": "อำเภอเนินสง่า",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลซับใหญ่",
+      "district": "อำเภอซับใหญ่",
+      "province": "ชัยภูมิ",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลครบุรี",
+      "district": "อำเภอครบุรี",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลโชคชัย",
+      "district": "อำเภอโชคชัย",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลด่านขุนทด",
+      "district": "อำเภอด่านขุนทด",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสีคิ้ว",
+      "district": "อำเภอสีคิ้ว",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลปักธงชัย",
+      "district": "อำเภอปักธงชัย",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลโนนสูง",
+      "district": "อำเภอโนนสูง",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลจักราช",
+      "district": "อำเภอจักราช",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลชุมพวง",
+      "district": "อำเภอชุมพวง",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลโนนไทย",
+      "district": "อำเภอโนนไทย",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลประทาย",
+      "district": "อำเภอประทาย",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสูงเนิน",
+      "district": "อำเภอสูงเนิน",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเสิงสาง",
+      "district": "อำเภอเสิงสาง",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองบุญมาก",
+      "district": "อำเภอหนองบุญมาก",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลห้วยแถลง",
+      "district": "อำเภอห้วยแถลง",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลแก้งสนามนาง",
+      "district": "อำเภอแก้งสนามนาง",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลขามทะเลสอ",
+      "district": "อำเภอขามทะเลสอ",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลขามสะแกแสง",
+      "district": "อำเภอขามสะแกแสง",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลคง",
+      "district": "อำเภอคง",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเฉลิมพระเกียรติ",
+      "district": "อำเภอเฉลิมพระเกียรติ",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเฉลิมพระเกียรติสมเด็จย่า 100 ปี เมืองยาง",
+      "district": "อำเภอเมืองยาง",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโนนแดง",
+      "district": "อำเภอโนนแดง",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านเหลื่อม",
+      "district": "อำเภอบ้านเหลื่อม",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพระทองคำ เฉลิมพระเกียรติ 80 พรรษา",
+      "district": "อำเภอพระทองคำ",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังน้ำเขียว",
+      "district": "อำเภอวังน้ำเขียว",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลลำทะเมนชัย",
+      "district": "อำเภอลำทะเมนชัย",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเทพารักษ์",
+      "district": "อำเภอเทพารักษ์",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลบัวลาย",
+      "district": "อำเภอบัวลาย",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลสีดา",
+      "district": "อำเภอสีดา",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลมกุฏคีรีวัน",
+      "district": "อำเภอปากช่อง",
+      "province": "นครราชสีมา",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลประโคนชัย",
+      "district": "อำเภอประโคนชัย",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลลำปลายมาศ",
+      "district": "อำเภอลำปลายมาศ",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสตึก",
+      "district": "อำเภอสตึก",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลละหานทราย",
+      "district": "อำเภอละหานทราย",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลกระสัง",
+      "district": "อำเภอกระสัง",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลคูเมือง",
+      "district": "อำเภอคูเมือง",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านกรวด",
+      "district": "อำเภอบ้านกรวด",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลพุทไธสง",
+      "district": "อำเภอพุทไธสง",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองกี่",
+      "district": "อำเภอหนองกี่",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเฉลิมพระเกียรติ",
+      "district": "อำเภอเฉลิมพระเกียรติ",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลชำนิ",
+      "district": "อำเภอชำนิ",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาโพธิ์",
+      "district": "อำเภอนาโพธิ์",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโนนดินแดง",
+      "district": "อำเภอโนนดินแดง",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโนนสุวรรณ",
+      "district": "อำเภอโนนสุวรรณ",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านใหม่ไชยพจน์",
+      "district": "อำเภอบ้านใหม่ไชยพจน์",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปะคำ",
+      "district": "อำเภอปะคำ",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพลับพลาชัย",
+      "district": "อำเภอพลับพลาชัย",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองหงส์",
+      "district": "อำเภอหนองหงส์",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลห้วยราช",
+      "district": "อำเภอห้วยราช",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านด่าน",
+      "district": "อำเภอบ้านด่าน",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแคนดง",
+      "district": "อำเภอแคนดง",
+      "province": "บุรีรัมย์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าตูม",
+      "district": "อำเภอท่าตูม",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลรัตนบุรี",
+      "district": "อำเภอรัตนบุรี",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสังขะ",
+      "district": "อำเภอสังขะ",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลกาบเชิง",
+      "district": "อำเภอกาบเชิง",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลลำดวน",
+      "district": "อำเภอลำดวน",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลชุมพลบุรี",
+      "district": "อำเภอชุมพลบุรี",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลจอมพระ",
+      "district": "อำเภอจอมพระ",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบัวเชด",
+      "district": "อำเภอบัวเชด",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพนมดงรัก เฉลิมพระเกียรติ 80 พรรษา",
+      "district": "อำเภอพนมดงรัก",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสนม",
+      "district": "อำเภอสนม",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสำโรงทาบ",
+      "district": "อำเภอสำโรงทาบ",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีณรงค์",
+      "district": "อำเภอศรีณรงค์",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโนนนารายณ์",
+      "district": "อำเภอโนนนารายณ์",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเขวาสินรินทร์",
+      "district": "อำเภอเขวาสินรินทร์",
+      "province": "สุรินทร์",
+      "health_region": "เขตสุขภาพที่ 9",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพิบูลมังสาหาร",
+      "district": "อำเภอพิบูลมังสาหาร",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลเขื่องใน",
+      "district": "อำเภอเขื่องใน",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเขมราฐ",
+      "district": "อำเภอเขมราฐ",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลน้ำยืน",
+      "district": "อำเภอน้ำยืน",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลบุณฑริก",
+      "district": "อำเภอบุณฑริก",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลม่วงสามสิบ",
+      "district": "อำเภอม่วงสามสิบ",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลกุดข้าวปุ้น",
+      "district": "อำเภอกุดข้าวปุ้น",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโขงเจียม",
+      "district": "อำเภอโขงเจียม",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลตาลสุม",
+      "district": "อำเภอตาลสุม",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลทุ่งศรีอุดม",
+      "district": "อำเภอทุ่งศรีอุดม",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาจะหลวย",
+      "district": "อำเภอนาจะหลวย",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาตาล",
+      "district": "อำเภอนาตาล",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาเยีย",
+      "district": "อำเภอนาเยีย",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโพธิ์ไทร",
+      "district": "อำเภอโพธิ์ไทร",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีเมืองใหม่",
+      "district": "อำเภอศรีเมืองใหม่",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสำโรง",
+      "district": "อำเภอสำโรง",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสิรินธร",
+      "district": "อำเภอสิรินธร",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลน้ำขุ่น",
+      "district": "อำเภอน้ำขุ่น",
+      "province": "อุบลราชธานี",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลหัวตะพาน",
+      "district": "อำเภอหัวตะพาน",
+      "province": "อำนาจเจริญ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลชานุมาน",
+      "district": "อำเภอชานุมาน",
+      "province": "อำนาจเจริญ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปทุมราชวงศา",
+      "district": "อำเภอปทุมราชวงศา",
+      "province": "อำนาจเจริญ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพนา",
+      "district": "อำเภอพนา",
+      "province": "อำนาจเจริญ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลลืออำนาจ",
+      "district": "อำเภอลืออำนาจ",
+      "province": "อำนาจเจริญ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเสนางคนิคม",
+      "district": "อำเภอเสนางคนิคม",
+      "province": "อำนาจเจริญ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลอุทุมพรพิสัย",
+      "district": "อำเภออุทุมพรพิสัย",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลราษีไศล",
+      "district": "อำเภอราษีไศล",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลขุขันธ์",
+      "district": "อำเภอขุขันธ์",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลกันทรารมย์",
+      "district": "อำเภอกันทรารมย์",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลขุนหาญ",
+      "district": "อำเภอขุนหาญ",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีรัตนะ",
+      "district": "อำเภอศรีรัตนะ",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลน้ำเกลี้ยง",
+      "district": "อำเภอน้ำเกลี้ยง",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโนนคูณ",
+      "district": "อำเภอโนนคูณ",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบึงบูรพ์",
+      "district": "อำเภอบึงบูรพ์",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเบญจลักษ์ เฉลิมพระเกียรติ 80 พรรษา",
+      "district": "อำเภอเบญจลักษ์",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปรางค์กู่",
+      "district": "อำเภอปรางค์กู่",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพยุห์",
+      "district": "อำเภอพยุห์",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลไพรบึง",
+      "district": "อำเภอไพรบึง",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลโพธิ์ศรีสุวรรณ",
+      "district": "อำเภอโพธิ์ศรีสุวรรณ",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลภูสิงห์",
+      "district": "อำเภอภูสิงห์",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเมืองจันทร์",
+      "district": "อำเภอเมืองจันทร์",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลยางชุมน้อย",
+      "district": "อำเภอยางชุมน้อย",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังหิน",
+      "district": "อำเภอวังหิน",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลห้วยทับทัน",
+      "district": "อำเภอห้วยทับทัน",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศิลาลาด",
+      "district": "อำเภอศิลาลาด",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลโคกจาน",
+      "district": "อำเภออุทุมพรพิสัย",
+      "province": "ศรีสะเกษ",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลคำชะอี",
+      "district": "อำเภอคำชะอี",
+      "province": "มุกดาหาร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลดงหลวง",
+      "district": "อำเภอดงหลวง",
+      "province": "มุกดาหาร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลดอนตาล",
+      "district": "อำเภอดอนตาล",
+      "province": "มุกดาหาร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนิคมคำสร้อย",
+      "district": "อำเภอนิคมคำสร้อย",
+      "province": "มุกดาหาร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองสูง",
+      "district": "อำเภอหนองสูง",
+      "province": "มุกดาหาร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหว้านใหญ่",
+      "district": "อำเภอหว้านใหญ่",
+      "province": "มุกดาหาร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชเลิงนกทา",
+      "district": "อำเภอเลิงนกทา",
+      "province": "ยโสธร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลกุดชุม",
+      "district": "อำเภอกุดชุม",
+      "province": "ยโสธร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลค้อวัง",
+      "district": "อำเภอค้อวัง",
+      "province": "ยโสธร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลคำเขื่อนแก้ว",
+      "district": "อำเภอคำเขื่อนแก้ว",
+      "province": "ยโสธร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลทรายมูล",
+      "district": "อำเภอทรายมูล",
+      "province": "ยโสธร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลไทยเจริญ",
+      "district": "อำเภอไทยเจริญ",
+      "province": "ยโสธร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลป่าติ้ว",
+      "district": "อำเภอป่าติ้ว",
+      "province": "ยโสธร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลมหาชนะชัย",
+      "district": "อำเภอมหาชนะชัย",
+      "province": "ยโสธร",
+      "health_region": "เขตสุขภาพที่ 10",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเขาพนม",
+      "district": "อำเภอเขาพนม",
+      "province": "กระบี่",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลปลายพระยา",
+      "district": "อำเภอปลายพระยา",
+      "province": "กระบี่",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลคลองท่อม",
+      "district": "อำเภอคลองท่อม",
+      "province": "กระบี่",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลอ่าวลึก",
+      "district": "อำเภออ่าวลึก",
+      "province": "กระบี่",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลลำทับ",
+      "district": "อำเภอลำทับ",
+      "province": "กระบี่",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเหนือคลอง",
+      "district": "อำเภอเหนือคลอง",
+      "province": "กระบี่",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเกาะลันตา",
+      "district": "อำเภอเกาะลันตา",
+      "province": "กระบี่",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเกาะพีพี",
+      "district": "อำเภอเมืองกระบี่",
+      "province": "กระบี่",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลหลังสวน",
+      "district": "อำเภอหลังสวน",
+      "province": "ชุมพร",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าแซะ",
+      "district": "อำเภอท่าแซะ",
+      "province": "ชุมพร",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสวี",
+      "district": "อำเภอสวี",
+      "province": "ชุมพร",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลปะทิว",
+      "district": "อำเภอปะทิว",
+      "province": "ชุมพร",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพะโต๊ะ",
+      "district": "อำเภอพะโต๊ะ",
+      "province": "ชุมพร",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลละแม",
+      "district": "อำเภอละแม",
+      "province": "ชุมพร",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลทุ่งตะโก",
+      "district": "อำเภอทุ่งตะโก",
+      "province": "ชุมพร",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปากน้ำหลังสวน",
+      "district": "อำเภอหลังสวน",
+      "province": "ชุมพร",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลมาบอำมฤต",
+      "district": "อำเภอปะทิว",
+      "province": "ชุมพร",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปากน้ำชุมพร",
+      "district": "อำเภอเมืองชุมพร",
+      "province": "ชุมพร",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชฉวาง",
+      "district": "อำเภอฉวาง",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลปากพนัง",
+      "district": "อำเภอปากพนัง",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลชะอวด",
+      "district": "อำเภอชะอวด",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเชียรใหญ่",
+      "district": "อำเภอเชียรใหญ่",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลทุ่งใหญ่",
+      "district": "อำเภอทุ่งใหญ่",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลร่อนพิบูลย์",
+      "district": "อำเภอร่อนพิบูลย์",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลขนอม",
+      "district": "อำเภอขนอม",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลจุฬาภรณ์",
+      "district": "อำเภอจุฬาภรณ์",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาบอน",
+      "district": "อำเภอนาบอน",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางขัน",
+      "district": "อำเภอบางขัน",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพรหมคีรี",
+      "district": "อำเภอพรหมคีรี",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพิปูน",
+      "district": "อำเภอพิปูน",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลลานสกา",
+      "district": "อำเภอลานสกา",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหัวไทร",
+      "district": "อำเภอหัวไทร",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพ่อท่านคล้ายวาจาสิทธิ์",
+      "district": "อำเภอช้างกลาง",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลพระพรหม",
+      "district": "อำเภอพระพรหม",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเฉลิมพระเกียรติ นครศรีธรรมราช",
+      "district": "อำเภอเฉลิมพระเกียรติ",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลถ้ำพรรณรา",
+      "district": "อำเภอถ้ำพรรณรา",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลนบพิตำ",
+      "district": "อำเภอนพพิตำ",
+      "province": "นครศรีธรรมราช",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลกะปงชัยพัฒน์",
+      "district": "อำเภอกะปง",
+      "province": "พังงา",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเกาะยาวชัยพัฒน์",
+      "district": "อำเภอเกาะยาว",
+      "province": "พังงา",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลคุระบุรีชัยพัฒน์",
+      "district": "อำเภอคุระบุรี",
+      "province": "พังงา",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลตะกั่วทุ่ง",
+      "district": "อำเภอตะกั่วทุ่ง",
+      "province": "พังงา",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลทับปุด",
+      "district": "อำเภอทับปุด",
+      "province": "พังงา",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท้ายเหมืองชัยพัฒน์",
+      "district": "อำเภอท้ายเหมือง",
+      "province": "พังงา",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางไทร",
+      "district": "อำเภอตะกั่วป่า",
+      "province": "พังงา",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลป่าตอง",
+      "district": "อำเภอกะทู้",
+      "province": "ภูเก็ต",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลฉลอง",
+      "district": "อำเภอเมืองภูเก็ต",
+      "province": "ภูเก็ต",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลถลาง",
+      "district": "อำเภอถลาง",
+      "province": "ภูเก็ต",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลกระบุรี",
+      "district": "อำเภอกระบุรี",
+      "province": "ระนอง",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลกะเปอร์",
+      "district": "อำเภอกะเปอร์",
+      "province": "ระนอง",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลละอุ่น",
+      "district": "อำเภอละอุ่น",
+      "province": "ระนอง",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลสุขสำราญ",
+      "district": "อำเภอสุขสำราญ",
+      "province": "ระนอง",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลกาญจนดิษฐ์",
+      "district": "อำเภอกาญจนดิษฐ์",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลไชยา",
+      "district": "อำเภอไชยา",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าโรงช้าง",
+      "district": "อำเภอพุนพิน",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านนาสาร",
+      "district": "อำเภอบ้านนาสาร",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชเวียงสระ",
+      "district": "อำเภอเวียงสระ",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลเกาะพงัน",
+      "district": "อำเภอเกาะพะงัน",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลพนม",
+      "district": "อำเภอพนม",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลพระแสง",
+      "district": "อำเภอพระแสง",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลพุนพิน",
+      "district": "อำเภอพุนพิน",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลคีรีรัฐนิคม",
+      "district": "อำเภอคีรีรัฐนิคม",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเคียนซา",
+      "district": "อำเภอเคียนซา",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลชัยบุรี",
+      "district": "อำเภอชัยบุรี",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลดอนสัก",
+      "district": "อำเภอดอนสัก",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าฉาง",
+      "district": "อำเภอท่าฉาง",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าชนะ",
+      "district": "อำเภอท่าชนะ",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านตาขุน",
+      "district": "อำเภอบ้านตาขุน",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบ้านนาเดิม",
+      "district": "อำเภอบ้านนาเดิม",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวิภาวดี",
+      "district": "อำเภอวิภาวดี",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเกาะเต่า",
+      "district": "อำเภอเกาะพะงัน",
+      "province": "สุราษฎร์ธานี",
+      "health_region": "เขตสุขภาพที่ 11",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลห้วยยอด",
+      "district": "อำเภอห้วยยอด",
+      "province": "ตรัง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลกันตัง",
+      "district": "อำเภอกันตัง",
+      "province": "ตรัง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลย่านตาขาว",
+      "district": "อำเภอย่านตาขาว",
+      "province": "ตรัง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลนาโยง",
+      "district": "อำเภอนาโยง",
+      "province": "ตรัง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปะเหลียน",
+      "district": "อำเภอปะเหลียน",
+      "province": "ตรัง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลรัษฎา",
+      "district": "อำเภอรัษฎา",
+      "province": "ตรัง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลวังวิเศษ",
+      "district": "อำเภอวังวิเศษ",
+      "province": "ตรัง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสิเกา",
+      "district": "อำเภอสิเกา",
+      "province": "ตรัง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหาดสำราญ เฉลิมพระเกียรติ 80 พรรษา",
+      "district": "อำเภอหาดสำราญ",
+      "province": "ตรัง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลตากใบ",
+      "district": "อำเภอตากใบ",
+      "province": "นราธิวาส",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลระแงะ",
+      "district": "อำเภอระแงะ",
+      "province": "นราธิวาส",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลรือเสาะ",
+      "district": "อำเภอรือเสาะ",
+      "province": "นราธิวาส",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลจะแนะ",
+      "district": "อำเภอจะแนะ",
+      "province": "นราธิวาส",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเจาะไอร้อง",
+      "district": "อำเภอเจาะไอร้อง",
+      "province": "นราธิวาส",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบาเจาะ",
+      "district": "อำเภอบาเจาะ",
+      "province": "นราธิวาส",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลยี่งอ เฉลิมพระเกียรติ 80 พรรษา",
+      "district": "อำเภอยี่งอ",
+      "province": "นราธิวาส",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแว้ง",
+      "district": "อำเภอแว้ง",
+      "province": "นราธิวาส",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีสาคร",
+      "district": "อำเภอศรีสาคร",
+      "province": "นราธิวาส",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสุคิริน",
+      "district": "อำเภอสุคิริน",
+      "province": "นราธิวาส",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสุไหงปาดี",
+      "district": "อำเภอสุไหงปาดี",
+      "province": "นราธิวาส",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชสายบุรี",
+      "district": "อำเภอสายบุรี",
+      "province": "ปัตตานี",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลโคกโพธิ์",
+      "district": "อำเภอโคกโพธิ์",
+      "province": "ปัตตานี",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลกะพ้อ",
+      "district": "อำเภอกะพ้อ",
+      "province": "ปัตตานี",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลทุ่งยางแดง",
+      "district": "อำเภอทุ่งยางแดง",
+      "province": "ปัตตานี",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปะนาเระ",
+      "district": "อำเภอปะนาเระ",
+      "province": "ปัตตานี",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลมายอ",
+      "district": "อำเภอมายอ",
+      "province": "ปัตตานี",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลแม่ลาน",
+      "district": "อำเภอแม่ลาน",
+      "province": "ปัตตานี",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลไม้แก่น",
+      "district": "อำเภอไม้แก่น",
+      "province": "ปัตตานี",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลยะรัง",
+      "district": "อำเภอยะรัง",
+      "province": "ปัตตานี",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลยะหริ่ง",
+      "district": "อำเภอยะหริ่ง",
+      "province": "ปัตตานี",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลหนองจิก",
+      "district": "อำเภอหนองจิก",
+      "province": "ปัตตานี",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลควนขนุน",
+      "district": "อำเภอควนขนุน",
+      "province": "พัทลุง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลตะโหมด",
+      "district": "อำเภอตะโหมด",
+      "province": "พัทลุง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลกงหรา",
+      "district": "อำเภอกงหรา",
+      "province": "พัทลุง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลเขาชัยสน",
+      "district": "อำเภอเขาชัยสน",
+      "province": "พัทลุง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางแก้ว",
+      "district": "อำเภอบางแก้ว",
+      "province": "พัทลุง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปากพะยูน",
+      "district": "อำเภอปากพะยูน",
+      "province": "พัทลุง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลป่าบอน",
+      "district": "อำเภอป่าบอน",
+      "province": "พัทลุง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลป่าพะยอม",
+      "district": "อำเภอป่าพะยอม",
+      "province": "พัทลุง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีบรรพต",
+      "district": "อำเภอศรีบรรพต",
+      "province": "พัทลุง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลศรีนครินทร์ (ปัญญานันทภิกขุ)",
+      "district": "อำเภอศรีนครินทร์",
+      "province": "พัทลุง",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F3"
+    },
+    {
+      "hospital": "โรงพยาบาลรามัน",
+      "district": "อำเภอรามัน",
+      "province": "ยะลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระยุพราชยะหา",
+      "district": "อำเภอยะหา",
+      "province": "ยะลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลกรงปินัง",
+      "district": "อำเภอกรงปินัง",
+      "province": "ยะลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลกาบัง",
+      "district": "อำเภอกาบัง",
+      "province": "ยะลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลธารโต",
+      "district": "อำเภอธารโต",
+      "province": "ยะลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบันนังสตา",
+      "district": "อำเภอบันนังสตา",
+      "province": "ยะลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสมเด็จพระบรมราชินีนาถ ณ",
+      "district": "อำเภอนาทวี อำเภอนาทวี",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลจะนะ",
+      "district": "อำเภอจะนะ",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลเทพา",
+      "district": "อำเภอเทพา",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลระโนด",
+      "district": "อำเภอระโนด",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลสะเดา",
+      "district": "อำเภอสะเดา",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F1"
+    },
+    {
+      "hospital": "โรงพยาบาลคลองหอยโข่ง",
+      "district": "อำเภอคลองหอยโข่ง",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสิงหนคร",
+      "district": "อำเภอสิงหนคร",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลบางกล่ำ",
+      "district": "อำเภอบางกล่ำ",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลปาดังเบซาร์",
+      "district": "อำเภอสะเดา",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลควนเนียง",
+      "district": "อำเภอควนเนียง",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลนาหม่อม",
+      "district": "อำเภอนาหม่อม",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลรัตภูมิ",
+      "district": "อำเภอรัตภูมิ",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลกระแสสินธุ์",
+      "district": "อำเภอกระแสสินธุ์",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสะบ้าย้อย",
+      "district": "อำเภอสะบ้าย้อย",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลสทิงพระ",
+      "district": "อำเภอสทิงพระ",
+      "province": "สงขลา",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลละงู",
+      "district": "อำเภอละงู",
+      "province": "สตูล",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ M2"
+    },
+    {
+      "hospital": "โรงพยาบาลควนกาหลง",
+      "district": "อำเภอควนกาหลง",
+      "province": "สตูล",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลควนโดน",
+      "district": "อำเภอควนโดน",
+      "province": "สตูล",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลท่าแพ",
+      "district": "อำเภอท่าแพ",
+      "province": "สตูล",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลทุ่งหว้า",
+      "district": "อำเภอทุ่งหว้า",
+      "province": "สตูล",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    },
+    {
+      "hospital": "โรงพยาบาลมะนัง",
+      "district": "อำเภอมะนัง",
+      "province": "สตูล",
+      "health_region": "เขตสุขภาพที่ 12",
+      "level": "ระดับ F2"
+    }
+  ],
+  "meta": {
+    "title": "รายชื่อโรงพยาบาลชุมชนในประเทศไทย - ดาวน์โหลดฟรี",
+    "description": "โรงพยาบาลชุมชนในประเทศไทย จำแนกตามเขตสุขภาพ จังหวัด และระดับโรงพยาบาล พร้อมอำเภอที่ตั้ง มีทั้งหมด 769 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "รายชื่อโรงพยาบาลชุมชนในประเทศไทย | ListBase",
+    "seo_description": "ดาวน์โหลด รายชื่อโรงพยาบาลชุมชนในประเทศไทย — 769 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 769 รายการ / 5 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: open data"
+    ]
+  }
+}

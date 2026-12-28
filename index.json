@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-26T02:40:22.490Z",
-  "total_datasets": 909,
-  "total_records": 322094,
+  "generated": "2026-12-28T02:26:43.768Z",
+  "total_datasets": 910,
+  "total_records": 322863,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -9239,6 +9239,32 @@
         "xlsx": {
           "name": "th-ratthamontri-satharanasuk_TH.xlsx",
           "size": 10926
+        }
+      }
+    },
+    {
+      "id": "th-rongphayaban-chumchon",
+      "name": "รายชื่อโรงพยาบาลชุมชนในประเทศไทย",
+      "category": "health",
+      "record_count": 769,
+      "columns": [
+        "hospital",
+        "district",
+        "province",
+        "health_region",
+        "level"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 228384,
+      "files": {
+        "csv": {
+          "name": "th-rongphayaban-chumchon_TH.csv",
+          "size": 142319
+        },
+        "xlsx": {
+          "name": "th-rongphayaban-chumchon_TH.xlsx",
+          "size": 33544
         }
       }
     },
