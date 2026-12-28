@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-28T02:26:54.387Z",
-  "total_datasets": 911,
-  "total_records": 322955,
+  "generated": "2026-12-28T02:27:04.352Z",
+  "total_datasets": 912,
+  "total_records": 323036,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -11207,6 +11207,33 @@
         "xlsx": {
           "name": "th-political-party-pm-candidates_TH.xlsx",
           "size": 13323
+        }
+      }
+    },
+    {
+      "id": "th-prathan-ratthasapha",
+      "name": "รายชื่อประธานรัฐสภาไทย",
+      "category": "politics",
+      "record_count": 81,
+      "columns": [
+        "number",
+        "name",
+        "term_start",
+        "term_end",
+        "duration",
+        "position"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 32535,
+      "files": {
+        "csv": {
+          "name": "th-prathan-ratthasapha_TH.csv",
+          "size": 20372
+        },
+        "xlsx": {
+          "name": "th-prathan-ratthasapha_TH.xlsx",
+          "size": 11202
         }
       }
     },
