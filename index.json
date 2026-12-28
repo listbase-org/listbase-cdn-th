@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-28T02:26:43.768Z",
-  "total_datasets": 910,
-  "total_records": 322863,
+  "generated": "2026-12-28T02:26:54.387Z",
+  "total_datasets": 911,
+  "total_records": 322955,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "history",
@@ -9137,6 +9137,29 @@
         "xlsx": {
           "name": "th-chit-wakkhin-hpv-rai-changwat-2567-2568_TH.xlsx",
           "size": 10313
+        }
+      }
+    },
+    {
+      "id": "th-khana-satharanasuksat",
+      "name": "รายชื่อคณะสาธารณสุขศาสตร์ในประเทศไทย",
+      "category": "health",
+      "record_count": 92,
+      "columns": [
+        "name",
+        "group"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 29258,
+      "files": {
+        "csv": {
+          "name": "th-khana-satharanasuksat_TH.csv",
+          "size": 23202
+        },
+        "xlsx": {
+          "name": "th-khana-satharanasuksat_TH.xlsx",
+          "size": 9425
         }
       }
     },
