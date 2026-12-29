@@ -1,0 +1,272 @@
+{
+  "id": "th-thai-womens-national-volleyball-players",
+  "name": "นักกีฬาวอลเลย์บอลหญิงทีมชาติไทย",
+  "title": "นักกีฬาวอลเลย์บอลหญิงทีมชาติไทย",
+  "description": "รายชื่อนักกีฬาวอลเลย์บอลหญิงทีมชาติไทยชุดปัจจุบัน พร้อมตำแหน่ง สโมสร และข้อมูลทางร่างกาย",
+  "category": "sports",
+  "source": "https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%AD%E0%B8%A5%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B8%9A%E0%B8%AD%E0%B8%A5%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%84%E0%B8%97%E0%B8%A2",
+  "source_url": "https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%AD%E0%B8%A5%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B8%9A%E0%B8%AD%E0%B8%A5%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%84%E0%B8%97%E0%B8%A2",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "position",
+      "label": "Position",
+      "type": "string"
+    },
+    {
+      "key": "height",
+      "label": "Height",
+      "type": "string"
+    },
+    {
+      "key": "weight",
+      "label": "Weight",
+      "type": "string"
+    },
+    {
+      "key": "club",
+      "label": "Club",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "name": "กัลยรัตน์ คำวงษ์",
+      "position": "ตัวรับอิสระ",
+      "height": "1.68 m (5 ft 6 in)",
+      "weight": "58 kg (128 lb)",
+      "club": "นครราชสีมา คิวมินซี"
+    },
+    {
+      "number": "2",
+      "name": "ปิยะนุช แป้นน้อย",
+      "position": "ตัวรับอิสระ",
+      "height": "1.70 m (5 ft 7 in)",
+      "weight": "62 kg (137 lb)",
+      "club": "แอลโอวีบี แอตแลนตา"
+    },
+    {
+      "number": "3",
+      "name": "พรพรรณ เกิดปราชญ์",
+      "position": "ตัวเซต",
+      "height": "1.73 m (5 ft 8 in)",
+      "weight": "65 kg (143 lb)",
+      "club": "ออร์แลนโดวาลคิรีส์"
+    },
+    {
+      "number": "4",
+      "name": "ดลพร สินโพธิ์",
+      "position": "ตัวตบหัวเสา",
+      "height": "1.75 m (5 ft 9 in)",
+      "weight": "62 kg (137 lb)",
+      "club": "อารันเมร์ ยามากาตะ"
+    },
+    {
+      "number": "5",
+      "name": "ทัดดาว นึกแจ้ง",
+      "position": "บอลเร็ว",
+      "height": "1.85 m (6 ft 1 in)",
+      "weight": "72 kg (159 lb)",
+      "club": "พีเอฟยู บลูแคตส์"
+    },
+    {
+      "number": "6",
+      "name": "วริศรา สีทาเลิศ",
+      "position": "ตัวตบหัวเสา",
+      "height": "1.73 m (5 ft 8 in)",
+      "weight": "61 kg (134 lb)",
+      "club": "สุพรีม ทิพย ชลบุรี-อี.เทค"
+    },
+    {
+      "number": "7",
+      "name": "ณัฐวรรณ ผาดไธสง",
+      "position": "ตัวตบตรงข้ามหัวเสา",
+      "height": "1.80 m (5 ft 11 in)",
+      "weight": "70 kg (150 lb)",
+      "club": "มหาวิทยาลัยขอนแก่น ขอนแก่นสตาร์"
+    },
+    {
+      "number": "8",
+      "name": "วารุณี การรัมย์",
+      "position": "บอลเร็ว",
+      "height": "1.83 m (6 ft 0 in)",
+      "weight": "67 kg (148 lb)",
+      "club": "นครราชสีมา คิวมินซี"
+    },
+    {
+      "number": "9",
+      "name": "จิดาภา นาหัวหนอง",
+      "position": "ตัวรับอิสระ",
+      "height": "1.65 m (5 ft 5 in)",
+      "weight": "53 kg (117 lb)",
+      "club": "มูรอฟ อัซ เทอร์มินอล"
+    },
+    {
+      "number": "10",
+      "name": "กาญจนา สีใสแก้ว",
+      "position": "ตัวตบหัวเสา",
+      "height": "1.80 m (5 ft 11 in)",
+      "weight": "63 kg (139 lb)",
+      "club": "นครปฐมเอสเอสอาร์เอสยู"
+    },
+    {
+      "number": "11",
+      "name": "ศศิภาพร จันทรวิสูตร",
+      "position": "ตัวตบหัวเสา",
+      "height": "1.75 m (5 ft 9 in)",
+      "weight": "65 kg (143 lb)",
+      "club": "[./Https: / www.siamsport.co.th/other-sports/volleyball/106417/ LOVB Salt Lake]"
+    },
+    {
+      "number": "12",
+      "name": "หัตถยา บำรุงสุข",
+      "position": "บอลเร็ว",
+      "height": "1.80 m (5 ft 11 in)",
+      "weight": "73 kg (161 lb)",
+      "club": "Hisamitsu Springs"
+    },
+    {
+      "number": "13",
+      "name": "กนกพร แสงทอง",
+      "position": "ตัวเซต",
+      "height": "1.70 m (5 ft 7 in)",
+      "weight": "65 kg (143 lb)",
+      "club": "สุพรีม ทิพย ชลบุรี-อี.เทค"
+    },
+    {
+      "number": "14",
+      "name": "กัตติกา แก้วพิน",
+      "position": "ตัวตบหัวเสา",
+      "height": "1.71 m (5 ft 7 in)",
+      "weight": "56 kg (123 lb)",
+      "club": "สุพรีม ทิพย ชลบุรี-อี.เทค"
+    },
+    {
+      "number": "15",
+      "name": "ณัฐณิชา ใจแสน",
+      "position": "ตัวเซต",
+      "height": "1.72 m (5 ft 8 in)",
+      "weight": "55 kg (121 lb)",
+      "club": "พีเอฟยู บลูแคตส์"
+    },
+    {
+      "number": "16",
+      "name": "พิมพิชยา ก๊กรัมย์",
+      "position": "ตัวตบตรงข้ามหัวเสา",
+      "height": "1.80 m (5 ft 11 in)",
+      "weight": "62 kg (137 lb)",
+      "club": "เอสเอสซี พาล์มเบิร์ก ชเวรีน"
+    },
+    {
+      "number": "17",
+      "name": "นันท์นภัส มูลจะคำ",
+      "position": "ตัวตบตรงข้ามหัวเสา",
+      "height": "1.73 m (5 ft 8 in)",
+      "weight": "58 kg (128 lb)",
+      "club": "แฮนด์อินแฮนด์รือเสาะราชมงคลธัญบุรี"
+    },
+    {
+      "number": "18",
+      "name": "อัจฉราพร คงยศ",
+      "position": "ตัวตบหัวเสา",
+      "height": "1.80 m (5 ft 11 in)",
+      "weight": "65 kg (143 lb)",
+      "club": "เอ็นอีซี เรดรอกเกตส์"
+    },
+    {
+      "number": "19",
+      "name": "ชัชชุอร โมกศรี",
+      "position": "ตัวตบหัวเสา",
+      "height": "1.80 m (5 ft 11 in)",
+      "weight": "58 kg (128 lb)",
+      "club": "วิกโตรินะ ฮิเมจิ"
+    },
+    {
+      "number": "20",
+      "name": "ณัฐริกา วะสาร",
+      "position": "บอลเร็ว",
+      "height": "1.81 m (5 ft 11 in)",
+      "weight": "58 kg (128 lb)",
+      "club": "สุพรีม ทิพย ชลบุรี-อี.เทค"
+    },
+    {
+      "number": "21",
+      "name": "ธนัชชา สุขสด",
+      "position": "ตัวตบตรงข้ามหัวเสา",
+      "height": "1.80 m (5 ft 11 in)",
+      "weight": "70 kg (150 lb)",
+      "club": "โคเรียเอ็กซ์เพรสเวย์คอร์ปอเรชันไฮพาส"
+    },
+    {
+      "number": "22",
+      "name": "ณิชากร วันศุกร์",
+      "position": "ตัวรับอิสระ",
+      "height": "1.57 m (5 ft 2 in)",
+      "weight": "58 kg (128 lb)",
+      "club": "สุพรีม ทิพย ชลบุรี-อี.เทค"
+    },
+    {
+      "number": "23",
+      "name": "ณัฐธิมา กุบแก้ว",
+      "position": "ตัวตบหัวเสา",
+      "height": "1.80 m (5 ft 11 in)",
+      "weight": "62 kg (137 lb)",
+      "club": "สุพรีม ทิพย ชลบุรี-อี.เทค"
+    },
+    {
+      "number": "24",
+      "name": "กัญญารัตน์ ขุนเมือง",
+      "position": "บอลเร็ว",
+      "height": "1.85 m (6 ft 1 in)",
+      "weight": "70 kg (150 lb)",
+      "club": "สุพรีม ทิพย ชลบุรี-อี.เทค"
+    },
+    {
+      "number": "27",
+      "name": "สุภาวดี พันวิไล",
+      "position": "ตัวตบหัวเสา",
+      "height": "1.85 m (6 ft 1 in)",
+      "weight": "76 kg (168 lb)",
+      "club": "สุพรีม ทิพย ชลบุรี-อี.เทค"
+    },
+    {
+      "number": "29",
+      "name": "วิมลรัตน์ ทะนะพันธุ์",
+      "position": "บอลเร็ว",
+      "height": "1.80 m (5 ft 11 in)",
+      "weight": "59 kg (130 lb)",
+      "club": "กุมมะ กรีนวิงส์"
+    },
+    {
+      "number": "68",
+      "name": "วิรัลยุพา อินจันทร์",
+      "position": "ตัวตบตรงข้ามหัวเสา",
+      "height": "1.82 m (6 ft 0 in)",
+      "weight": "70 kg (150 lb)",
+      "club": "นครราชสีมา คิวมินซี"
+    }
+  ],
+  "meta": {
+    "title": "นักกีฬาวอลเลย์บอลหญิงทีมชาติไทย - ดาวน์โหลดฟรี",
+    "description": "รายชื่อนักกีฬาวอลเลย์บอลหญิงทีมชาติไทยชุดปัจจุบัน พร้อมตำแหน่ง สโมสร และข้อมูลทางร่างกาย มีทั้งหมด 27 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "นักกีฬาวอลเลย์บอลหญิงทีมชาติไทย | ListBase",
+    "seo_description": "ดาวน์โหลด นักกีฬาวอลเลย์บอลหญิงทีมชาติไทย — 27 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 27 รายการ / 6 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%AD%E0%B8%A5%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B8%9A%E0%B8%AD%E0%B8%A5%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%84%E0%B8%97%E0%B8%A2"
+    ]
+  }
+}
