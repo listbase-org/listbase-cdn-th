@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-28T02:27:04.352Z",
-  "total_datasets": 912,
-  "total_records": 323036,
+  "generated": "2026-12-29T02:34:51.434Z",
+  "total_datasets": 913,
+  "total_records": 323077,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -3015,6 +3015,29 @@
         "xlsx": {
           "name": "th-sinkha-otop-prapet-ahan-rai-changwat_TH.xlsx",
           "size": 335452
+        }
+      }
+    },
+    {
+      "id": "th-thai-southern-food",
+      "name": "อาหารไทยภาคใต้",
+      "category": "food",
+      "record_count": 41,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://th.wikipedia.org/wiki/%E0%B8%AB%E0%B8%A1%E0%B8%A7%E0%B8%94%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88:%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B9%83%E0%B8%95%E0%B9%89",
+      "updated": "2026-12",
+      "size": 32995,
+      "files": {
+        "csv": {
+          "name": "th-thai-southern-food_TH.csv",
+          "size": 28693
+        },
+        "xlsx": {
+          "name": "th-thai-southern-food_TH.xlsx",
+          "size": 13660
         }
       }
     },
