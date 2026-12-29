@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-29T02:34:51.434Z",
-  "total_datasets": 913,
-  "total_records": 323077,
+  "generated": "2026-12-29T02:35:05.566Z",
+  "total_datasets": 914,
+  "total_records": 323200,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -9547,6 +9547,32 @@
         "xlsx": {
           "name": "th-kabot-nai-prathet-thai_TH.xlsx",
           "size": 7712
+        }
+      }
+    },
+    {
+      "id": "th-monthon-thesaphiban-commissioners",
+      "name": "ผู้บัญชาการมณฑลเทศาภิบาล",
+      "category": "history",
+      "record_count": 123,
+      "columns": [
+        "monthon",
+        "name",
+        "start",
+        "end",
+        "duration"
+      ],
+      "source": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%A5%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B8%B2%E0%B8%A0%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A5",
+      "updated": "2026-12",
+      "size": 34662,
+      "files": {
+        "csv": {
+          "name": "th-monthon-thesaphiban-commissioners_TH.csv",
+          "size": 20556
+        },
+        "xlsx": {
+          "name": "th-monthon-thesaphiban-commissioners_TH.xlsx",
+          "size": 12025
         }
       }
     },
