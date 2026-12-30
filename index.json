@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-29T02:35:18.681Z",
-  "total_datasets": 915,
-  "total_records": 323227,
+  "generated": "2026-12-30T02:18:13.883Z",
+  "total_datasets": 916,
+  "total_records": 323263,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -26116,6 +26116,30 @@
         "xlsx": {
           "name": "th-si-pracham-wan_TH.xlsx",
           "size": 7098
+        }
+      }
+    },
+    {
+      "id": "th-wan-loi-kratong",
+      "name": "วันที่วันลอยกระทงในประเทศไทยรายปี",
+      "category": "time",
+      "record_count": 36,
+      "columns": [
+        "year_be",
+        "zodiac_year",
+        "date"
+      ],
+      "source": "https://th.wikipedia.org/wiki/วันลอยกระทง",
+      "updated": "2026-12",
+      "size": 7201,
+      "files": {
+        "csv": {
+          "name": "th-wan-loi-kratong_TH.csv",
+          "size": 2678
+        },
+        "xlsx": {
+          "name": "th-wan-loi-kratong_TH.xlsx",
+          "size": 7706
         }
       }
     },
