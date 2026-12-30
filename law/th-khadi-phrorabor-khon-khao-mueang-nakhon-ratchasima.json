@@ -1,0 +1,142 @@
+{
+  "id": "th-khadi-phrorabor-khon-khao-mueang-nakhon-ratchasima",
+  "name": "สถิติคดีความผิดตาม พ.ร.บ.คนเข้าเมือง จังหวัดนครราชสีมา",
+  "title": "สถิติคดีความผิดตาม พ.ร.บ.คนเข้าเมือง จังหวัดนครราชสีมา",
+  "description": "จำนวนคดีรับแจ้ง คดีที่จับกุม และผู้กระทำความผิดตามพระราชบัญญัติคนเข้าเมืองในจังหวัดนครราชสีมา จำแนกตามปีและประเภทความผิด",
+  "category": "law",
+  "source": "https://data.go.th/dataset/immigration-act-violations",
+  "source_url": "https://data.go.th/dataset/immigration-act-violations",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "year_be",
+      "label": "Year Be",
+      "type": "number"
+    },
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "offense_type",
+      "label": "Offense Type",
+      "type": "string"
+    },
+    {
+      "key": "reported_cases",
+      "label": "Reported Cases",
+      "type": "number"
+    },
+    {
+      "key": "arrested_cases",
+      "label": "Arrested Cases",
+      "type": "number"
+    },
+    {
+      "key": "offenders",
+      "label": "Offenders",
+      "type": "number"
+    },
+    {
+      "key": "reporting_agency",
+      "label": "Reporting Agency",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year_be": 2565,
+      "province": "นครราชสีมา",
+      "offense_type": "นำพาให้ที่พักพิง",
+      "reported_cases": 18,
+      "arrested_cases": 18,
+      "offenders": 42,
+      "reporting_agency": "ตำรวจภูธรจังหวัดนครราชสีมา"
+    },
+    {
+      "year_be": 2565,
+      "province": "นครราชสีมา",
+      "offense_type": "ลักลอบหลบหนีเข้าเมือง",
+      "reported_cases": 13,
+      "arrested_cases": 13,
+      "offenders": 23,
+      "reporting_agency": "ตำรวจภูธรจังหวัดนครราชสีมา"
+    },
+    {
+      "year_be": 2565,
+      "province": "นครราชสีมา",
+      "offense_type": "อื่นๆ",
+      "reported_cases": 0,
+      "arrested_cases": 0,
+      "offenders": 0,
+      "reporting_agency": "ตำรวจภูธรจังหวัดนครราชสีมา"
+    },
+    {
+      "year_be": 2566,
+      "province": "นครราชสีมา",
+      "offense_type": "นำพาให้ที่พักพิง",
+      "reported_cases": 10,
+      "arrested_cases": 10,
+      "offenders": 17,
+      "reporting_agency": "ตำรวจภูธรจังหวัดนครราชสีมา"
+    },
+    {
+      "year_be": 2566,
+      "province": "นครราชสีมา",
+      "offense_type": "ลักลอบหลบหนีเข้าเมือง",
+      "reported_cases": 130,
+      "arrested_cases": 123,
+      "offenders": 167,
+      "reporting_agency": "ตำรวจภูธรจังหวัดนครราชสีมา"
+    },
+    {
+      "year_be": 2566,
+      "province": "นครราชสีมา",
+      "offense_type": "อื่นๆ",
+      "reported_cases": 14,
+      "arrested_cases": 14,
+      "offenders": 14,
+      "reporting_agency": "ตำรวจภูธรจังหวัดนครราชสีมา"
+    },
+    {
+      "year_be": 2567,
+      "province": "นครราชสีมา",
+      "offense_type": "นำพาให้ที่พักพิง",
+      "reported_cases": 10,
+      "arrested_cases": 10,
+      "offenders": 16,
+      "reporting_agency": "ตำรวจภูธรจังหวัดนครราชสีมา"
+    },
+    {
+      "year_be": 2567,
+      "province": "นครราชสีมา",
+      "offense_type": "ลักลอบหลบหนีเข้าเมือง",
+      "reported_cases": 70,
+      "arrested_cases": 70,
+      "offenders": 75,
+      "reporting_agency": "ตำรวจภูธรจังหวัดนครราชสีมา"
+    },
+    {
+      "year_be": 2567,
+      "province": "นครราชสีมา",
+      "offense_type": "อื่นๆ",
+      "reported_cases": 7,
+      "arrested_cases": 7,
+      "offenders": 7,
+      "reporting_agency": "ตำรวจภูธรจังหวัดนครราชสีมา"
+    }
+  ],
+  "meta": {
+    "title": "สถิติคดีความผิดตาม พ.ร.บ.คนเข้าเมือง จังหวัดนครราชสีมา - ดาวน์โหลดฟรี",
+    "description": "จำนวนคดีรับแจ้ง คดีที่จับกุม และผู้กระทำความผิดตามพระราชบัญญัติคนเข้าเมืองในจังหวัดนครราชสีมา จำแนกตามปีและประเภทความผิด มีทั้งหมด 9 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "สถิติคดีความผิดตาม พ.ร.บ.คนเข้าเมือง จังหวัดนครราชสีมา | ListBase",
+    "seo_description": "ดาวน์โหลด สถิติคดีความผิดตาม พ.ร.บ.คนเข้าเมือง จังหวัดนครราชสีมา — 9 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 9 รายการ / 7 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://data.go.th/dataset/immigration-act-violations"
+    ]
+  }
+}

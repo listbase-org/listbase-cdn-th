@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-30T02:18:26.277Z",
-  "total_datasets": 917,
-  "total_records": 323288,
+  "generated": "2026-12-30T02:19:06.259Z",
+  "total_datasets": 918,
+  "total_records": 323297,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "math",
@@ -10238,6 +10238,34 @@
         "xlsx": {
           "name": "th-constitutional-court-major-rulings_TH.xlsx",
           "size": 10225
+        }
+      }
+    },
+    {
+      "id": "th-khadi-phrorabor-khon-khao-mueang-nakhon-ratchasima",
+      "name": "สถิติคดีความผิดตาม พ.ร.บ.คนเข้าเมือง จังหวัดนครราชสีมา",
+      "category": "law",
+      "record_count": 9,
+      "columns": [
+        "year_be",
+        "province",
+        "offense_type",
+        "reported_cases",
+        "arrested_cases",
+        "offenders",
+        "reporting_agency"
+      ],
+      "source": "https://data.go.th/dataset/immigration-act-violations",
+      "updated": "2026-12",
+      "size": 6248,
+      "files": {
+        "csv": {
+          "name": "th-khadi-phrorabor-khon-khao-mueang-nakhon-ratchasima_TH.csv",
+          "size": 1729
+        },
+        "xlsx": {
+          "name": "th-khadi-phrorabor-khon-khao-mueang-nakhon-ratchasima_TH.xlsx",
+          "size": 7187
         }
       }
     },
