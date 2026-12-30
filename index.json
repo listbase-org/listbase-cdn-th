@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-30T02:18:13.883Z",
-  "total_datasets": 916,
-  "total_records": 323263,
+  "generated": "2026-12-30T02:18:26.277Z",
+  "total_datasets": 917,
+  "total_records": 323288,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "environment",
@@ -1791,6 +1791,32 @@
         "xlsx": {
           "name": "th-phapphayon-yot-yiam-rangwan-thai_TH.xlsx",
           "size": 11603
+        }
+      }
+    },
+    {
+      "id": "th-rangwan-mekhala-phusadaeng",
+      "name": "ผู้ได้รับรางวัลเมขลา ประเภทการแสดงละครโทรทัศน์",
+      "category": "entertainment",
+      "record_count": 25,
+      "columns": [
+        "edition",
+        "best_actor",
+        "best_actress",
+        "best_supporting_actor",
+        "best_supporting_actress"
+      ],
+      "source": "https://th.wikipedia.org/wiki/รางวัลเมขลา",
+      "updated": "2026-12",
+      "size": 17367,
+      "files": {
+        "csv": {
+          "name": "th-rangwan-mekhala-phusadaeng_TH.csv",
+          "size": 11218
+        },
+        "xlsx": {
+          "name": "th-rangwan-mekhala-phusadaeng_TH.xlsx",
+          "size": 10004
         }
       }
     },
