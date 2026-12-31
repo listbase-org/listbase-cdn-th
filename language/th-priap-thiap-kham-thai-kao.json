@@ -1,0 +1,264 @@
+{
+  "id": "th-priap-thiap-kham-thai-kao",
+  "name": "เปรียบเทียบคำในภาษาไทยเก่า ภาษาไทยปัจจุบัน และภาษาใกล้เคียง",
+  "title": "เปรียบเทียบคำในภาษาไทยเก่า ภาษาไทยปัจจุบัน และภาษาใกล้เคียง",
+  "description": "ตัวอย่างคำแสดงความสัมพันธ์ระหว่างภาษาไท-กะไดเก่า ภาษาไทยเก่า ภาษาไทยปัจจุบัน และภาษาในตระกูลใกล้เคียง",
+  "category": "language",
+  "source": "https://th.wikipedia.org/wiki/ภาษาไทย",
+  "source_url": "https://th.wikipedia.org/wiki/ภาษาไทย",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "proto_kra_dai",
+      "label": "Proto Kra Dai",
+      "type": "string"
+    },
+    {
+      "key": "old_thai",
+      "label": "Old Thai",
+      "type": "string"
+    },
+    {
+      "key": "modern_thai",
+      "label": "Modern Thai",
+      "type": "string"
+    },
+    {
+      "key": "modern_lao",
+      "label": "Modern Lao",
+      "type": "string"
+    },
+    {
+      "key": "southern_zhuang",
+      "label": "Southern Zhuang",
+      "type": "string"
+    },
+    {
+      "key": "northern_zhuang",
+      "label": "Northern Zhuang",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "proto_kra_dai": "ʰma:",
+      "old_thai": "ʰma:",
+      "modern_thai": "หมา /ma:",
+      "modern_lao": "ໝາ /ma:",
+      "southern_zhuang": "ma /ma:",
+      "northern_zhuang": "ma /ma:"
+    },
+    {
+      "proto_kra_dai": "ʰmi:",
+      "old_thai": "ʰmi:",
+      "modern_thai": "หมี /mi:",
+      "modern_lao": "ໝີ /mi:",
+      "southern_zhuang": "mi /mi:",
+      "northern_zhuang": "mwi /mɯi"
+    },
+    {
+      "proto_kra_dai": "ʰmu:",
+      "old_thai": "ʰmu:",
+      "modern_thai": "หมู /mu:",
+      "modern_lao": "ໝູ /mu:",
+      "southern_zhuang": "mu /mu:",
+      "northern_zhuang": "mou /mou"
+    },
+    {
+      "proto_kra_dai": "ʰnu:",
+      "old_thai": "ʰnu:",
+      "modern_thai": "หนู /nu:",
+      "modern_lao": "ໜູ /nu:",
+      "southern_zhuang": "nu /nu:",
+      "northern_zhuang": "nou /nou"
+    },
+    {
+      "proto_kra_dai": "ʰna:",
+      "old_thai": "ʰna:",
+      "modern_thai": "หนา /na:",
+      "modern_lao": "ໜາ /na:",
+      "southern_zhuang": "na /na:",
+      "northern_zhuang": "na /na:"
+    },
+    {
+      "proto_kra_dai": "ʔba:",
+      "old_thai": "ʔba:",
+      "modern_thai": "บ่า /ba:",
+      "modern_lao": "ບ່າ /ba:",
+      "southern_zhuang": "mbaj /ba:",
+      "northern_zhuang": "mbaj /ʔba:"
+    },
+    {
+      "proto_kra_dai": "ʔbɯ:a",
+      "old_thai": "ʔbɯ:a",
+      "modern_thai": "เบื่อ /bɯ:a",
+      "modern_lao": "ເບື່ອ /bɯ:a",
+      "southern_zhuang": "mbwaq /bɯ:a",
+      "northern_zhuang": "mbwq /ʔbɯ:"
+    },
+    {
+      "proto_kra_dai": "ʔbaɯ",
+      "old_thai": "ʔbaɯ",
+      "modern_thai": "ใบ /bai",
+      "modern_lao": "ໃບ /bai",
+      "southern_zhuang": "mbaw /baɯ",
+      "northern_zhuang": "mbaw /ʔbaɯ"
+    },
+    {
+      "proto_kra_dai": "ʔbau",
+      "old_thai": "ʔbau",
+      "modern_thai": "เบา /bau",
+      "modern_lao": "ເບົາ /bau",
+      "southern_zhuang": "mbau /bau",
+      "northern_zhuang": "mbau /ʔbau"
+    },
+    {
+      "proto_kra_dai": "ʔba:n",
+      "old_thai": "ʔba:n",
+      "modern_thai": "บ้าน /ba:n",
+      "modern_lao": "ບ້ານ /ba:n",
+      "southern_zhuang": "mbanj /ba:n",
+      "northern_zhuang": "mbanj /ʔba:n"
+    },
+    {
+      "proto_kra_dai": "ʔda:",
+      "old_thai": "ʔda:",
+      "modern_thai": "ด่า /da:",
+      "modern_lao": "ດ່າ /da:",
+      "southern_zhuang": "ndaq /da:",
+      "northern_zhuang": "ndaq /ʔda:"
+    },
+    {
+      "proto_kra_dai": "ʔdai",
+      "old_thai": "ʔdai",
+      "modern_thai": "ได้ /dai",
+      "modern_lao": "ໄດ້ /dai",
+      "southern_zhuang": "ndaej /dai",
+      "northern_zhuang": "ndaej /ʔdai"
+    },
+    {
+      "proto_kra_dai": "xo:n",
+      "old_thai": "ฆ้อน /xo:n",
+      "modern_thai": "ค้อน /kho:n",
+      "modern_lao": "ຄ້ອນ /kho:n",
+      "southern_zhuang": "*honj /ho:n",
+      "northern_zhuang": "*ronj /ɣo:n"
+    },
+    {
+      "proto_kra_dai": "xa:",
+      "old_thai": "ฃ้า/ฆ่า /xa:",
+      "modern_thai": "ฆ่า /kha:",
+      "modern_lao": "ຂ້າ /kha:",
+      "southern_zhuang": "kaj /kha",
+      "northern_zhuang": "haj /ha:"
+    },
+    {
+      "proto_kra_dai": "ɣon",
+      "old_thai": "ฅน /ɣon",
+      "modern_thai": "คน /khon",
+      "modern_lao": "ຄົນ /khon",
+      "southern_zhuang": "koenz /khən / khon",
+      "northern_zhuang": "vunz /wun"
+    },
+    {
+      "proto_kra_dai": "ɣwa:m",
+      "old_thai": "ฅวาม /ɣwa:m",
+      "modern_thai": "ความ /khwa:m",
+      "modern_lao": "ຄວາມ /khwa:m",
+      "southern_zhuang": "vamz /wa:m",
+      "northern_zhuang": "vamz /wa:m"
+    },
+    {
+      "proto_kra_dai": "ɣam",
+      "old_thai": "ฅำ /ɣam",
+      "modern_thai": "คำ /kham",
+      "modern_lao": "ຄຳ /kham",
+      "southern_zhuang": "kaemz /kham",
+      "northern_zhuang": "*gaemz /kam"
+    },
+    {
+      "proto_kra_dai": "ɣa:",
+      "old_thai": "ฅา /ɣa:",
+      "modern_thai": "หญ้าคา /kha",
+      "modern_lao": "ຄາ /kha",
+      "southern_zhuang": "haz /ha:",
+      "northern_zhuang": "raz /ɣa:"
+    },
+    {
+      "proto_kra_dai": "ɣlam",
+      "old_thai": "ฅ่ำ /ɣam",
+      "modern_thai": "ค่ำ /kham",
+      "modern_lao": "ຄ່ຳ /kham",
+      "southern_zhuang": "hamq /ham",
+      "northern_zhuang": "hamq /ham"
+    },
+    {
+      "proto_kra_dai": "ɣɯn",
+      "old_thai": "ฅืน /ɣɯn",
+      "modern_thai": "คืน /khɯn",
+      "modern_lao": "ຄືນ /khɯn",
+      "southern_zhuang": "hwn /hən",
+      "northern_zhuang": "hwn /hən"
+    },
+    {
+      "proto_kra_dai": "ɲi:",
+      "old_thai": "ɲi:ญี่ (สอง)",
+      "modern_thai": "ญี่ /ji:/ (โบราณ), ยี่",
+      "modern_lao": "ɲi: ຍີ່",
+      "southern_zhuang": "yih /ji:/ (สอง)",
+      "northern_zhuang": "nyeih /ɲei/ (ngeih)"
+    },
+    {
+      "proto_kra_dai": "ʰɲa:",
+      "old_thai": "ɲa:",
+      "modern_thai": "หญ้า /ja:",
+      "modern_lao": "ຫຍ້າ /ɲa:",
+      "southern_zhuang": "yaj /่ja:",
+      "northern_zhuang": "nywj /ɲa:"
+    },
+    {
+      "proto_kra_dai": "ʰɲaɯ",
+      "old_thai": "ɲaɯ",
+      "modern_thai": "ใหญ่ /jai",
+      "modern_lao": "ໃຫຍ່ /ɲai",
+      "southern_zhuang": "yawq /่jaɯ",
+      "northern_zhuang": "-"
+    },
+    {
+      "proto_kra_dai": "ʰɲiŋ",
+      "old_thai": "ɲiŋ",
+      "modern_thai": "หญิง /jiŋ",
+      "modern_lao": "ຍິງ /ɲiŋ",
+      "southern_zhuang": "*ying /jiŋ",
+      "northern_zhuang": "nyingz /ɲiŋ"
+    },
+    {
+      "proto_kra_dai": "ɲin",
+      "old_thai": "ɲin",
+      "modern_thai": "ยิน /jin",
+      "modern_lao": "ຍິນ /ɲin",
+      "southern_zhuang": "yinz /jin",
+      "northern_zhuang": "nyi /ɲi"
+    },
+    {
+      "proto_kra_dai": "ɲo:t",
+      "old_thai": "ɲo:t",
+      "modern_thai": "ยอด /jo:t",
+      "modern_lao": "ຍອດ /ɲo:t",
+      "southern_zhuang": "yod /jo:t",
+      "northern_zhuang": "nyod /ɲo:t"
+    }
+  ],
+  "meta": {
+    "title": "เปรียบเทียบคำในภาษาไทยเก่า ภาษาไทยปัจจุบัน และภาษาใกล้เคียง - ดาวน์โหลดฟรี",
+    "description": "ตัวอย่างคำแสดงความสัมพันธ์ระหว่างภาษาไท-กะไดเก่า ภาษาไทยเก่า ภาษาไทยปัจจุบัน และภาษาในตระกูลใกล้เคียง มีทั้งหมด 26 รายการ. ดาวน์โหลดในรูปแบบ Excel, CSV, PDF.",
+    "seo_title": "เปรียบเทียบคำในภาษาไทยเก่า ภาษาไทยปัจจุบัน และภาษาใกล้เคียง | ListBase",
+    "seo_description": "ดาวน์โหลด เปรียบเทียบคำในภาษาไทยเก่า ภาษาไทยปัจจุบัน และภาษาใกล้เคียง — 26 รายการ. มีในรูปแบบ Excel, CSV, PDF.",
+    "key_takeaways": [
+      "มีทั้งหมด 26 รายการ / 6 คอลัมน์",
+      "ดาวน์โหลดฟรีในรูปแบบ Excel, CSV และ PDF",
+      "แหล่งข้อมูล: https://th.wikipedia.org/wiki/ภาษาไทย"
+    ]
+  }
+}

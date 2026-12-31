@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-30T02:19:06.259Z",
-  "total_datasets": 918,
-  "total_records": 323297,
+  "generated": "2026-12-31T02:32:29.284Z",
+  "total_datasets": 919,
+  "total_records": 323323,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -10138,6 +10138,33 @@
         "xlsx": {
           "name": "th-photchananukrom-sap-phaet-phaen-thai_TH.xlsx",
           "size": 443102
+        }
+      }
+    },
+    {
+      "id": "th-priap-thiap-kham-thai-kao",
+      "name": "เปรียบเทียบคำในภาษาไทยเก่า ภาษาไทยปัจจุบัน และภาษาใกล้เคียง",
+      "category": "language",
+      "record_count": 26,
+      "columns": [
+        "proto_kra_dai",
+        "old_thai",
+        "modern_thai",
+        "modern_lao",
+        "southern_zhuang",
+        "northern_zhuang"
+      ],
+      "source": "https://th.wikipedia.org/wiki/ภาษาไทย",
+      "updated": "2026-12",
+      "size": 9135,
+      "files": {
+        "csv": {
+          "name": "th-priap-thiap-kham-thai-kao_TH.csv",
+          "size": 2277
+        },
+        "xlsx": {
+          "name": "th-priap-thiap-kham-thai-kao_TH.xlsx",
+          "size": 8298
         }
       }
     },
