@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2026-12-31T02:32:55.513Z",
-  "total_datasets": 921,
-  "total_records": 323373,
+  "generated": "2027-01-01T02:26:23.645Z",
+  "total_datasets": 922,
+  "total_records": 323378,
   "categories": [
     {
       "id": "agriculture",
@@ -106,7 +106,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 11
+      "dataset_count": 12
     }
   ],
   "datasets": [
@@ -27176,6 +27176,35 @@
         "xlsx": {
           "name": "si-units_TH.xlsx",
           "size": 11273
+        }
+      }
+    },
+    {
+      "id": "th-dat-sani-khunnaphap-akat-aqi",
+      "name": "เกณฑ์ดัชนีคุณภาพอากาศ (AQI) ของประเทศไทย",
+      "category": "units",
+      "record_count": 5,
+      "columns": [
+        "aqi",
+        "meaning",
+        "pm25",
+        "pm10",
+        "co",
+        "o3",
+        "no2",
+        "so2"
+      ],
+      "source": "https://th.wikipedia.org/wiki/%E0%B8%94%E0%B8%B1%E0%B8%8A%E0%B8%99%E0%B8%B5%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8",
+      "updated": "2027-01",
+      "size": 4428,
+      "files": {
+        "csv": {
+          "name": "th-dat-sani-khunnaphap-akat-aqi_TH.csv",
+          "size": 714
+        },
+        "xlsx": {
+          "name": "th-dat-sani-khunnaphap-akat-aqi_TH.xlsx",
+          "size": 7204
         }
       }
     },
