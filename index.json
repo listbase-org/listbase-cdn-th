@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2027-01-01T02:26:23.645Z",
-  "total_datasets": 922,
-  "total_records": 323378,
+  "generated": "2027-01-01T02:26:34.452Z",
+  "total_datasets": 923,
+  "total_records": 323414,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tourism",
@@ -26243,6 +26243,29 @@
         "xlsx": {
           "name": "th-si-pracham-wan_TH.xlsx",
           "size": 7098
+        }
+      }
+    },
+    {
+      "id": "th-wan-khao-phansa-2539-2574",
+      "name": "วันเข้าพรรษาในประเทศไทย พ.ศ. 2539–2574",
+      "category": "time",
+      "record_count": 36,
+      "columns": [
+        "zodiac_year",
+        "date"
+      ],
+      "source": "https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%A9%E0%B8%B2",
+      "updated": "2027-01",
+      "size": 6284,
+      "files": {
+        "csv": {
+          "name": "th-wan-khao-phansa-2539-2574_TH.csv",
+          "size": 2227
+        },
+        "xlsx": {
+          "name": "th-wan-khao-phansa-2539-2574_TH.xlsx",
+          "size": 7473
         }
       }
     },
