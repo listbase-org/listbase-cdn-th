@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2027-01-01T02:26:34.452Z",
-  "total_datasets": 923,
-  "total_records": 323414,
+  "generated": "2027-01-01T02:26:42.767Z",
+  "total_datasets": 924,
+  "total_records": 323433,
   "categories": [
     {
       "id": "agriculture",
@@ -102,7 +102,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "units",
@@ -26860,6 +26860,34 @@
         "xlsx": {
           "name": "th-railway-accidents_TH.xlsx",
           "size": 63761
+        }
+      }
+    },
+    {
+      "id": "th-sai-kan-bin-nai-prathet-thai",
+      "name": "สายการบินที่ให้บริการในประเทศไทย",
+      "category": "transport",
+      "record_count": 19,
+      "columns": [
+        "airline",
+        "airline_type",
+        "icao",
+        "iata",
+        "callsign",
+        "started",
+        "notes"
+      ],
+      "source": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9A%E0%B8%B4%E0%B8%99%E0%B9%83%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2",
+      "updated": "2027-01",
+      "size": 17731,
+      "files": {
+        "csv": {
+          "name": "th-sai-kan-bin-nai-prathet-thai_TH.csv",
+          "size": 11698
+        },
+        "xlsx": {
+          "name": "th-sai-kan-bin-nai-prathet-thai_TH.xlsx",
+          "size": 8922
         }
       }
     },
