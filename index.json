@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2027-01-02T02:30:13.460Z",
-  "total_datasets": 925,
-  "total_records": 323571,
+  "generated": "2027-01-02T02:30:23.360Z",
+  "total_datasets": 926,
+  "total_records": 323595,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "math",
@@ -10345,6 +10345,30 @@
         "xlsx": {
           "name": "th-kotmai-krasuang-sapphayakon-thammachat_TH.xlsx",
           "size": 37567
+        }
+      }
+    },
+    {
+      "id": "th-prathan-lae-tulakan-san-pokkhrong-sungsut",
+      "name": "ประธานและตุลาการศาลปกครองสูงสุดของประเทศไทย",
+      "category": "law",
+      "record_count": 24,
+      "columns": [
+        "position",
+        "name",
+        "term"
+      ],
+      "source": "https://th.wikipedia.org/wiki/%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87_%28%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2%29",
+      "updated": "2027-01",
+      "size": 7981,
+      "files": {
+        "csv": {
+          "name": "th-prathan-lae-tulakan-san-pokkhrong-sungsut_TH.csv",
+          "size": 3691
+        },
+        "xlsx": {
+          "name": "th-prathan-lae-tulakan-san-pokkhrong-sungsut_TH.xlsx",
+          "size": 7732
         }
       }
     },
