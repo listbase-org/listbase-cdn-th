@@ -1,8 +1,8 @@
 {
   "lang": "th",
-  "generated": "2027-01-02T02:30:23.360Z",
-  "total_datasets": 926,
-  "total_records": 323595,
+  "generated": "2027-01-02T02:30:32.919Z",
+  "total_datasets": 927,
+  "total_records": 323643,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "economy",
@@ -742,6 +742,29 @@
         "xlsx": {
           "name": "th-phiphithaphan_TH.xlsx",
           "size": 15819
+        }
+      }
+    },
+    {
+      "id": "th-rongwan-sea-write-prathet-thai",
+      "name": "ผู้ได้รับรางวัลวรรณกรรมสร้างสรรค์ยอดเยี่ยมแห่งอาเซียน (ซีไรต์) ของประเทศไทย",
+      "category": "culture",
+      "record_count": 48,
+      "columns": [
+        "year",
+        "laureate"
+      ],
+      "source": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%A5%E0%B8%8B%E0%B8%B5%E0%B9%84%E0%B8%A3%E0%B8%95%E0%B9%8C",
+      "updated": "2027-01",
+      "size": 8480,
+      "files": {
+        "csv": {
+          "name": "th-rongwan-sea-write-prathet-thai_TH.csv",
+          "size": 3437
+        },
+        "xlsx": {
+          "name": "th-rongwan-sea-write-prathet-thai_TH.xlsx",
+          "size": 8491
         }
       }
     },
